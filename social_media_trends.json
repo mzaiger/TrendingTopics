@@ -1,15 +1,53 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-11-29T04:25:28Z",
+  "updated": "2026-11-29T05:25:05Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 20,
   "items": [
     {
-      "id": "auburn",
+      "id": "bama",
       "rank": 1,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-11-29T03:23:32Z",
+          "r": 4
+        },
+        {
+          "t": "2026-11-29T04:23:32Z",
+          "r": 2
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "Bama",
+      "description": "Alabama's College Football Playoff hopes are in jeopardy following a sloppy, season-defining loss to Auburn in the Iron Bowl.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Bama",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.ezq2rWsXm9eRjfBCT2SFqAHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T03:23:32Z",
+      "first_seen": "2026-11-29T03:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "auburn",
+      "rank": 2,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -28,12 +66,16 @@
         {
           "t": "2026-11-29T04:23:32Z",
           "r": 1
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 2
         }
       ],
-      "rank_change": 2,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Auburn",
-      "description": "Auburn is trending after securing a major victory against rival Alabama in the Iron Bowl, winning in Tuscaloosa for the first time since 2010.",
+      "description": "Auburn defeated No. 6 Alabama 30-23 in the Iron Bowl, securing their first win in Tuscaloosa since 2010 and dealing a blow to Alabama's playoff chances.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Auburn",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.mCCeEbZFy30jIaNhLshUaA&pid=15.1",
@@ -42,57 +84,49 @@
       "started_trending": "2026-11-29T01:23:34Z",
       "first_seen": "2026-11-29T01:23:34Z",
       "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "bama",
-      "rank": 2,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "id": "indiana",
+      "rank": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-11-29T03:23:32Z",
-          "r": 4
-        },
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 2
+          "t": "2026-11-29T05:23:31Z",
+          "r": 3
         }
       ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "Bama",
-      "description": "Bama is trending after suffering a shocking Iron Bowl loss to Auburn, which put the team's College Football Playoff hopes in jeopardy.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Indiana",
+      "description": "Indiana advanced to the Big Ten Football Championship Game, where they will face UCLA with a College Football Playoff bid at stake.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Bama",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.ezq2rWsXm9eRjfBCT2SFqAHaE8&pid=15.1",
+      "url": "https://sotwe.com/search/Indiana",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.xcy0DnnLF/b4BBGuax7eQw&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-29T03:23:32Z",
-      "first_seen": "2026-11-29T03:23:32Z",
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
       "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "survivorseries",
-      "rank": 3,
+      "rank": 4,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 1
-        },
         {
           "t": "2026-11-29T00:23:44Z",
           "r": 1
@@ -116,12 +150,16 @@
         {
           "t": "2026-11-29T04:23:32Z",
           "r": 3
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 4
         }
       ],
-      "rank_change": -2,
+      "rank_change": -3,
       "is_new": false,
       "topic": "#SurvivorSeries",
-      "description": "Fans are discussing WWE Survivor Series following major match results, including The Bloodline's bout, Liv Morgan retaining her title, and a retirement tease.",
+      "description": "At WWE Survivor Series 2026, The Bloodline was victorious, and The Rock made a 30th-anniversary return while teasing retirement.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/%23SurvivorSeries",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.I/2xWF9lBxpfPKgGoKIrGA&pid=15.1",
@@ -130,7 +168,7 @@
       "started_trending": "2026-11-28T22:23:32Z",
       "first_seen": "2026-11-28T22:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
+      "last_seen": "2026-11-29T05:23:31Z",
       "hours_trending": 6,
       "volume": "6hr trend",
       "volume_value": 6,
@@ -138,67 +176,33 @@
       "extra": {}
     },
     {
-      "id": "oregon",
-      "rank": 4,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-11-29T02:23:42Z",
-          "r": 5
-        },
-        {
-          "t": "2026-11-29T03:23:32Z",
-          "r": 5
-        },
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 4
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Oregon",
-      "description": "Oregon is trending as fans expressed frustration over controversial referee calls, leading to a temporary game delay during their matchup against Washington.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Oregon",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.1WX2nZwmpkE2h99HBtc9HQHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T02:23:42Z",
-      "first_seen": "2026-11-29T02:23:42Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ryan-grubb",
+      "id": "washington",
       "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
       "rank_history": [
         {
           "t": "2026-11-29T04:23:32Z",
+          "r": 11
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
           "r": 5
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Ryan Grubb",
-      "description": "The material does not make this description clear.",
+      "rank_change": 6,
+      "is_new": false,
+      "topic": "Washington",
+      "description": "Washington defeated Oregon in a double-overtime thriller, dashing Oregon's Big Ten title and College Football Playoff hopes.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Ryan%20Grubb",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.8jpkZLrr6vg7RD4fa8qYlQHaLH&pid=15.1",
+      "url": "https://sotwe.com/search/Washington",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.-FIV2Vy91h-Cg0WtOz-lpQEsEs&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-11-29T04:23:32Z",
       "first_seen": "2026-11-29T04:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
+      "last_seen": "2026-11-29T05:23:31Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -208,18 +212,22 @@
     {
       "id": "deboer",
       "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
           "t": "2026-11-29T04:23:32Z",
           "r": 6
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 6
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "DeBoer",
-      "description": "Alabama coach Kalen DeBoer is facing intense pressure and fan backlash following a shocking Iron Bowl defeat against Auburn.",
+      "description": "Following Alabama's embarrassing Iron Bowl loss, fans and analysts are discussing head coach Kalen DeBoer's expensive buyout and potential replacements.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/DeBoer",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.OGFeJLGLvhqhgL7UklDViQ&pid=15.1",
@@ -228,7 +236,327 @@
       "started_trending": "2026-11-29T04:23:32Z",
       "first_seen": "2026-11-29T04:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "grubb",
+      "rank": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 7
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Grubb",
+      "description": "Alabama's offense was left unidentified and their playoff chances went up in flames following a shocking Iron Bowl defeat against Auburn.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Grubb",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.2KpPLai16XDEMEsKTfjmAQHaF7&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mike-love",
+      "rank": 8,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 8
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Mike Love",
+      "description": "Mike Love, the co-founder, face, and voice of the Beach Boys who co-wrote hits like 'Good Vibrations,' has died at age 85 in Malibu.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Mike%20Love",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.BHk8WN5MHtDrEliuxbr/yQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "war-eagle",
+      "rank": 9,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-11-29T04:23:32Z",
+          "r": 14
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 9
+        }
+      ],
+      "rank_change": 5,
+      "is_new": false,
+      "topic": "War Eagle",
+      "description": "Auburn fans and social media are celebrating following the team's upset victory over Alabama in the Iron Bowl.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/War%20Eagle",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.7iktbx__J-HepvsMpq8TmgAAAA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T04:23:32Z",
+      "first_seen": "2026-11-29T04:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "alex-golesh",
+      "rank": 10,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-11-29T04:23:32Z",
+          "r": 8
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 10
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Alex Golesh",
+      "description": "Coach Alex Golesh reflected emotionally on Auburn's historic 30-23 upset win over No. 6 Alabama in the Iron Bowl.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Alex%20Golesh",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.gMKJLFZTPPEe8fBUGopZBg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T04:23:32Z",
+      "first_seen": "2026-11-29T04:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "war-damn-eagle",
+      "rank": 11,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
+      "rank_history": [
+        {
+          "t": "2026-11-29T04:23:32Z",
+          "r": 13
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 11
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "War Damn Eagle",
+      "description": "Social media users are reacting with excitement and sharing posts celebrating Auburn's massive Iron Bowl victory over Alabama.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/War%20Damn%20Eagle",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.7iktbx__J-HepvsMpq8TmgAAAA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T04:23:32Z",
+      "first_seen": "2026-11-29T04:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "raiola",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Raiola",
+      "description": "Quarterback Dylan Raiola connected on key touchdown passes for Oregon during their matchup against Washington.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Raiola",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.9E622dvA8ng9e2M9CkKrRw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "dan-lanning",
+      "rank": 13,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
+      "rank_history": [
+        {
+          "t": "2026-11-29T04:23:32Z",
+          "r": 15
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 13
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "Dan Lanning",
+      "description": "Oregon coach Dan Lanning and the Ducks are facing a season-ending collapse after a playoff-eliminating double-overtime loss to Washington.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Dan%20Lanning",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.YM89AZFksSU4wYk9Dbi2KQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T04:23:32Z",
+      "first_seen": "2026-11-29T04:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "iufb",
+      "rank": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 14
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#iufb",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/%23iufb",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.u9Mu8zho-vu7x1CZ3JSQKQHaFr&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "byrum-brown",
+      "rank": 15,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-11-29T04:23:32Z",
+          "r": 9
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 15
+        }
+      ],
+      "rank_change": -6,
+      "is_new": false,
+      "topic": "Byrum Brown",
+      "description": "Byrum Brown powered Auburn to an Iron Bowl victory over No. 6 Alabama, setting an Auburn record with a touchdown run.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Byrum%20Brown",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.KaQAEbTIiVtrcR8-No5MBAHaEH&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T04:23:32Z",
+      "first_seen": "2026-11-29T04:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "iron-bowl",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Iron Bowl",
+      "description": "Auburn secured a historic 30-23 upset against No. 6 Alabama in the 91st Iron Bowl, putting Alabama's CFP hopes in peril.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Iron%20Bowl",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.Fwz3p8rC4VYMv6Xr7UYVow&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
+      "published": null,
+      "last_seen": "2026-11-29T05:23:31Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -237,7 +565,7 @@
     },
     {
       "id": "the-rock",
-      "rank": 7,
+      "rank": 17,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -252,12 +580,16 @@
         {
           "t": "2026-11-29T04:23:32Z",
           "r": 7
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 17
         }
       ],
-      "rank_change": -4,
+      "rank_change": -14,
       "is_new": false,
       "topic": "The Rock",
-      "description": "The Rock is trending after making a 30th-anniversary return at WWE Survivor Series and heavily teasing his retirement.",
+      "description": "The Rock returned at WWE Survivor Series for his 30th-anniversary celebration, where he stayed silent and seemingly teased retirement.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/The%20Rock",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.fPWmuwkOQ5RYMdJTkJLqaAHaE8&pid=15.1",
@@ -266,327 +598,7 @@
       "started_trending": "2026-11-29T02:23:42Z",
       "first_seen": "2026-11-29T02:23:42Z",
       "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "alex-golesh",
-      "rank": 8,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 8
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Alex Golesh",
-      "description": "Auburn coach Alex Golesh is trending after leading his team to a massive upset victory over rival Alabama in the Iron Bowl.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Alex%20Golesh",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.gMKJLFZTPPEe8fBUGopZBg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T04:23:32Z",
-      "first_seen": "2026-11-29T04:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "byrum-brown",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 9
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Byrum Brown",
-      "description": "Auburn quarterback Byrum Brown is trending after setting a school record with a touchdown run during the Iron Bowl victory against Alabama.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Byrum%20Brown",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.KaQAEbTIiVtrcR8-No5MBAHaEH&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T04:23:32Z",
-      "first_seen": "2026-11-29T04:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "rey-mysterio",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Rey Mysterio",
-      "description": "Rey Mysterio is trending after announcing his official WWE retirement match, set for June 2027 in Mexico City.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Rey%20Mysterio",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.BoVkeHRvywy3zINYHfcYVQHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T04:23:32Z",
-      "first_seen": "2026-11-29T04:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "washington",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Washington",
-      "description": "Washington is trending following news that the Wizards fired head coach Brian Keefe after a slow start to the season, alongside their college football game against Oregon.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Washington",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.-FIV2Vy91h-Cg0WtOz-lpQEsEs&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T04:23:32Z",
-      "first_seen": "2026-11-29T04:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ironbowl",
-      "rank": 12,
-      "previous_rank": 20,
-      "rank_4h_ago": 20,
-      "rank_history": [
-        {
-          "t": "2026-11-29T03:23:32Z",
-          "r": 20
-        },
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 12
-        }
-      ],
-      "rank_change": 8,
-      "is_new": false,
-      "topic": "#IronBowl",
-      "description": "The Iron Bowl is trending as Auburn defeated Alabama in Tuscaloosa for their first win there since 2010, shaking up the college football playoff picture.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/%23IronBowl",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.To4m_xkJbL1ykhhh5t7lAAHaES&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T03:23:32Z",
-      "first_seen": "2026-11-29T03:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "war-damn-eagle",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "WAR DAMN EAGLE",
-      "description": "The material does not make this description clear.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/WAR%20DAMN%20EAGLE",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.7iktbx__J-HepvsMpq8TmgAAAA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T04:23:32Z",
-      "first_seen": "2026-11-29T04:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "war-eagle",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "War Eagle",
-      "description": "Auburn fans are celebrating a massive Iron Bowl victory over rival Alabama, marking their first win in Tuscaloosa since 2010.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/War%20Eagle",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.7iktbx__J-HepvsMpq8TmgAAAA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T04:23:32Z",
-      "first_seen": "2026-11-29T04:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "dan-lanning",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Dan Lanning",
-      "description": "Oregon coach Dan Lanning is trending as his team navigates late-season matchups and maintains its physical identity on the field.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Dan%20Lanning",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.YM89AZFksSU4wYk9Dbi2KQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T04:23:32Z",
-      "first_seen": "2026-11-29T04:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "roman",
-      "rank": 16,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-11-29T03:23:32Z",
-          "r": 8
-        },
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -8,
-      "is_new": false,
-      "topic": "Roman",
-      "description": "Roman is trending following discussions around Roman Reigns's storyline defeat at WWE Survivor Series and a tragic local news incident in New York.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Roman",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.FK4FcW6aoqRJJJJBuRIc5wHaHa&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T03:23:32Z",
-      "first_seen": "2026-11-29T03:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "penta",
-      "rank": 17,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-11-29T01:23:34Z",
-          "r": 7
-        },
-        {
-          "t": "2026-11-29T02:23:42Z",
-          "r": 4
-        },
-        {
-          "t": "2026-11-29T03:23:32Z",
-          "r": 6
-        },
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -10,
-      "is_new": false,
-      "topic": "Penta",
-      "description": "Penta is trending after a standout performance at WWE Survivor Series where Team Mexico defeated Team USA.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Penta",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.-L1Wm7M0avhbwJxunP8krQHaFP&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T01:23:34Z",
-      "first_seen": "2026-11-29T01:23:34Z",
-      "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
+      "last_seen": "2026-11-29T05:23:31Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -596,18 +608,22 @@
     {
       "id": "tuscaloosa",
       "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
       "rank_history": [
         {
           "t": "2026-11-29T04:23:32Z",
           "r": 18
+        },
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 18
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Tuscaloosa",
-      "description": "Tuscaloosa is trending as the host city for the 91st Iron Bowl, where Auburn secured a stunning upset victory over Alabama.",
+      "description": "Auburn defeated No. 6 Alabama in Tuscaloosa for their first win at the location since 2010, shocking the Crimson Tide.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Tuscaloosa",
       "image_url": "https://ts2.explicit.bing.net/th?id=OIP.21K4zxzbr5UScqmTnyyM9AHaHa&pid=15.1",
@@ -616,7 +632,7 @@
       "started_trending": "2026-11-29T04:23:32Z",
       "first_seen": "2026-11-29T04:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
+      "last_seen": "2026-11-29T05:23:31Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -624,29 +640,29 @@
       "extra": {}
     },
     {
-      "id": "bloodline",
+      "id": "ducks",
       "rank": 19,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-11-29T04:23:32Z",
+          "t": "2026-11-29T05:23:31Z",
           "r": 19
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Bloodline",
-      "description": "The Bloodline is trending following their high-profile matches and post-match fallout at WWE Survivor Series WarGames.",
+      "topic": "Ducks",
+      "description": "The Oregon Ducks saw their Big Ten title and College Football Playoff hopes dashed after a double-overtime loss to Washington.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Bloodline",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.w86C9gnGlm8WikXG323aaw&pid=15.1",
+      "url": "https://sotwe.com/search/Ducks",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.4BeJyK9k1jI1y5RVNaWJog&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-29T04:23:32Z",
-      "first_seen": "2026-11-29T04:23:32Z",
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
       "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
+      "last_seen": "2026-11-29T05:23:31Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -654,36 +670,32 @@
       "extra": {}
     },
     {
-      "id": "naomi",
+      "id": "huskies",
       "rank": 20,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-11-29T03:23:32Z",
-          "r": 7
-        },
-        {
-          "t": "2026-11-29T04:23:32Z",
+          "t": "2026-11-29T05:23:31Z",
           "r": 20
         }
       ],
-      "rank_change": -13,
-      "is_new": false,
-      "topic": "Naomi",
-      "description": "Naomi is trending as viral fashion articles highlight celebrity style trends associated with actress Naomi Watts.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Huskies",
+      "description": "The University of Washington football team defeated Oregon in a double-overtime game, sparking celebrations across Husky Nation.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Naomi",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.U2d96o5huahIz9nLY-ae5gHaFi&pid=15.1",
+      "url": "https://sotwe.com/search/Huskies",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.VRmcYVHi2Hqr8ydzLhzMdw&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-29T03:23:32Z",
-      "first_seen": "2026-11-29T03:23:32Z",
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
       "published": null,
-      "last_seen": "2026-11-29T04:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-29T05:23:31Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
