@@ -1,15 +1,75 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-11-29T19:25:23Z",
+  "updated": "2026-11-29T20:24:58Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 20,
   "items": [
     {
-      "id": "arsenal",
+      "id": "colts",
       "rank": 1,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 1
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Colts",
+      "description": "The Indianapolis Colts face the New York Giants in Week 12, announcing six inactive players as action gets underway.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Colts",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.VX2cazJCZM3AdkecCsc3Dg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kellen-moore",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Kellen Moore",
+      "description": "Kellen Moore and the New Orleans Saints prepare to take on the Cincinnati Bengals in a Week 12 matchup.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Kellen%20Moore",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.00BO_1HOFa2GHmJP0g4C5wHaE7&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "arsenal",
+      "rank": 3,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -24,12 +84,16 @@
         {
           "t": "2026-11-29T19:23:32Z",
           "r": 1
+        },
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 3
         }
       ],
-      "rank_change": 4,
+      "rank_change": 2,
       "is_new": false,
       "topic": "Arsenal",
-      "description": "Arsenal drew 2-2 with Manchester City after surviving late VAR drama and a late equalizer. The team faced a setback as Declan Rice missed the clash due to an injury.",
+      "description": "Arsenal secured a draw against Manchester City following a match featuring VAR controversy and a penalty appeal denial.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Arsenal",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.lHWZuLiXMMYYo6yTJ0accg&pid=15.1",
@@ -38,28 +102,62 @@
       "started_trending": "2026-11-29T17:23:47Z",
       "first_seen": "2026-11-29T17:23:47Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "texans",
+      "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 4
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Texans",
+      "description": "The Houston Texans face the Baltimore Ravens without Blake Fisher, who is inactive following a video involving an altercation, and Will Anderson Jr., who was poked in the eye.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Texans",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.fUZ2quBFYMhFWPeXic6c1w&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "david-bailey",
-      "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 5,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-11-29T19:23:32Z",
           "r": 2
+        },
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 5
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -3,
+      "is_new": false,
       "topic": "David Bailey",
-      "description": "New York Jets defensive end David Bailey broke the franchise rookie sack record with a quarterback takedown against Miami.",
+      "description": "David Bailey set the New York Jets rookie sack record and boosted his total to 11.5 sacks after a standout performance against the Dolphins.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/David%20Bailey",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.2DhaMVdLlUGofX/NgSKeWQ&pid=15.1",
@@ -68,16 +166,16 @@
       "started_trending": "2026-11-29T19:23:32Z",
       "first_seen": "2026-11-29T19:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "falcons",
-      "rank": 3,
+      "rank": 6,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -88,12 +186,16 @@
         {
           "t": "2026-11-29T19:23:32Z",
           "r": 3
+        },
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 6
         }
       ],
-      "rank_change": 1,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Falcons",
-      "description": "The Atlanta Falcons faced the Minnesota Vikings in a Week 12 matchup, which featured Kirk Cousins reuniting with Minnesota and Myles Price returning a kickoff for a touchdown.",
+      "description": "The Atlanta Falcons reunite with Kirk Cousins in Minnesota to face the Vikings in a Week 12 game.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Falcons",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.JVkzcQah28JNQc3hVJy4SwHaHa&pid=15.1",
@@ -102,7 +204,67 @@
       "started_trending": "2026-11-29T18:23:42Z",
       "first_seen": "2026-11-29T18:23:42Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "saints",
+      "rank": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 7
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Saints",
+      "description": "The New Orleans Saints trail the Cincinnati Bengals 9-0 at halftime during their Week 12 game.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Saints",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.90nax731oPlKSU9AtWv7Bw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "penix",
+      "rank": 8,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 8
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Penix",
+      "description": "Michael Penix Jr. scored a goal-line touchdown to help pull the Atlanta Falcons close against the Minnesota Vikings.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Penix",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.UoZliXXqwnrXrMDVp1s1Hg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T20:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -111,19 +273,23 @@
     },
     {
       "id": "jonathan-taylor",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 9,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
       "rank_history": [
         {
           "t": "2026-11-29T19:23:32Z",
           "r": 4
+        },
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 9
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -5,
+      "is_new": false,
       "topic": "Jonathan Taylor",
-      "description": "Indianapolis Colts running back Jonathan Taylor opened the scoring in the Week 12 game against the Giants with a 30-yard touchdown run, ending his touchdown drought.",
+      "description": "Jonathan Taylor ended his touchdown drought and gave the Colts an early lead over the Giants with a 30-yard scoring run.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Jonathan%20Taylor",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.rVXjSF3Gjzw7knzvIOpmDw&pid=15.1",
@@ -132,96 +298,32 @@
       "started_trending": "2026-11-29T19:23:32Z",
       "first_seen": "2026-11-29T19:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "donnarumma",
-      "rank": 5,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-11-29T18:23:42Z",
-          "r": 2
-        },
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 5
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Donnarumma",
-      "description": "Gianluigi Donnarumma faced heavy criticism after a mistake gifted Arsenal a late equalizer in a 2-2 Premier League thriller against Manchester City.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Donnarumma",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.gZ2iIPuOB_9HB9C-HpvYkQHaFJ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T18:23:42Z",
-      "first_seen": "2026-11-29T18:23:42Z",
-      "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "gyokeres",
-      "rank": 6,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-11-29T18:23:42Z",
-          "r": 13
-        },
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 6
-        }
-      ],
-      "rank_change": 7,
-      "is_new": false,
-      "topic": "Gyokeres",
-      "description": "Viktor Gyokeres missed scoring chances for Arsenal, and later became the center of controversy when Manchester City was denied a late penalty following a handball claim.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Gyokeres",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.1tqNkl1yxqujUZzdSR-jGwHaEu&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T18:23:42Z",
-      "first_seen": "2026-11-29T18:23:42Z",
-      "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "anthony-richardson",
-      "rank": 7,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 10,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
       "rank_history": [
         {
           "t": "2026-11-29T19:23:32Z",
           "r": 7
+        },
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 10
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -3,
+      "is_new": false,
       "topic": "Anthony Richardson",
-      "description": "Indianapolis Colts quarterback Anthony Richardson caught his own deflected pass for an 8-yard loss and threw an interception to Jevón Holland during their matchup against the Giants.",
+      "description": "Anthony Richardson reportedly still has limited vision from an eye injury as the Colts prepare to play the Giants.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Anthony%20Richardson",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.s2aTj6dOPJBf5uk5sIg/Rg&pid=15.1",
@@ -230,45 +332,7 @@
       "started_trending": "2026-11-29T19:23:32Z",
       "first_seen": "2026-11-29T19:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "arsmci",
-      "rank": 8,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
-      "rank_history": [
-        {
-          "t": "2026-11-29T17:23:47Z",
-          "r": 6
-        },
-        {
-          "t": "2026-11-29T18:23:42Z",
-          "r": 9
-        },
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 8
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "#ARSMCI",
-      "description": "Fans and officials discussed Premier League lineup predictions, match reviews, and official statements regarding a Jurrien Timber equalizer and a Viktor Gyokeres penalty claim following the Arsenal versus Manchester City game.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/%23ARSMCI",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.6v5l3UMxWHw//5eXGQMXfg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T17:23:47Z",
-      "first_seen": "2026-11-29T17:23:47Z",
-      "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
+      "last_seen": "2026-11-29T20:23:32Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -276,29 +340,29 @@
       "extra": {}
     },
     {
-      "id": "derrick-henry",
-      "rank": 9,
+      "id": "skol",
+      "rank": 11,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 9
+          "t": "2026-11-29T20:23:32Z",
+          "r": 11
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Derrick Henry",
-      "description": "Derrick Henry became a major talking point for Week 12 fantasy football and sports betting as the Baltimore Ravens prepared to face the Houston Texans.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Derrick%20Henry",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.8a3GLoYqG8tQC05egvzXJA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T19:23:32Z",
-      "first_seen": "2026-11-29T19:23:32Z",
+      "topic": "#SKOL",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/%23SKOL",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
+      "last_seen": "2026-11-29T20:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -306,29 +370,29 @@
       "extra": {}
     },
     {
-      "id": "austin-jackson",
-      "rank": 10,
+      "id": "shough",
+      "rank": 12,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 10
+          "t": "2026-11-29T20:23:32Z",
+          "r": 12
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Austin Jackson",
-      "description": "Miami Dolphins player Austin Jackson drew attention ahead of the team's matchup against the New York Jets and the 'My Cause My Cleats' initiative.",
+      "topic": "Shough",
+      "description": "New Orleans Saints quarterback Tyler Shough exited the game against the Bengals after suffering an apparent right arm and shoulder injury.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Austin%20Jackson",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.idLD7EyJ2ldU91YgJLTRVQHaL4&pid=15.1",
+      "url": "https://sotwe.com/search/Shough",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.fKw/1PYTzbaJqI9Q/Kn8pw&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-29T19:23:32Z",
-      "first_seen": "2026-11-29T19:23:32Z",
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
+      "last_seen": "2026-11-29T20:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -337,14 +401,10 @@
     },
     {
       "id": "usaid",
-      "rank": 11,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "rank": 13,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-11-29T14:23:32Z",
-          "r": 14
-        },
         {
           "t": "2026-11-29T15:23:33Z",
           "r": 2
@@ -364,12 +424,16 @@
         {
           "t": "2026-11-29T19:23:32Z",
           "r": 11
+        },
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 13
         }
       ],
-      "rank_change": 3,
+      "rank_change": -12,
       "is_new": false,
       "topic": "USAID",
-      "description": "Social media users and media outlets discussed USAID following Elon Musk's criticism calling it a scam, alongside reports on cuts impacting regions like South Sudan and Ukraine.",
+      "description": "Elon Musk slammed USAID as a scam, drawing renewed attention and debate over recent funding cuts and policy claims.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/USAID",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.wECkaGG39BfHd3Jk7Pp0cgHaCN&pid=15.1",
@@ -378,28 +442,160 @@
       "started_trending": "2026-11-29T14:23:32Z",
       "first_seen": "2026-11-29T14:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bigblue",
+      "rank": 14,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
+      "rank_history": [
+        {
+          "t": "2026-11-29T19:23:32Z",
+          "r": 15
+        },
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 14
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "#BigBlue",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/%23BigBlue",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-11-29T19:23:32Z",
+      "first_seen": "2026-11-29T19:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bijan",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Bijan",
+      "description": "Bijan Robinson helped close the gap for the Atlanta Falcons against the Minnesota Vikings with strong rushing plays and a touchdown.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Bijan",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.3YYNXc1dlmTB1Y6jluiJVQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "derrick-henry",
+      "rank": 16,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-11-29T19:23:32Z",
+          "r": 9
+        },
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 16
+        }
+      ],
+      "rank_change": -7,
+      "is_new": false,
+      "topic": "Derrick Henry",
+      "description": "Derrick Henry went viral after slamming the bench in frustration following a goal-line stop by the Texans defense during the Ravens game.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Derrick%20Henry",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.8a3GLoYqG8tQC05egvzXJA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T19:23:32Z",
+      "first_seen": "2026-11-29T19:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ravensflock",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#RavensFlock",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/%23RavensFlock",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "malachi-fields",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 18,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
       "rank_history": [
         {
           "t": "2026-11-29T19:23:32Z",
           "r": 12
+        },
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 18
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -6,
+      "is_new": false,
       "topic": "Malachi Fields",
-      "description": "New York Giants wide receiver Malachi Fields caught a 25-yard touchdown pass from J.J. McCarthy on fourth down to take the lead against the Colts.",
+      "description": "Malachi Fields caught a 25-yard touchdown pass from J.J. McCarthy to help give the New York Giants a lead over the Indianapolis Colts.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Malachi%20Fields",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.6wb5u8H0Eqa3a8gHFzkstQ&pid=15.1",
@@ -408,271 +604,71 @@
       "started_trending": "2026-11-29T19:23:32Z",
       "first_seen": "2026-11-29T19:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "sauce-gardner",
-      "rank": 13,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-11-29T18:23:42Z",
-          "r": 15
-        },
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 13
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "Sauce Gardner",
-      "description": "Sauce Gardner drew attention as analysts and fans discussed his crucial defensive matchup against Giants wide receiver Malik Nabers.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Sauce%20Gardner",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.mtojutWemOsrh63j6u0LjQHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T18:23:42Z",
-      "first_seen": "2026-11-29T18:23:42Z",
-      "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "myles-price",
-      "rank": 14,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-11-29T18:23:42Z",
-          "r": 3
-        },
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -11,
-      "is_new": false,
-      "topic": "Myles Price",
-      "description": "Minnesota Vikings player Myles Price made franchise history by returning the opening kickoff 99 yards for a touchdown against the Atlanta Falcons.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Myles%20Price",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.jVqJJDCZMkzqnWuJa1/gPQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T18:23:42Z",
-      "first_seen": "2026-11-29T18:23:42Z",
-      "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "bigblue",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#BigBlue",
-      "description": "Fans used the hashtag #BigBlue to discuss the New York Giants as they worked to inch closer to the NFC East crown in their matchup against the Colts.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/%23BigBlue",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.kTFlE3VD86-qR5313SeRrgHaFw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T19:23:32Z",
-      "first_seen": "2026-11-29T19:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "chris-rodriguez",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 16
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Chris Rodriguez",
-      "description": "Jacksonville Jaguars running back Chris Rodriguez Jr. scored three touchdowns in the first half against the Titans, becoming a major talking point in Week 12 fantasy football.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Chris%20Rodriguez",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.ISg95Pvu/44YtPKNRxTsYg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T19:23:32Z",
-      "first_seen": "2026-11-29T19:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "declan-doyle",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Declan Doyle",
-      "description": "Declan Doyle drew attention as Justice Hill discussed the challenges of the Baltimore Ravens' season and the offense's goals for Week 12.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Declan%20Doyle",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.kWL3bH0T3XEavnQ6scy9qgHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T19:23:32Z",
-      "first_seen": "2026-11-29T19:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "justin-tucker",
-      "rank": 18,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-11-29T18:23:42Z",
-          "r": 11
-        },
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Justin Tucker",
-      "description": "The Kansas City Chiefs signed and elevated kicker Justin Tucker ahead of their game against the Rams, benching Harrison Butker following sexual assault allegations against Tucker.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Justin%20Tucker",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.QJzBjX/637oTwx/Ca1wv8g&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T18:23:42Z",
-      "first_seen": "2026-11-29T18:23:42Z",
-      "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "merino",
+      "id": "austin-jackson",
       "rank": 19,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
-          "t": "2026-11-29T16:23:32Z",
-          "r": 4
-        },
-        {
-          "t": "2026-11-29T17:23:47Z",
-          "r": 1
-        },
-        {
-          "t": "2026-11-29T18:23:42Z",
-          "r": 6
-        },
-        {
           "t": "2026-11-29T19:23:32Z",
+          "r": 10
+        },
+        {
+          "t": "2026-11-29T20:23:32Z",
           "r": 19
         }
       ],
-      "rank_change": -15,
+      "rank_change": -9,
       "is_new": false,
-      "topic": "Merino",
-      "description": "Merino wool trended online after Bentley announced its new EV features 100% merino wool instead of leather, alongside post-match comments from Arsenal player Mikel Merino.",
+      "topic": "Austin Jackson",
+      "description": "The Miami Dolphins made a significant offensive line change during the first half against the Jets, replacing Austin Jackson with Chukwuebuka Godrick.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Merino",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.IDdplYJBogpyystCcxMOaQHaHa&pid=15.1",
+      "url": "https://sotwe.com/search/Austin%20Jackson",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.idLD7EyJ2ldU91YgJLTRVQHaL4&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-29T16:23:32Z",
-      "first_seen": "2026-11-29T16:23:32Z",
+      "started_trending": "2026-11-29T19:23:32Z",
+      "first_seen": "2026-11-29T19:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-11-29T20:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "man-city",
+      "id": "zay-flowers",
       "rank": 20,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-11-29T19:23:32Z",
+          "t": "2026-11-29T20:23:32Z",
           "r": 20
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Man City",
-      "description": "Manchester City secured a 2-2 draw against Arsenal after late VAR drama denied them a penalty appeal, while Rayan Cherki missed the matchday squad.",
+      "topic": "Zay Flowers",
+      "description": "Zay Flowers is drawing attention as fans check injury updates and active status ahead of the Ravens versus Texans Week 12 matchup.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Man%20City",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.cxm6Q1Q4fqjsPADY2CggTw&pid=15.1",
+      "url": "https://sotwe.com/search/Zay%20Flowers",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.hsJHWlaX1FhFAv5nSlCxOwHaE8&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-29T19:23:32Z",
-      "first_seen": "2026-11-29T19:23:32Z",
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T19:23:32Z",
+      "last_seen": "2026-11-29T20:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
