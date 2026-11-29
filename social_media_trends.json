@@ -1,15 +1,79 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-11-29T22:24:57Z",
+  "updated": "2026-11-29T23:25:11Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 20,
   "items": [
     {
-      "id": "ravens",
+      "id": "mac-jones",
       "rank": 1,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-11-29T22:23:35Z",
+          "r": 8
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 7,
+      "is_new": false,
+      "topic": "Mac Jones",
+      "description": "Mac Jones is trending as he takes over for the 49ers against the Seahawks in place of Brock Purdy, drawing attention on social media.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Mac%20Jones",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.1NRf7whkIw0xAMv708pElw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T22:23:35Z",
+      "first_seen": "2026-11-29T22:23:35Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "akofocus",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#akofocus",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/%23akofocus",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-11-29T23:23:47Z",
+      "first_seen": "2026-11-29T23:23:47Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ravens",
+      "rank": 3,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -20,12 +84,16 @@
         {
           "t": "2026-11-29T22:23:35Z",
           "r": 1
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 3
         }
       ],
-      "rank_change": 2,
+      "rank_change": 0,
       "is_new": false,
       "topic": "Ravens",
-      "description": "Social media is buzzing as the Ravens blew another double-digit lead, dropping their seventh straight game in an overtime loss to the Texans.",
+      "description": "The Ravens are trending after blowing a double-digit lead and losing to the Texans in overtime, extending their losing streak to seven games.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Ravens",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.tZnZpJEhEzg1BXhfgxlNgg&pid=15.1",
@@ -34,7 +102,71 @@
       "started_trending": "2026-11-29T21:23:34Z",
       "first_seen": "2026-11-29T21:23:34Z",
       "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "josh-johnson",
+      "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 4
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Josh Johnson",
+      "description": "Josh Johnson is trending on social media following his performance for the Cardinals against the Commanders, which included a touchdown pass to Tyler Allgeier and a fumble recovery.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Josh%20Johnson",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.MOlVJDHKPxCPG4sicmEfVQHaLG&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T23:23:47Z",
+      "first_seen": "2026-11-29T23:23:47Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "spain",
+      "rank": 5,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-11-29T22:23:35Z",
+          "r": 12
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 5
+        }
+      ],
+      "rank_change": 7,
+      "is_new": false,
+      "topic": "Spain",
+      "description": "Spain is trending on social media as conservative and far-right parties lead national elections, ousting the incumbent socialist government.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Spain",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.6mtNHqpxAtMTte8Ro0GUkA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T22:23:35Z",
+      "first_seen": "2026-11-29T22:23:35Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -43,7 +175,7 @@
     },
     {
       "id": "giants",
-      "rank": 2,
+      "rank": 6,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -54,12 +186,16 @@
         {
           "t": "2026-11-29T22:23:35Z",
           "r": 2
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 6
         }
       ],
-      "rank_change": -1,
+      "rank_change": -5,
       "is_new": false,
       "topic": "Giants",
-      "description": "Social media is talking about the Giants' thrilling 34-30 victory over the Colts, highlighted by Xavier Gipson's 67-yard punt-return touchdown.",
+      "description": "The Giants are trending after rallying in the fourth quarter to defeat the Colts 34-30, highlighted by Xavier Gipson's 67-yard punt-return touchdown.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Giants",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.xcCtmvTdnH5JZKLL9O3CTQ&pid=15.1",
@@ -68,7 +204,71 @@
       "started_trending": "2026-11-29T21:23:34Z",
       "first_seen": "2026-11-29T21:23:34Z",
       "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "blough",
+      "rank": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 7
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Blough",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/Blough",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-11-29T23:23:47Z",
+      "first_seen": "2026-11-29T23:23:47Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "arraez",
+      "rank": 8,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-11-29T22:23:35Z",
+          "r": 10
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 8
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "Arraez",
+      "description": "Luis Arraez is trending on social media following reports that he has agreed to a three-year, $45 million deal with the Yankees.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Arraez",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.82VK9dzZaYD1tcCulMbFCA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T22:23:35Z",
+      "first_seen": "2026-11-29T22:23:35Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -77,7 +277,7 @@
     },
     {
       "id": "colts",
-      "rank": 3,
+      "rank": 9,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -92,12 +292,16 @@
         {
           "t": "2026-11-29T22:23:35Z",
           "r": 3
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 9
         }
       ],
-      "rank_change": -2,
+      "rank_change": -8,
       "is_new": false,
       "topic": "Colts",
-      "description": "Social media is reacting to the Colts' narrow 34-30 loss to the Giants, despite strong plays from Jonathan Taylor and J.J. McCarthy.",
+      "description": "The Colts are trending on social media after suffering a painfully frustrating 34-30 loss to the New York Giants.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Colts",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.VX2cazJCZM3AdkecCsc3Dg&pid=15.1",
@@ -106,54 +310,144 @@
       "started_trending": "2026-11-29T20:23:32Z",
       "first_seen": "2026-11-29T20:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "texans",
-      "rank": 4,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "id": "seahawks",
+      "rank": 10,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
       "rank_history": [
         {
-          "t": "2026-11-29T20:23:32Z",
-          "r": 4
-        },
-        {
-          "t": "2026-11-29T21:23:34Z",
-          "r": 5
-        },
-        {
           "t": "2026-11-29T22:23:35Z",
-          "r": 4
+          "r": 17
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 10
         }
       ],
-      "rank_change": 0,
+      "rank_change": 7,
       "is_new": false,
-      "topic": "Texans",
-      "description": "Social media is discussing the Texans' overtime win against the Ravens, which boosted their Wild Card standings despite injuries.",
+      "topic": "Seahawks",
+      "description": "The Seahawks are trending on social media ahead of their Week 12 matchup against the San Francisco 49ers.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Texans",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.fUZ2quBFYMhFWPeXic6c1w&pid=15.1",
+      "url": "https://sotwe.com/search/Seahawks",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.pmvEw0W3h0lXO6tRLmV8GQHaE0&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-29T20:23:32Z",
-      "first_seen": "2026-11-29T20:23:32Z",
+      "started_trending": "2026-11-29T22:23:35Z",
+      "first_seen": "2026-11-29T22:23:35Z",
       "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "lenoir",
+      "rank": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 11
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Lenoir",
+      "description": "Lenoir is trending on social media after a 49er star defender exited the game against the Seahawks.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Lenoir",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.NEqoBwQ4qeF2fBV3IX5Myg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T23:23:47Z",
+      "first_seen": "2026-11-29T23:23:47Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "cardinals",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Cardinals",
+      "description": "The Cardinals are trending on social media as they face the Commanders with Kedon Slovis debuting as QB2.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Cardinals",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.1dV7kFylgs-NvJ9hmaaoXQHaIf&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T23:23:47Z",
+      "first_seen": "2026-11-29T23:23:47Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "espa-a",
+      "rank": 13,
+      "previous_rank": 19,
+      "rank_4h_ago": 19,
+      "rank_history": [
+        {
+          "t": "2026-11-29T22:23:35Z",
+          "r": 19
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 13
+        }
+      ],
+      "rank_change": 6,
+      "is_new": false,
+      "topic": "España",
+      "description": "España is trending on social media following the conservative People's Party victory in the Spanish general election and reactions from international figures.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Espa%C3%B1a",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.6L2pc5hDZR3kL469TnY49QHaLG&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T22:23:35Z",
+      "first_seen": "2026-11-29T22:23:35Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "penix",
-      "rank": 5,
+      "rank": 14,
       "previous_rank": 8,
       "rank_4h_ago": 8,
       "rank_history": [
@@ -168,12 +462,16 @@
         {
           "t": "2026-11-29T22:23:35Z",
           "r": 5
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 14
         }
       ],
-      "rank_change": 3,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Penix",
-      "description": "Social media is reacting to Michael Penix Jr.'s four-turnover game as the Falcons fell 28-14 to the Vikings.",
+      "description": "Michael Penix Jr. is trending after multiple turnovers doomed the Falcons in a 28-14 loss to the Vikings on social media.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Penix",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.UoZliXXqwnrXrMDVp1s1Hg&pid=15.1",
@@ -182,16 +480,148 @@
       "started_trending": "2026-11-29T20:23:32Z",
       "first_seen": "2026-11-29T20:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "purdy",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Purdy",
+      "description": "Brock Purdy is trending on social media as the 49ers reportedly hold him out of their game against the Seahawks due to a mid-ankle sprain.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Purdy",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.Hn3yJ6FiViyIpy6iOSZxkA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T23:23:47Z",
+      "first_seen": "2026-11-29T23:23:47Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "texans",
+      "rank": 16,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-11-29T20:23:32Z",
+          "r": 4
+        },
+        {
+          "t": "2026-11-29T21:23:34Z",
+          "r": 5
+        },
+        {
+          "t": "2026-11-29T22:23:35Z",
+          "r": 4
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 16
+        }
+      ],
+      "rank_change": -12,
+      "is_new": false,
+      "topic": "Texans",
+      "description": "The Texans are trending after defeating the Ravens in overtime, boosted by a crucial blocked field goal to keep their playoff hopes alive.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Texans",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.fUZ2quBFYMhFWPeXic6c1w&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T20:23:32Z",
+      "first_seen": "2026-11-29T20:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "darnold",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Darnold",
+      "description": "Sam Darnold is trending on social media following reports that the Seahawks have no intention of benching him, alongside highlights of a 56-yard touchdown pass.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Darnold",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.AM5PbaZAiCJWspoHZyCr9g&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T23:23:47Z",
+      "first_seen": "2026-11-29T23:23:47Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "fttb",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#FTTB",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/%23FTTB",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-11-29T23:23:47Z",
+      "first_seen": "2026-11-29T23:23:47Z",
+      "published": null,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "kellen-moore",
-      "rank": 6,
+      "rank": 19,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
@@ -206,12 +636,16 @@
         {
           "t": "2026-11-29T22:23:35Z",
           "r": 6
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 19
         }
       ],
-      "rank_change": -4,
+      "rank_change": -17,
       "is_new": false,
       "topic": "Kellen Moore",
-      "description": "Social media is discussing Kellen Moore and the Saints as their losing streak extends to three games following a 19-9 loss to the Bengals.",
+      "description": "Kellen Moore is trending as his job comes into question on social media following the Saints' third straight loss, bringing him to the wrong side of NFL history.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Kellen%20Moore",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.00BO_1HOFa2GHmJP0g4C5wHaE7&pid=15.1",
@@ -220,18 +654,18 @@
       "started_trending": "2026-11-29T20:23:32Z",
       "first_seen": "2026-11-29T20:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "falcons",
-      "rank": 7,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "rank": 20,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
       "rank_history": [
         {
           "t": "2026-11-29T18:23:42Z",
@@ -252,12 +686,16 @@
         {
           "t": "2026-11-29T22:23:35Z",
           "r": 7
+        },
+        {
+          "t": "2026-11-29T23:23:47Z",
+          "r": 20
         }
       ],
-      "rank_change": -3,
+      "rank_change": -17,
       "is_new": false,
       "topic": "Falcons",
-      "description": "Social media is buzzing as the Falcons squandered numerous opportunities in a 28-14 loss to the Vikings.",
+      "description": "The Falcons are trending on social media after suffering a 28-14 defeat to the Vikings following a four-turnover disaster.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Falcons",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.JVkzcQah28JNQc3hVJy4SwHaHa&pid=15.1",
@@ -266,464 +704,10 @@
       "started_trending": "2026-11-29T18:23:42Z",
       "first_seen": "2026-11-29T18:23:42Z",
       "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mac-jones",
-      "rank": 8,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 8
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Mac Jones",
-      "description": "Social media is talking about Mac Jones stepping in for the 49ers and giving them a new advantage as they face the Seahawks.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Mac%20Jones",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.1NRf7whkIw0xAMv708pElw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T22:23:35Z",
-      "first_seen": "2026-11-29T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "saints",
-      "rank": 9,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-11-29T20:23:32Z",
-          "r": 7
-        },
-        {
-          "t": "2026-11-29T21:23:34Z",
-          "r": 8
-        },
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 9
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Saints",
-      "description": "Social media is discussing the Saints' 19-9 loss to the Bengals, which extends New Orleans' losing streak to three games.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Saints",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.90nax731oPlKSU9AtWv7Bw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T20:23:32Z",
-      "first_seen": "2026-11-29T20:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "arraez",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Arraez",
-      "description": "Social media is buzzing over reports that three-time batting champion Luis Arraez and the Yankees have agreed to a three-year, $45 million deal.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Arraez",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.82VK9dzZaYD1tcCulMbFCA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T22:23:35Z",
-      "first_seen": "2026-11-29T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "xavier-gipson",
-      "rank": 11,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
-      "rank_history": [
-        {
-          "t": "2026-11-29T21:23:34Z",
-          "r": 9
-        },
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 11
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Xavier Gipson",
-      "description": "Social media is praising Xavier Gipson after his two long touchdowns, including a crucial punt-return score, lifted the Giants over the Colts.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Xavier%20Gipson",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.4e92ZYt2LwDDAfRedQog2Q&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T21:23:34Z",
-      "first_seen": "2026-11-29T21:23:34Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "spain",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Spain",
-      "description": "Social media is closely following Spain's elections as a right-wing bloc leads incumbent Pedro Sánchez and his leftist allies.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Spain",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.6mtNHqpxAtMTte8Ro0GUkA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T22:23:35Z",
-      "first_seen": "2026-11-29T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "jets",
-      "rank": 13,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-11-29T21:23:34Z",
-          "r": 16
-        },
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 13
-        }
-      ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Jets",
-      "description": "Social media is celebrating the Jets' 23-12 victory over the Dolphins, marking their first road win in Miami since 2014.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Jets",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.T18uIDJ3mo4dmNkIAIu3Zg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T21:23:34Z",
-      "first_seen": "2026-11-29T21:23:34Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "bigblue",
-      "rank": 14,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 15
-        },
-        {
-          "t": "2026-11-29T20:23:32Z",
-          "r": 14
-        },
-        {
-          "t": "2026-11-29T21:23:34Z",
-          "r": 11
-        },
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 14
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "#BigBlue",
-      "description": "",
-      "description_source": "",
-      "url": "https://sotwe.com/search/%23BigBlue",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-11-29T19:23:32Z",
-      "first_seen": "2026-11-29T19:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "anthony-richardson",
-      "rank": 15,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 7
-        },
-        {
-          "t": "2026-11-29T20:23:32Z",
-          "r": 10
-        },
-        {
-          "t": "2026-11-29T21:23:34Z",
-          "r": 10
-        },
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -8,
-      "is_new": false,
-      "topic": "Anthony Richardson",
-      "description": "Social media is reacting to Anthony Richardson Sr.'s return for the Colts in their close loss to the Giants.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Anthony%20Richardson",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.s2aTj6dOPJBf5uk5sIg/Rg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T19:23:32Z",
-      "first_seen": "2026-11-29T19:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nico-collins",
-      "rank": 16,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
-      "rank_history": [
-        {
-          "t": "2026-11-29T21:23:34Z",
-          "r": 12
-        },
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Nico Collins",
-      "description": "Social media is buzzing over Nico Collins' 102-yard game that helped power the Texans to an overtime comeback win against the Ravens.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Nico%20Collins",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.TQ8cpeb3jktdDww8-bwqgQHaEs&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T21:23:34Z",
-      "first_seen": "2026-11-29T21:23:34Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "seahawks",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Seahawks",
-      "description": "Social media is discussing the Seahawks as they prepare to face the 49ers amid roster updates and quarterback discussions.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Seahawks",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.pmvEw0W3h0lXO6tRLmV8GQHaE0&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T22:23:35Z",
-      "first_seen": "2026-11-29T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "david-bailey",
-      "rank": 18,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-11-29T19:23:32Z",
-          "r": 2
-        },
-        {
-          "t": "2026-11-29T20:23:32Z",
-          "r": 5
-        },
-        {
-          "t": "2026-11-29T21:23:34Z",
-          "r": 13
-        },
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -16,
-      "is_new": false,
-      "topic": "David Bailey",
-      "description": "Social media is talking about David Bailey setting a Jets rookie sack record and boosting his season total to 11.5 sacks.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/David%20Bailey",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.2DhaMVdLlUGofX/NgSKeWQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T19:23:32Z",
-      "first_seen": "2026-11-29T19:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "espa-a",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 19
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "España",
-      "description": "Social media is buzzing over news from Spain, covering the right-wing bloc's projected election majority and sports highlights like the Open de España.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Espa%C3%B1a",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.6L2pc5hDZR3kL469TnY49QHaLG&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T22:23:35Z",
-      "first_seen": "2026-11-29T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "skol",
-      "rank": 20,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-11-29T20:23:32Z",
-          "r": 11
-        },
-        {
-          "t": "2026-11-29T21:23:34Z",
-          "r": 14
-        },
-        {
-          "t": "2026-11-29T22:23:35Z",
-          "r": 20
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "#SKOL",
-      "description": "",
-      "description_source": "",
-      "url": "https://sotwe.com/search/%23SKOL",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-11-29T20:23:32Z",
-      "first_seen": "2026-11-29T20:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T22:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-11-29T23:23:47Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     }
