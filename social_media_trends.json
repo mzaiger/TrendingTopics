@@ -1,7 +1,7 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-11-29T06:24:56Z",
+  "updated": "2026-11-29T07:24:48Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
@@ -28,12 +28,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 1
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 1
         }
       ],
       "rank_change": 3,
       "is_new": false,
       "topic": "Bama",
-      "description": "Alabama is trending on social media following a sloppy, season-defining 30-23 loss to Auburn in the Iron Bowl, which severely damages their College Football Playoff hopes.",
+      "description": "Alabama's college football playoff hopes suffered a major blow following a disappointing Iron Bowl defeat to Auburn.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Bama",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.ezq2rWsXm9eRjfBCT2SFqAHaE8&pid=15.1",
@@ -42,18 +46,18 @@
       "started_trending": "2026-11-29T03:23:32Z",
       "first_seen": "2026-11-29T03:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "auburn",
       "rank": 2,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-11-29T01:23:34Z",
@@ -78,12 +82,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 2
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 2
         }
       ],
-      "rank_change": 1,
+      "rank_change": 0,
       "is_new": false,
       "topic": "Auburn",
-      "description": "Auburn is trending after pulling off a historic 30-23 upset over No. 6 Alabama in Tuscaloosa to win the 91st Iron Bowl, their first win there since 2010.",
+      "description": "Auburn pulled off a historic 30-23 upset against No. 6 Alabama in Tuscaloosa to win the 91st Iron Bowl.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Auburn",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.mCCeEbZFy30jIaNhLshUaA&pid=15.1",
@@ -92,28 +100,32 @@
       "started_trending": "2026-11-29T01:23:34Z",
       "first_seen": "2026-11-29T01:23:34Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "iowa",
       "rank": 3,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
       "rank_history": [
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 3
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 3
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Iowa",
-      "description": "Iowa is trending as fans discuss tiebreakers that kept the football team out of the Big Ten Championship game, alongside news that EPA testing showed no increased lead levels in drinking water.",
+      "description": "Iowa football missed out on the Big Ten Championship Game due to tiebreakers, while Iowa State secured a victory in Farmageddon.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Iowa",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.AiLgzSRXizvX0lIU5L976gHaIF&pid=15.1",
@@ -122,16 +134,54 @@
       "started_trending": "2026-11-29T06:23:31Z",
       "first_seen": "2026-11-29T06:23:31Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mike-love",
+      "rank": 4,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 8
+        },
+        {
+          "t": "2026-11-29T06:23:31Z",
+          "r": 5
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 4
+        }
+      ],
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "Mike Love",
+      "description": "Mike Love, the polarizing co-founder and singer of the Beach Boys, has passed away at the age of 85.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Mike%20Love",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.BHk8WN5MHtDrEliuxbr/yQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
+      "published": null,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "washington",
-      "rank": 4,
+      "rank": 5,
       "previous_rank": 11,
       "rank_4h_ago": 11,
       "rank_history": [
@@ -146,12 +196,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 4
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 5
         }
       ],
-      "rank_change": 7,
+      "rank_change": 6,
       "is_new": false,
       "topic": "Washington",
-      "description": "Washington is trending after beating Oregon 33-27 in a double-overtime thriller, dashing the Ducks' postseason hopes and sending UCLA and Indiana to the Big Ten title game.",
+      "description": "Washington stunned Oregon with a 33-27 double-overtime victory, dashing the Ducks' postseason and playoff hopes.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Washington",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.-FIV2Vy91h-Cg0WtOz-lpQEsEs&pid=15.1",
@@ -160,44 +214,10 @@
       "started_trending": "2026-11-29T04:23:32Z",
       "first_seen": "2026-11-29T04:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mike-love",
-      "rank": 5,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-11-29T05:23:31Z",
-          "r": 8
-        },
-        {
-          "t": "2026-11-29T06:23:31Z",
-          "r": 5
-        }
-      ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Mike Love",
-      "description": "Mike Love is trending on social media following news that the polarizing Beach Boys co-founder and singer has died at the age of 85.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Mike%20Love",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.BHk8WN5MHtDrEliuxbr/yQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T05:23:31Z",
-      "first_seen": "2026-11-29T05:23:31Z",
-      "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -218,12 +238,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 6
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 6
         }
       ],
       "rank_change": 0,
       "is_new": false,
       "topic": "DeBoer",
-      "description": "Kalen DeBoer is trending as social media reacts to Alabama's disappointing Iron Bowl loss to Auburn, raising questions about his play calling, offensive breakdowns, and potential buyout.",
+      "description": "Alabama coach Kalen DeBoer faced heavy scrutiny and questions regarding his buyout following the team's crushing Iron Bowl loss.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/DeBoer",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.OGFeJLGLvhqhgL7UklDViQ&pid=15.1",
@@ -232,7 +256,79 @@
       "started_trending": "2026-11-29T04:23:32Z",
       "first_seen": "2026-11-29T04:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "grubb",
+      "rank": 7,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 7
+        },
+        {
+          "t": "2026-11-29T06:23:31Z",
+          "r": 8
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 7
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Grubb",
+      "description": "Ryan Grubb and Alabama's coaching staff drew intense criticism after offensive breakdowns and a costly fumble contributed to the Iron Bowl loss.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Grubb",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.2KpPLai16XDEMEsKTfjmAQHaF7&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
+      "published": null,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "beach-boys",
+      "rank": 8,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
+      "rank_history": [
+        {
+          "t": "2026-11-29T06:23:31Z",
+          "r": 13
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 8
+        }
+      ],
+      "rank_change": 5,
+      "is_new": false,
+      "topic": "Beach Boys",
+      "description": "Fans and media paid tribute following the death of Mike Love, co-founder and longtime mainstay of the Beach Boys, at age 85.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Beach%20Boys",
+      "image_url": "https://ts1.explicit.bing.net/th?id=OIP.9XcYKXffzeQvd4Vyn_uKqAAAAA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T06:23:31Z",
+      "first_seen": "2026-11-29T06:23:31Z",
+      "published": null,
+      "last_seen": "2026-11-29T07:23:32Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -241,18 +337,10 @@
     },
     {
       "id": "survivorseries",
-      "rank": 7,
+      "rank": 9,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-11-29T00:23:44Z",
-          "r": 1
-        },
-        {
-          "t": "2026-11-29T00:45:35Z",
-          "r": 1
-        },
         {
           "t": "2026-11-29T01:23:34Z",
           "r": 1
@@ -276,12 +364,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 7
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 9
         }
       ],
-      "rank_change": -6,
+      "rank_change": -8,
       "is_new": false,
       "topic": "#SurvivorSeries",
-      "description": "Survivor Series is trending following the results of WWE Survivor Series WarGames 2026, including Rey Mysterio announcing his retirement date and major takeaways from the event.",
+      "description": "WWE Survivor Series 2026 delivered major results featuring WarGames matches, a victorious Bloodline, and new title aspirations.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/%23SurvivorSeries",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.I/2xWF9lBxpfPKgGoKIrGA&pid=15.1",
@@ -290,74 +382,10 @@
       "started_trending": "2026-11-28T22:23:32Z",
       "first_seen": "2026-11-28T22:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "grubb",
-      "rank": 8,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-11-29T05:23:31Z",
-          "r": 7
-        },
-        {
-          "t": "2026-11-29T06:23:31Z",
-          "r": 8
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Grubb",
-      "description": "Grubb is trending as Alabama fans react on social media to the team's season-ending Iron Bowl defeat against Auburn and question the coaching staff's play calling.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Grubb",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.2KpPLai16XDEMEsKTfjmAQHaF7&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T05:23:31Z",
-      "first_seen": "2026-11-29T05:23:31Z",
-      "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "baylor",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T06:23:31Z",
-          "r": 9
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Baylor",
-      "description": "Baylor is trending following their recent basketball win over Seton Hall, a narrow football loss to Houston, and the hiring of Jeff Traylor as their new football coach.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Baylor",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-11-29T06:23:31Z",
-      "first_seen": "2026-11-29T06:23:31Z",
-      "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 9,
+      "volume": "9hr trend",
+      "volume_value": 9,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -378,12 +406,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 10
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 10
         }
       ],
       "rank_change": 4,
       "is_new": false,
       "topic": "War Eagle",
-      "description": "War Eagle is trending as Auburn fans celebrate their team's massive upset victory over rival Alabama in the 91st annual Iron Bowl.",
+      "description": "Auburn fans celebrated wildly across social media and downtown areas after pulling off a stunning Iron Bowl upset against Alabama.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/War%20Eagle",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.7iktbx__J-HepvsMpq8TmgAAAA&pid=15.1",
@@ -392,7 +424,41 @@
       "started_trending": "2026-11-29T04:23:32Z",
       "first_seen": "2026-11-29T04:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "baylor",
+      "rank": 11,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-11-29T06:23:31Z",
+          "r": 9
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Baylor",
+      "description": "Houston rallied in dramatic walk-off fashion to secure a 30-27 victory over Baylor in their college football matchup.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Baylor",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.vuSX06tQaGD/uHkQkKJERw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T06:23:31Z",
+      "first_seen": "2026-11-29T06:23:31Z",
+      "published": null,
+      "last_seen": "2026-11-29T07:23:32Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -401,7 +467,7 @@
     },
     {
       "id": "war-damn-eagle",
-      "rank": 11,
+      "rank": 12,
       "previous_rank": 13,
       "rank_4h_ago": 13,
       "rank_history": [
@@ -416,12 +482,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 11
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 12
         }
       ],
-      "rank_change": 2,
+      "rank_change": 1,
       "is_new": false,
       "topic": "War Damn Eagle",
-      "description": "War Damn Eagle is trending on social media as Auburn supporters celebrate their football team's major Iron Bowl upset win over Alabama.",
+      "description": "Auburn supporters flooded social media with celebratory posts after the team's massive Iron Bowl upset victory over rival Alabama.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/War%20Damn%20Eagle",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.7iktbx__J-HepvsMpq8TmgAAAA&pid=15.1",
@@ -430,16 +500,16 @@
       "started_trending": "2026-11-29T04:23:32Z",
       "first_seen": "2026-11-29T04:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "alex-golesh",
-      "rank": 12,
+      "rank": 13,
       "previous_rank": 8,
       "rank_4h_ago": 8,
       "rank_history": [
@@ -454,12 +524,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 12
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 13
         }
       ],
-      "rank_change": -4,
+      "rank_change": -5,
       "is_new": false,
       "topic": "Alex Golesh",
-      "description": "Alex Golesh is trending after leading Auburn to a massive upset win over No. 6 Alabama in his first-ever Iron Bowl matchup.",
+      "description": "Alex Golesh celebrated emotionally with reporters after leading Auburn to a massive upset victory over Alabama in his first Iron Bowl.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Alex%20Golesh",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.gMKJLFZTPPEe8fBUGopZBg&pid=15.1",
@@ -468,80 +542,16 @@
       "started_trending": "2026-11-29T04:23:32Z",
       "first_seen": "2026-11-29T04:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "beach-boys",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-29T06:23:31Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Beach Boys",
-      "description": "The Beach Boys are trending following the death of co-founder and longtime singer Mike Love at age 85 in Malibu.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Beach%20Boys",
-      "image_url": "https://ts1.explicit.bing.net/th?id=OIP.9XcYKXffzeQvd4Vyn_uKqAAAAA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T06:23:31Z",
-      "first_seen": "2026-11-29T06:23:31Z",
-      "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "raiola",
-      "rank": 14,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
-      "rank_history": [
-        {
-          "t": "2026-11-29T05:23:31Z",
-          "r": 12
-        },
-        {
-          "t": "2026-11-29T06:23:31Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Raiola",
-      "description": "Dylan Raiola is trending as football fans discuss his performance for Oregon, including touchdown passes and a crucial matchup against Washington with a Big Ten Championship berth on the line.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Raiola",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.9E622dvA8ng9e2M9CkKrRw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T05:23:31Z",
-      "first_seen": "2026-11-29T05:23:31Z",
-      "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "dan-lanning",
-      "rank": 15,
+      "rank": 14,
       "previous_rank": 15,
       "rank_4h_ago": 15,
       "rank_history": [
@@ -556,12 +566,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 15
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 14
         }
       ],
-      "rank_change": 0,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Dan Lanning",
-      "description": "Dan Lanning is trending on social media after the Oregon Ducks suffered a playoff-eliminating, double-overtime loss to Washington.",
+      "description": "Oregon coach Dan Lanning addressed reporters after his team's dramatic, playoff-eliminating double-overtime loss to Washington.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Dan%20Lanning",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.YM89AZFksSU4wYk9Dbi2KQ&pid=15.1",
@@ -570,10 +584,48 @@
       "started_trending": "2026-11-29T04:23:32Z",
       "first_seen": "2026-11-29T04:23:32Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "raiola",
+      "rank": 15,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-11-29T05:23:31Z",
+          "r": 12
+        },
+        {
+          "t": "2026-11-29T06:23:31Z",
+          "r": 14
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 15
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Raiola",
+      "description": "Dylan Raiola connected on key touchdown passes as Oregon fought to keep its Big Ten championship hopes alive.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Raiola",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.9E622dvA8ng9e2M9CkKrRw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T05:23:31Z",
+      "first_seen": "2026-11-29T05:23:31Z",
+      "published": null,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -590,12 +642,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 16
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 16
         }
       ],
       "rank_change": 0,
       "is_new": false,
       "topic": "Iron Bowl",
-      "description": "The Iron Bowl is trending after Auburn defeated No. 6 Alabama 30-23 in a stunning upset that puts the Crimson Tide's College Football Playoff hopes in serious jeopardy.",
+      "description": "Auburn defeated No. 6 Alabama 30-23 in the 91st Iron Bowl, severely damaging the Crimson Tide's College Football Playoff chances.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Iron%20Bowl",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.Fwz3p8rC4VYMv6Xr7UYVow&pid=15.1",
@@ -604,10 +660,10 @@
       "started_trending": "2026-11-29T05:23:31Z",
       "first_seen": "2026-11-29T05:23:31Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -624,6 +680,10 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 17
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 17
         }
       ],
       "rank_change": -3,
@@ -638,10 +698,10 @@
       "started_trending": "2026-11-29T05:23:31Z",
       "first_seen": "2026-11-29T05:23:31Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -658,12 +718,16 @@
         {
           "t": "2026-11-29T06:23:31Z",
           "r": 18
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 18
         }
       ],
       "rank_change": 1,
       "is_new": false,
       "topic": "Ducks",
-      "description": "The Ducks are trending on social media after their Big Ten title and College Football Playoff hopes were dashed following a dramatic double-overtime loss to Washington.",
+      "description": "Oregon's Big Ten title and playoff hopes were dashed following a heart-wrenching double-overtime loss to Washington.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Ducks",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.4BeJyK9k1jI1y5RVNaWJog&pid=15.1",
@@ -672,28 +736,62 @@
       "started_trending": "2026-11-29T05:23:31Z",
       "first_seen": "2026-11-29T05:23:31Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "big-ten",
+      "id": "big-10",
       "rank": 19,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-11-29T06:23:31Z",
+          "t": "2026-11-29T07:23:32Z",
           "r": 19
         }
       ],
       "rank_change": null,
       "is_new": true,
+      "topic": "Big 10",
+      "description": "Indiana and UCLA officially secured their spots to meet in the final Big Ten Football Championship Game after Washington upset Oregon.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Big%2010",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.qiEDWp16XjV5ITVYM6OzbAHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T07:23:32Z",
+      "first_seen": "2026-11-29T07:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T07:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "big-ten",
+      "rank": 20,
+      "previous_rank": 19,
+      "rank_4h_ago": 19,
+      "rank_history": [
+        {
+          "t": "2026-11-29T06:23:31Z",
+          "r": 19
+        },
+        {
+          "t": "2026-11-29T07:23:32Z",
+          "r": 20
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
       "topic": "Big Ten",
-      "description": "The Big Ten is trending as Indiana and UCLA prepare to meet in the conference championship game following a dramatic conclusion to the regular season.",
+      "description": "Indiana and UCLA are set to face off in the Big Ten Championship Game after late-season scenarios shook up the conference standings.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Big%20Ten",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.tiamJiZH7uN9fGyrhhnMFAHaEK&pid=15.1",
@@ -702,45 +800,7 @@
       "started_trending": "2026-11-29T06:23:31Z",
       "first_seen": "2026-11-29T06:23:31Z",
       "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "byrum-brown",
-      "rank": 20,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
-      "rank_history": [
-        {
-          "t": "2026-11-29T04:23:32Z",
-          "r": 9
-        },
-        {
-          "t": "2026-11-29T05:23:31Z",
-          "r": 15
-        },
-        {
-          "t": "2026-11-29T06:23:31Z",
-          "r": 20
-        }
-      ],
-      "rank_change": -11,
-      "is_new": false,
-      "topic": "Byrum Brown",
-      "description": "Byrum Brown is trending after powering Auburn to an Iron Bowl victory over No. 6 Alabama, which included setting an Auburn record with a touchdown run.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Byrum%20Brown",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.KaQAEbTIiVtrcR8-No5MBAHaEH&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-29T04:23:32Z",
-      "first_seen": "2026-11-29T04:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-29T06:23:31Z",
+      "last_seen": "2026-11-29T07:23:32Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
