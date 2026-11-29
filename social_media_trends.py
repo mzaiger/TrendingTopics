@@ -3,7 +3,9 @@
 Social media trends: US top 20 -> social_media_trends.json
 
   1. Trend list from an Apify actor (one call, promoted/paid trends dropped).
-  2. Context for each topic: recent posts (Sotwe) + last-24h news headlines (Google News RSS).
+  2. Context for each topic: its last-24h news headlines (Google News RSS).
+     Topics with Chinese characters, topics starting with "#" and me_irl / meirl are skipped
+     (tc.skip_enrichment): no context, no description, no picture.
   3. ONE Gemini call (the only one per run) writes a short description for every topic and the
      best image search words for new topics.
   4. Rank = the platform's own rank. Rank change vs the last run, and the date it first
@@ -33,19 +35,16 @@ import xml.etree.ElementTree as ET
 from urllib.parse import quote
 
 import requests
-from bs4 import BeautifulSoup
 
 import schedule
 import trend_common as tc
 
-sotwe = "https://sotwe.com"
-SOTWE = "https://www.sotwe.com"
+sotwe = "https://sotwe.com"          # only used for the link each tile opens
 NEWS_RSS = "https://news.google.com/rss/search"
 
 TOP_N = 20
-MAX_CHARS = 1500          # post text sent to Gemini per topic (all topics share one prompt)
 MAX_HEADLINES = 5
-PAGE_DELAY = 2.0          # seconds between requests to the same sites (be polite)
+PAGE_DELAY = 2.0          # seconds between news requests (be polite)
 
 # The one place the Apify actor ids appear (the ids themselves are fixed by Apify).
 # Primary: lurkapi, $0.05 per 1,000 trends, no start fee (20 trends = $0.001 a run, about $0.72 for a
@@ -62,17 +61,8 @@ APIFY_MAX_CHARGE = os.environ.get("APIFY_MAX_CHARGE_USD", "0.02")
 REDDIT_FILE = os.environ.get("REDDIT_FILE", "reddit_trends.json")   # read only, to pick the schedule
 OUT_FILE = os.environ.get("OUT_FILE", "social_media_trends.json")
 
-# Where the posts start and stop on a Sotwe topic page
-START_MARKERS = ("Tweets including", "Top Tweets for")
-END_MARKERS = ("Last Seen Hashtags", "Trends for you", "Most Popular Users")
-NOISE_LINES = re.compile(
-    r"^(\d+(\.\d+)?[KMB]?|Share|See More|Download (Image|Video|GIF)|"
-    r"Ad-Free Browsing|Enjoy Sotwe.*|Subscribe now)$",
-    re.IGNORECASE,
-)
-
 TASK = ("explain in one or two sentences why it is trending right now on social media in the "
-        "United States, using the recent posts and news headlines shown.")
+        "United States, using the news headlines shown.")
 
 
 # --------------------------------------------------------------------------- trends
@@ -124,7 +114,6 @@ def _normalize(items: list) -> list[dict]:
         out.append({
             "topic": topic,
             "query": query,
-            "is_hashtag": bool(it.get("isHashtag")) or topic.startswith("#"),
             "url": f"{sotwe}/search/{quote(query, safe='')}",
         })
         if len(out) == TOP_N:
@@ -153,39 +142,13 @@ def get_trends() -> tuple[list[dict], str]:
     raise last if last else ValueError("No Apify actor configured")
 
 
-# ----------------------------------------------------------------- context: posts
+# ----------------------------------------------------------------- search text
 
 def clean_query(q: str) -> str:
-    """Search text for the sotwe/Sotwe links: no double quotes, and '+' (how X encodes a
-    space in its query strings) turned back into a space."""
+    """Search text for the topic links and the news lookup: no double quotes, and '+' (how the
+    platform encodes a space in its query strings) turned back into a space."""
     q = (q or "").replace('"', "").replace("\u201c", "").replace("\u201d", "").replace("+", " ")
     return re.sub(r"\s+", " ", q).strip()
-
-
-def sotwe_url(t: dict) -> str:
-    q = t["query"].lstrip("#")
-    kind = "hashtag" if t["is_hashtag"] else "search"
-    return f"{SOTWE}/{kind}/{quote(q, safe='')}?lang=en"
-
-
-def get_post_text(t: dict) -> str:
-    """Readable text of the posts on the topic's Sotwe page, trimmed for the LLM."""
-    r = requests.get(sotwe_url(t), headers=tc.HEADERS, timeout=30)
-    r.raise_for_status()
-    soup = BeautifulSoup(r.text, "html.parser")
-    for tag in soup(["script", "style", "noscript", "footer"]):
-        tag.decompose()
-    text = soup.get_text("\n", strip=True)
-
-    starts = [text.find(m) for m in START_MARKERS if m in text]
-    if not starts:
-        return ""          # no posts section found - don't send page chrome to Gemini
-    text = text[min(starts):]
-    ends = [text.find(m) for m in END_MARKERS if m in text]
-    if ends:
-        text = text[:min(ends)]
-    lines = [ln for ln in text.splitlines() if ln.strip() and not NOISE_LINES.match(ln.strip())]
-    return "\n".join(lines)[:MAX_CHARS]
 
 
 # ----------------------------------------------------------------- context: news
@@ -252,28 +215,20 @@ def main() -> int:
         return 1
     tc.info(f"Got {len(trends)} trends: {', '.join(t['topic'] for t in trends)}")
 
-    # 1) Gather context for every topic
-    sotwe_blocked = False
+    # 1) Gather context for every topic: its last-24h news headlines
     raw = []
     for pos, t in enumerate(trends):
         tc.info(f"[{pos + 1}/{len(trends)}] {t['topic']}")
-        posts, news = "", ""
-        time.sleep(PAGE_DELAY)
-        if not sotwe_blocked:
+        news = ""
+        if tc.skip_enrichment(t["topic"]):
+            # hashtag / Chinese / me_irl: no news, so no description and no picture later
+            tc.info("  no description or picture for this topic - skipping the lookups.")
+        else:
+            time.sleep(PAGE_DELAY)
             try:
-                posts = get_post_text(t)
-            except requests.HTTPError as e:
-                if e.response is not None and e.response.status_code == 403:
-                    sotwe_blocked = True
-                    tc.warn("  Sotwe blocked this IP (403); using news headlines only from here on.")
-                else:
-                    tc.warn(f"  Sotwe fetch failed: {e}")
-            except requests.RequestException as e:
-                tc.warn(f"  Sotwe fetch failed: {e}")
-        try:
-            news = get_headlines(t)
-        except (requests.RequestException, ET.ParseError) as e:
-            tc.warn(f"  News fetch failed: {e}")
+                news = get_headlines(t)
+            except (requests.RequestException, ET.ParseError) as e:
+                tc.warn(f"  News fetch failed: {e}")
 
         raw.append({
             "id": tc.slugify(t["topic"]),
@@ -285,9 +240,8 @@ def main() -> int:
             "source_start": None,          # the platform doesn't say; first_seen is used
             "volume_unit": "hours",        # volume line = hours trending
             "extra": {},
-            "_has_context": len(posts) + len(news) > 40,
-            "_material": f"Recent posts:\n{posts or '(none available)'}\n\n"
-                         f"Recent news headlines:\n{news or '(none available)'}",
+            "_has_context": len(news) > 40,
+            "_material": f"Recent news headlines:\n{news or '(none available)'}",
         })
     tc.unique_ids(raw)
 

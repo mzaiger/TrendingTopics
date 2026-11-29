@@ -183,6 +183,29 @@ def unique_ids(raw_items: list[dict]) -> None:
             it["id"] = f"{base}-{n + 1}"
 
 
+# ------------------------------------------------ topics that get no description or picture
+
+# These topics stay on the page but are never looked up (hashtags and the like are mostly garbage in,
+# garbage out): no Gemini description, no feed text, no news fetch, no DuckDuckGo search and
+# no feed thumbnail either. Every step that writes a description or finds a picture asks this one
+# function, so the rule only lives here.
+_HAN = re.compile("[\u3100-\u312f\u31a0-\u31bf\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff"
+                  "\U00020000-\U0002fa1f]")
+_ME_IRL = re.compile(r"^[\W_]*me[\s_.\-]*irl(?![A-Za-z0-9])", re.I)
+
+
+def skip_enrichment(topic: Any) -> bool:
+    """True when a topic gets NO description and NO picture:
+      * it contains Chinese characters (Han ideographs or Bopomofo; Japanese kanji match too)
+      * it starts with "#" (hashtags are usually garbage)
+      * it starts with "me_irl" / "meirl" / "me irl" (Reddit's one-word meme titles)
+    """
+    t = str(topic or "").strip()
+    if not t:
+        return False
+    return t.startswith(("#", "\uff03")) or bool(_HAN.search(t)) or bool(_ME_IRL.match(t))
+
+
 # --------------------------------------------------------- ranking + history bookkeeping
 
 MOVE_HOURS = 4          # rank movement is measured against the rank this many hours ago
@@ -306,6 +329,8 @@ def finalize(raw_items: list[dict], previous_doc: dict, *, rank_mode: str,
             "volume_unit": unit,
             "extra": it.get("extra") or {},
         }
+        if skip_enrichment(it["topic"]):      # hashtag / Chinese / me_irl: no description at all
+            final["description"] = final["description_source"] = ""
         for k, v in it.items():          # keep private "_..." keys for the image step
             if k.startswith("_"):
                 final[k] = v
@@ -340,7 +365,7 @@ def reuse_previous(raw_items: list[dict], previous_doc: dict) -> int:
     prev = {x.get("id"): x for x in (previous_doc.get("items") or []) if isinstance(x, dict)}
     n = 0
     for it in raw_items:
-        if it.get("description"):
+        if it.get("description") or skip_enrichment(it["topic"]):
             continue
         p = prev.get(it["id"])
         if p and p.get("description") and p.get("description_source") != "template":
@@ -352,7 +377,7 @@ def reuse_previous(raw_items: list[dict], previous_doc: dict) -> int:
 
 def apply_templates(raw_items: list[dict]) -> None:
     for it in raw_items:
-        if not it.get("description") and it.get("_template"):
+        if not it.get("description") and it.get("_template") and not skip_enrichment(it["topic"]):
             it["description"] = it["_template"]
             it["description_source"] = "template"
 
@@ -476,12 +501,14 @@ def items_needing_images(raw_items: list[dict], previous_doc: dict, limit: int) 
         old["image_url"] for it in raw_items
         for old in [prev.get(it["id"])]
         if old and old.get("image_url") and old.get("image_source") == DDG_SOURCE
-        and not old.get("image_verified")
+        and not old.get("image_verified") and not skip_enrichment(it["topic"])
     ]
     if unverified:
         CHECKER.audit(unverified)
     out = []
     for it in raw_items:
+        if skip_enrichment(it["topic"]):
+            continue
         old = prev.get(it["id"])
         if old and old.get("image_url") and old.get("image_source") == DDG_SOURCE:
             if old.get("image_verified") or CHECKER.status(old["image_url"]) is not False:
@@ -534,6 +561,8 @@ def gemini_enrich(desc_targets: list[dict], image_targets: list[dict], task: str
                    search words out). A keyword fallback is set first, in case Gemini can't help.
     Items can be in both lists. Returns the model used, or None if no call was made / it failed.
     """
+    desc_targets = [t for t in desc_targets if not skip_enrichment(t["topic"])]
+    image_targets = [t for t in image_targets if not skip_enrichment(t["topic"])]
     for t in image_targets:
         t["_image_query"] = heuristic_query(t["topic"], t.get("description", ""))
     desc_ids = {id(t) for t in desc_targets}
@@ -848,7 +877,7 @@ class ImageFinder:
         """A verified picture for the topic, or None. Tries the best-ranked candidates in turn
         (each is downloaded and checked), then a plainer search with just the topic."""
         q = re.sub(r"\s+", " ", query or "").replace('"', "").strip()[:200]
-        if not q or not self.enabled or self.blocked:
+        if not q or not self.enabled or self.blocked or skip_enrichment(q if topic is None else topic):
             return None
         key = f"{q.lower()}|{(topic or '').lower()}"
         if key in self.cache:
@@ -908,6 +937,10 @@ def apply_images(items: list[dict], previous_doc: dict, finder: ImageFinder) -> 
     else leave it empty so the next run tries again. Broken / placeholder pictures are never kept."""
     prev = {x.get("id"): x for x in (previous_doc.get("items") or []) if isinstance(x, dict)}
     for it in items:
+        if skip_enrichment(it["topic"]):      # hashtag / Chinese / me_irl: leave the picture empty
+            it["image_url"] = it["image_source"] = ""
+            it["image_verified"] = False
+            continue
         old = prev.get(it["id"])
         old_url = (old or {}).get("image_url") or ""
         if old_url and old.get("image_source") == DDG_SOURCE:
