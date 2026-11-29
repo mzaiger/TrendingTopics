@@ -1,7 +1,7 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-11-28T23:24:48Z",
+  "updated": "2026-11-29T00:27:48Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
@@ -20,6 +20,10 @@
         {
           "t": "2026-11-28T23:23:30Z",
           "r": 1
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 1
         }
       ],
       "rank_change": 10,
@@ -34,26 +38,30 @@
       "started_trending": "2026-11-28T22:23:32Z",
       "first_seen": "2026-11-28T22:23:32Z",
       "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "ucla",
       "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-11-28T23:23:30Z",
           "r": 2
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 2
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "UCLA",
       "description": "Social media is buzzing ahead of the USC-UCLA football showdown, which was preceded by a Southern California earthquake and the USC marching band being benched.",
       "description_source": "gemini",
@@ -64,23 +72,57 @@
       "started_trending": "2026-11-28T23:23:30Z",
       "first_seen": "2026-11-28T23:23:30Z",
       "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "clemson",
+      "rank": 3,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-11-28T22:23:32Z",
+          "r": 5
+        },
+        {
+          "t": "2026-11-28T23:23:30Z",
+          "r": 6
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "Clemson",
+      "description": "A benches-clearing brawl erupted during the rivalry game between Clemson and South Carolina following a late hit on the field.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Clemson",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.TN1EFkJFqdx-3U6ZQ_lm6AHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-28T22:23:32Z",
+      "first_seen": "2026-11-28T22:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "michigan",
-      "rank": 3,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
+      "rank": 4,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-11-28T18:23:36Z",
-          "r": 2
-        },
         {
           "t": "2026-11-28T19:23:31Z",
           "r": 1
@@ -100,9 +142,13 @@
         {
           "t": "2026-11-28T23:23:30Z",
           "r": 3
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 4
         }
       ],
-      "rank_change": -1,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Michigan",
       "description": "Ohio State's 45-0 shutout victory over Michigan has sparked widespread discussion online about the rivalry and the future of the Wolverines.",
@@ -114,66 +160,110 @@
       "started_trending": "2026-11-28T18:23:36Z",
       "first_seen": "2026-11-28T18:23:36Z",
       "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "jeremiah-smith",
-      "rank": 4,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
+      "id": "beamer",
+      "rank": 5,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-11-28T18:23:36Z",
+          "t": "2026-11-29T00:23:44Z",
           "r": 5
-        },
-        {
-          "t": "2026-11-28T19:23:31Z",
-          "r": 6
-        },
-        {
-          "t": "2026-11-28T20:23:34Z",
-          "r": 3
-        },
-        {
-          "t": "2026-11-28T21:23:32Z",
-          "r": 2
-        },
-        {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 2
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 4
         }
       ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Jeremiah Smith",
-      "description": "Ohio State's Jeremiah Smith is trending after a standout performance against Michigan where he broke Big Ten records and strengthened his Heisman case.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Jeremiah%20Smith",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.ZnOhUOWaQx42P7k4rnJ/Jw&pid=15.1",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Beamer",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/Beamer",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.y17cRns-KjyJ5AAfdjqNlwHaEK&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-28T18:23:36Z",
-      "first_seen": "2026-11-28T18:23:36Z",
+      "started_trending": "2026-11-29T00:23:44Z",
+      "first_seen": "2026-11-29T00:23:44Z",
       "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "dabo",
+      "rank": 6,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 6
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Dabo",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/Dabo",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.P3XuszNUWeTqCHZ44VmLdw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T00:23:44Z",
+      "first_seen": "2026-11-29T00:23:44Z",
+      "published": null,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "austin-simmons",
+      "rank": 7,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
+      "rank_history": [
+        {
+          "t": "2026-11-28T23:23:30Z",
+          "r": 17
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 7
+        }
+      ],
+      "rank_change": 10,
+      "is_new": false,
+      "topic": "Austin Simmons",
+      "description": "Austin Simmons and the Mizzou football team are drawing attention during their matchup against Oklahoma.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Austin%20Simmons",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.O4RgNaCV0uR3TBeyi35T7gEsDH&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-28T23:23:30Z",
+      "first_seen": "2026-11-28T23:23:30Z",
+      "published": null,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "heisman",
-      "rank": 5,
+      "rank": 8,
       "previous_rank": 11,
       "rank_4h_ago": 11,
       "rank_history": [
@@ -192,9 +282,13 @@
         {
           "t": "2026-11-28T23:23:30Z",
           "r": 5
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 8
         }
       ],
-      "rank_change": 6,
+      "rank_change": 3,
       "is_new": false,
       "topic": "Heisman",
       "description": "Jeremiah Smith has surged to become the runaway Heisman Trophy favorite following his monster game in Ohio State's rout of Michigan.",
@@ -206,41 +300,67 @@
       "started_trending": "2026-11-28T20:23:34Z",
       "first_seen": "2026-11-28T20:23:34Z",
       "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "clemson",
-      "rank": 6,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
+      "id": "wargames",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 5
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 6
+          "t": "2026-11-29T00:23:44Z",
+          "r": 9
         }
       ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Clemson",
-      "description": "A benches-clearing brawl erupted during the rivalry game between Clemson and South Carolina following a late hit on the field.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Clemson",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.TN1EFkJFqdx-3U6ZQ_lm6AHaE8&pid=15.1",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#WarGames",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/%23WarGames",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.8hoSwFwk7fduBdhSQ5KfXgHaLH&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-28T22:23:32Z",
-      "first_seen": "2026-11-28T22:23:32Z",
+      "started_trending": "2026-11-29T00:23:44Z",
+      "first_seen": "2026-11-29T00:23:44Z",
       "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "penn-state",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Penn State",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/Penn%20State",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.0krxIojqnWdqxDMqYq3n7AAAAA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T00:23:44Z",
+      "first_seen": "2026-11-29T00:23:44Z",
+      "published": null,
+      "last_seen": "2026-11-29T00:23:44Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -249,7 +369,7 @@
     },
     {
       "id": "vesia",
-      "rank": 7,
+      "rank": 11,
       "previous_rank": 18,
       "rank_4h_ago": 18,
       "rank_history": [
@@ -260,9 +380,13 @@
         {
           "t": "2026-11-28T23:23:30Z",
           "r": 7
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 11
         }
       ],
-      "rank_change": 11,
+      "rank_change": 7,
       "is_new": false,
       "topic": "Vesia",
       "description": "Left-handed reliever Alex Vesia is reportedly joining the Mets on a three-year, $39 million deal.",
@@ -274,7 +398,117 @@
       "started_trending": "2026-11-28T22:23:32Z",
       "first_seen": "2026-11-28T22:23:32Z",
       "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "alexa",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Alexa",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/Alexa",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.ewfqev17mBzzTBjPmZYSKwHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T00:23:44Z",
+      "first_seen": "2026-11-29T00:23:44Z",
+      "published": null,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jeremiah-smith",
+      "rank": 13,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-11-28T19:23:31Z",
+          "r": 6
+        },
+        {
+          "t": "2026-11-28T20:23:34Z",
+          "r": 3
+        },
+        {
+          "t": "2026-11-28T21:23:32Z",
+          "r": 2
+        },
+        {
+          "t": "2026-11-28T22:23:32Z",
+          "r": 2
+        },
+        {
+          "t": "2026-11-28T23:23:30Z",
+          "r": 4
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 13
+        }
+      ],
+      "rank_change": -10,
+      "is_new": false,
+      "topic": "Jeremiah Smith",
+      "description": "Ohio State's Jeremiah Smith is trending after a standout performance against Michigan where he broke Big Ten records and strengthened his Heisman case.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Jeremiah%20Smith",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.ZnOhUOWaQx42P7k4rnJ/Jw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-28T18:23:36Z",
+      "first_seen": "2026-11-28T18:23:36Z",
+      "published": null,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "trent-pearman",
+      "rank": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 14
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Trent Pearman",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/Trent%20Pearman",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.L-TMF91rETo18OaLlLvHFgHaEY&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T00:23:44Z",
+      "first_seen": "2026-11-29T00:23:44Z",
+      "published": null,
+      "last_seen": "2026-11-29T00:23:44Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -283,7 +517,7 @@
     },
     {
       "id": "yankees",
-      "rank": 8,
+      "rank": 15,
       "previous_rank": 9,
       "rank_4h_ago": 9,
       "rank_history": [
@@ -294,9 +528,13 @@
         {
           "t": "2026-11-28T23:23:30Z",
           "r": 8
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 15
         }
       ],
-      "rank_change": 1,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Yankees",
       "description": "The Yankees are reportedly pursuing player acquisitions in free agency after missing out on key players to rival teams.",
@@ -308,16 +546,16 @@
       "started_trending": "2026-11-28T22:23:32Z",
       "first_seen": "2026-11-28T22:23:32Z",
       "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "mateer",
-      "rank": 9,
+      "rank": 16,
       "previous_rank": 6,
       "rank_4h_ago": 6,
       "rank_history": [
@@ -328,9 +566,13 @@
         {
           "t": "2026-11-28T23:23:30Z",
           "r": 9
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 16
         }
       ],
-      "rank_change": -3,
+      "rank_change": -10,
       "is_new": false,
       "topic": "Mateer",
       "description": "College football fans are following the matchup between the Oklahoma Sooners and Missouri Tigers in their season finale.",
@@ -342,7 +584,97 @@
       "started_trending": "2026-11-28T22:23:32Z",
       "first_seen": "2026-11-28T22:23:32Z",
       "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "john-cena",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "John Cena",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/John%20Cena",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.0EdUcg919l1EGGoDpNnP7wHaDt&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T00:23:44Z",
+      "first_seen": "2026-11-29T00:23:44Z",
+      "published": null,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kevin-owens",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Kevin Owens",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/Kevin%20Owens",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.-SR5eRsw3cuKb_ttLnbySgHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T00:23:44Z",
+      "first_seen": "2026-11-29T00:23:44Z",
+      "published": null,
+      "last_seen": "2026-11-29T00:23:44Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mizzou",
+      "rank": 19,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 19
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Mizzou",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/Mizzou",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.gDZcmnrOAdXyQgC2mhFCygHaFk&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-29T00:23:44Z",
+      "first_seen": "2026-11-29T00:23:44Z",
+      "published": null,
+      "last_seen": "2026-11-29T00:23:44Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -351,7 +683,7 @@
     },
     {
       "id": "ohio-state",
-      "rank": 10,
+      "rank": 20,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -370,9 +702,13 @@
         {
           "t": "2026-11-28T23:23:30Z",
           "r": 10
+        },
+        {
+          "t": "2026-11-29T00:23:44Z",
+          "r": 20
         }
       ],
-      "rank_change": -5,
+      "rank_change": -15,
       "is_new": false,
       "topic": "Ohio State",
       "description": "Ohio State is trending across social media following a dominant 45-0 shutout victory over rival Michigan.",
@@ -384,382 +720,10 @@
       "started_trending": "2026-11-28T20:23:34Z",
       "first_seen": "2026-11-28T20:23:34Z",
       "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "cashman",
-      "rank": 11,
-      "previous_rank": 20,
-      "rank_4h_ago": 20,
-      "rank_history": [
-        {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 20
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 11
-        }
-      ],
-      "rank_change": 9,
-      "is_new": false,
-      "topic": "Cashman",
-      "description": "Minnesota Vikings linebacker Blake Cashman has been listed as questionable with a back injury ahead of their game against the Falcons.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Cashman",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.-mNcHdaHUaty6_2YoEZu3wHaK7&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-28T22:23:32Z",
-      "first_seen": "2026-11-28T22:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ryan-day",
-      "rank": 12,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-11-28T21:23:32Z",
-          "r": 5
-        },
-        {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 7
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 12
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Ryan Day",
-      "description": "Ohio State coach Ryan Day went viral with a profane, passionate postgame interview following his team's historic blowout win over Michigan.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Ryan%20Day",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.gXMsP2sDYrze0_5hFwSgPQHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-28T21:23:32Z",
-      "first_seen": "2026-11-28T21:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "morejon",
-      "rank": 13,
-      "previous_rank": 17,
-      "rank_4h_ago": 17,
-      "rank_history": [
-        {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 17
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 13
-        }
-      ],
-      "rank_change": 4,
-      "is_new": false,
-      "topic": "Morejon",
-      "description": "Reliever Adrián Morejón has reportedly agreed to a record-setting five-year, $115 million deal with the Blue Jays.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Morejon",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.ukyeir8Y3ebgwyb4LBfBQg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-28T22:23:32Z",
-      "first_seen": "2026-11-28T22:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "meek",
-      "rank": 14,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 15
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 14
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Meek",
-      "description": "Rapper Meek Mill is trending online after arguing that his track deserves diamond certification and commenting on American media.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Meek",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.6xujkZFJLemQshZdZzJWOQHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-28T22:23:32Z",
-      "first_seen": "2026-11-28T22:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "vini",
-      "rank": 15,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
-      "rank_history": [
-        {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 12
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Vini",
-      "description": "Real Madrid players like Vinícius Júnior are drawing attention following recent team roster decisions and match results.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Vini",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.wWEOiNKU0PMzKRIuxyaMZAAAAA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-28T22:23:32Z",
-      "first_seen": "2026-11-28T22:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "kyle-whittingham",
-      "rank": 16,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
-      "rank_history": [
-        {
-          "t": "2026-11-28T18:23:36Z",
-          "r": 9
-        },
-        {
-          "t": "2026-11-28T19:23:31Z",
-          "r": 4
-        },
-        {
-          "t": "2026-11-28T20:23:34Z",
-          "r": 6
-        },
-        {
-          "t": "2026-11-28T21:23:32Z",
-          "r": 6
-        },
-        {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 8
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Kyle Whittingham",
-      "description": "Kyle Whittingham is addressing his future and facing questions after Michigan's humiliating shutout loss to Ohio State.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Kyle%20Whittingham",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.RxkQ38uvOsygi9YqsO1Apw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-28T18:23:36Z",
-      "first_seen": "2026-11-28T18:23:36Z",
-      "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
+      "last_seen": "2026-11-29T00:23:44Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "austin-simmons",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Austin Simmons",
-      "description": "Austin Simmons and the Mizzou football team are drawing attention during their matchup against Oklahoma.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Austin%20Simmons",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.O4RgNaCV0uR3TBeyi35T7gEsDH&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-28T23:23:30Z",
-      "first_seen": "2026-11-28T23:23:30Z",
-      "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "earthquake",
-      "rank": 18,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-11-28T18:23:36Z",
-          "r": 1
-        },
-        {
-          "t": "2026-11-28T19:23:31Z",
-          "r": 2
-        },
-        {
-          "t": "2026-11-28T20:23:34Z",
-          "r": 2
-        },
-        {
-          "t": "2026-11-28T21:23:32Z",
-          "r": 7
-        },
-        {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 10
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -17,
-      "is_new": false,
-      "topic": "#Earthquake",
-      "description": "A magnitude 5.0 earthquake struck offshore near Los Angeles and the Manhattan Beach area, triggering an aftershock and drawing widespread attention online.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/%23Earthquake",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.vDK6EWppJnVIu4LAacOW1A&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-28T18:23:36Z",
-      "first_seen": "2026-11-28T18:23:36Z",
-      "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "real-madrid",
-      "rank": 19,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 16
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 19
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Real Madrid",
-      "description": "Real Madrid is trending after a 2-1 defeat to Deportivo Alavés snapped their 10-game winning streak.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Real%20Madrid",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.JYcosXMXEvwlAn-MoBbLqwHaD0&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-28T22:23:32Z",
-      "first_seen": "2026-11-28T22:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "alaves",
-      "rank": 20,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-11-28T22:23:32Z",
-          "r": 13
-        },
-        {
-          "t": "2026-11-28T23:23:30Z",
-          "r": 20
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Alaves",
-      "description": "Deportivo Alavés is drawing attention after pulling off a 2-1 upset victory to snap Real Madrid's 10-game winning streak.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Alaves",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.OkjU8bqTrid882MPIkIh5gHaFc&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-28T22:23:32Z",
-      "first_seen": "2026-11-28T22:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-28T23:23:30Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
