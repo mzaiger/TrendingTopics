@@ -1,39 +1,51 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-11-30T04:24:48Z",
+  "updated": "2026-11-30T05:24:28Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 20,
   "items": [
     {
-      "id": "watson",
+      "id": "browns",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
+          "t": "2026-11-30T02:23:42Z",
+          "r": 6
+        },
+        {
+          "t": "2026-11-30T03:23:32Z",
+          "r": 2
+        },
+        {
           "t": "2026-11-30T04:23:38Z",
+          "r": 3
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
           "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Watson",
-      "description": "Cleveland Browns quarterback Deshaun Watson is trending as recent news highlights his stats and personal life.",
+      "rank_change": 5,
+      "is_new": false,
+      "topic": "Browns",
+      "description": "The Browns are trending after suffering a sloppy 16-13 loss to the Raiders, which included a key fumble and a significant leg injury to quarterback Deshaun Watson that hurts their playoff path.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Watson",
-      "image_url": "https://ts3.explicit.bing.net/th?id=OIF.uC6160M8lnGGSIWWTK2tvg&pid=15.1",
+      "url": "https://sotwe.com/search/Browns",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.XHBREKMaWjwZAbwRw5/mLQ&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-30T04:23:38Z",
-      "first_seen": "2026-11-30T04:23:38Z",
+      "started_trending": "2026-11-30T02:23:42Z",
+      "first_seen": "2026-11-30T02:23:42Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -54,12 +66,16 @@
         {
           "t": "2026-11-30T04:23:38Z",
           "r": 2
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 2
         }
       ],
       "rank_change": 2,
       "is_new": false,
       "topic": "Raiders",
-      "description": "The Raiders are trending following their matchup and game highlights against the Cleveland Browns.",
+      "description": "The Raiders are trending after securing an impressive 16-13 Sunday Night Football win against the Browns, featuring quarterback Fernando Mendoza's first career starting win.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Raiders",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.dVgTNHUUCgmPvtimYEo/Ww&pid=15.1",
@@ -68,48 +84,44 @@
       "started_trending": "2026-11-30T02:23:42Z",
       "first_seen": "2026-11-30T02:23:42Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "browns",
+      "id": "watson",
       "rank": 3,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
-          "t": "2026-11-30T02:23:42Z",
-          "r": 6
-        },
-        {
-          "t": "2026-11-30T03:23:32Z",
-          "r": 2
-        },
-        {
           "t": "2026-11-30T04:23:38Z",
+          "r": 1
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
           "r": 3
         }
       ],
-      "rank_change": 3,
+      "rank_change": -2,
       "is_new": false,
-      "topic": "Browns",
-      "description": "The Browns are trending following their game against the Raiders and discussions regarding their AFC playoff picture.",
+      "topic": "Watson",
+      "description": "Deshaun Watson is trending after suffering a significant leg injury during the Browns' loss to the Raiders, forcing him to be carted off the field.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Browns",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.XHBREKMaWjwZAbwRw5/mLQ&pid=15.1",
+      "url": "https://sotwe.com/search/Watson",
+      "image_url": "https://ts3.explicit.bing.net/th?id=OIF.uC6160M8lnGGSIWWTK2tvg&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-11-30T02:23:42Z",
-      "first_seen": "2026-11-30T02:23:42Z",
+      "started_trending": "2026-11-30T04:23:38Z",
+      "first_seen": "2026-11-30T04:23:38Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -126,12 +138,16 @@
         {
           "t": "2026-11-30T04:23:38Z",
           "r": 4
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 4
         }
       ],
       "rank_change": 5,
       "is_new": false,
       "topic": "Mendoza",
-      "description": "Raiders quarterback Fernando Mendoza is trending following news coverage of his gameplay and family life during the game against the Browns.",
+      "description": "Fernando Mendoza is trending after sealing his first win as an NFL starting quarterback, leading the Raiders to a victory over the Browns.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Mendoza",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.yXMJFK8zTAUb/X8byeIq4Q&pid=15.1",
@@ -140,56 +156,52 @@
       "started_trending": "2026-11-30T03:23:32Z",
       "first_seen": "2026-11-30T03:23:32Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "padres",
+      "id": "raidernation",
       "rank": 5,
-      "previous_rank": 17,
-      "rank_4h_ago": 17,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
       "rank_history": [
         {
-          "t": "2026-11-30T02:23:42Z",
-          "r": 17
-        },
-        {
-          "t": "2026-11-30T03:23:32Z",
-          "r": 3
-        },
-        {
           "t": "2026-11-30T04:23:38Z",
+          "r": 12
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
           "r": 5
         }
       ],
-      "rank_change": 12,
+      "rank_change": 7,
       "is_new": false,
-      "topic": "Padres",
-      "description": "The Padres are trending after making a splash in free agency by reportedly signing Shane Bieber, Seiya Suzuki, Michael King, and Ty France.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Padres",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.7XrNRT8bQOp78GNvbaOF4A&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-30T02:23:42Z",
-      "first_seen": "2026-11-30T02:23:42Z",
+      "topic": "#RaiderNation",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/%23RaiderNation",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-11-30T04:23:38Z",
+      "first_seen": "2026-11-30T04:23:38Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "spain",
       "rank": 6,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
       "rank_history": [
         {
           "t": "2026-11-29T23:23:47Z",
@@ -214,12 +226,16 @@
         {
           "t": "2026-11-30T04:23:38Z",
           "r": 6
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 6
         }
       ],
-      "rank_change": -2,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Spain",
-      "description": "Spain is trending after the country's conservative party won the election, leading to Pedro Sánchez losing re-election.",
+      "description": "Spain is trending as conservative and far-right parties defeat incumbent Prime Minister Sánchez's left-wing government in a hotly contested election.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Spain",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.6mtNHqpxAtMTte8Ro0GUkA&pid=15.1",
@@ -228,7 +244,7 @@
       "started_trending": "2026-11-29T22:23:35Z",
       "first_seen": "2026-11-29T22:23:35Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
+      "last_seen": "2026-11-30T05:23:32Z",
       "hours_trending": 6,
       "volume": "6hr trend",
       "volume_value": 6,
@@ -236,76 +252,8 @@
       "extra": {}
     },
     {
-      "id": "49ers",
-      "rank": 7,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-11-30T03:23:32Z",
-          "r": 4
-        },
-        {
-          "t": "2026-11-30T04:23:38Z",
-          "r": 7
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "49ers",
-      "description": "The 49ers are trending following their second-half comeback win and a postgame scuffle against the Seattle Seahawks.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/49ers",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.4QnHtETcsLM2jwp56YPXVg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-30T03:23:32Z",
-      "first_seen": "2026-11-30T03:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "thegildedage",
-      "rank": 8,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-11-30T03:23:32Z",
-          "r": 10
-        },
-        {
-          "t": "2026-11-30T04:23:38Z",
-          "r": 8
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "#TheGildedAge",
-      "description": "",
-      "description_source": "",
-      "url": "https://sotwe.com/search/%23TheGildedAge",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-11-30T03:23:32Z",
-      "first_seen": "2026-11-30T03:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "dawgpound",
-      "rank": 9,
+      "rank": 7,
       "previous_rank": 19,
       "rank_4h_ago": 19,
       "rank_history": [
@@ -320,9 +268,13 @@
         {
           "t": "2026-11-30T04:23:38Z",
           "r": 9
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 7
         }
       ],
-      "rank_change": 10,
+      "rank_change": 12,
       "is_new": false,
       "topic": "#DawgPound",
       "description": "",
@@ -334,52 +286,200 @@
       "started_trending": "2026-11-30T02:23:42Z",
       "first_seen": "2026-11-30T02:23:42Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "darnold",
-      "rank": 10,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
+      "id": "padres",
+      "rank": 8,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
       "rank_history": [
         {
+          "t": "2026-11-30T02:23:42Z",
+          "r": 17
+        },
+        {
           "t": "2026-11-30T03:23:32Z",
-          "r": 6
+          "r": 3
         },
         {
           "t": "2026-11-30T04:23:38Z",
+          "r": 5
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 8
+        }
+      ],
+      "rank_change": 9,
+      "is_new": false,
+      "topic": "Padres",
+      "description": "The Padres are trending after making a massive free-agent splash in a single night, reportedly landing Seiya Suzuki, Michael King, Ty France, and Shane Bieber.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Padres",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.7XrNRT8bQOp78GNvbaOF4A&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-30T02:23:42Z",
+      "first_seen": "2026-11-30T02:23:42Z",
+      "published": null,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "shedeur",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 9
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Shedeur",
+      "description": "Shedeur Sanders is trending after stepping in during the Browns' game following Deshaun Watson's injury, with reports indicating he will start against the Bengals in Week 13.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Shedeur",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.6tEglt/QotNxiTrCSo506g&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-30T05:23:32Z",
+      "first_seen": "2026-11-30T05:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "thegildedage",
+      "rank": 10,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-11-30T03:23:32Z",
+          "r": 10
+        },
+        {
+          "t": "2026-11-30T04:23:38Z",
+          "r": 8
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
           "r": 10
         }
       ],
-      "rank_change": -4,
+      "rank_change": 0,
       "is_new": false,
-      "topic": "Darnold",
-      "description": "Sam Darnold is trending as questions arise regarding his job security and a potential benching following a tough loss to the 49ers.",
+      "topic": "#TheGildedAge",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/%23TheGildedAge",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-11-30T03:23:32Z",
+      "first_seen": "2026-11-30T03:23:32Z",
+      "published": null,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "49ers",
+      "rank": 11,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-11-30T03:23:32Z",
+          "r": 4
+        },
+        {
+          "t": "2026-11-30T04:23:38Z",
+          "r": 7
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -7,
+      "is_new": false,
+      "topic": "49ers",
+      "description": "The 49ers are trending after completing a season sweep of the Seahawks with a 20-17 comeback victory, securing their tenth win of the season amid a postgame scuffle.",
       "description_source": "gemini",
-      "url": "https://sotwe.com/search/Darnold",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.6/Sb/DTpAK4PafVTp95z9g&pid=15.1",
+      "url": "https://sotwe.com/search/49ers",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.4QnHtETcsLM2jwp56YPXVg&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-11-30T03:23:32Z",
       "first_seen": "2026-11-30T03:23:32Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "lvvscle",
+      "rank": 12,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-11-30T04:23:38Z",
+          "r": 14
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "#LVvsCLE",
+      "description": "",
+      "description_source": "",
+      "url": "https://sotwe.com/search/%23LVvsCLE",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-11-30T04:23:38Z",
+      "first_seen": "2026-11-30T04:23:38Z",
+      "published": null,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "seahawks",
-      "rank": 11,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
+      "rank": 13,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-11-29T23:23:47Z",
@@ -404,12 +504,16 @@
         {
           "t": "2026-11-30T04:23:38Z",
           "r": 11
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 13
         }
       ],
-      "rank_change": -8,
+      "rank_change": -11,
       "is_new": false,
       "topic": "Seahawks",
-      "description": "The Seahawks are trending after suffering a second-half collapse and a loss to the 49ers, sparking discussions about quarterback Sam Darnold.",
+      "description": "The Seahawks are trending following a devastating 20-17 loss to the 49ers, which left the team very upset and facing questions about Sam Darnold's status.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Seahawks",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.pmvEw0W3h0lXO6tRLmV8GQHaE0&pid=15.1",
@@ -418,7 +522,7 @@
       "started_trending": "2026-11-29T22:23:35Z",
       "first_seen": "2026-11-29T22:23:35Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
+      "last_seen": "2026-11-30T05:23:32Z",
       "hours_trending": 6,
       "volume": "6hr trend",
       "volume_value": 6,
@@ -426,50 +530,62 @@
       "extra": {}
     },
     {
-      "id": "raidernation",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "darnold",
+      "rank": 14,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
+          "t": "2026-11-30T03:23:32Z",
+          "r": 6
+        },
+        {
           "t": "2026-11-30T04:23:38Z",
-          "r": 12
+          "r": 10
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 14
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#RaiderNation",
-      "description": "",
-      "description_source": "",
-      "url": "https://sotwe.com/search/%23RaiderNation",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-11-30T04:23:38Z",
-      "first_seen": "2026-11-30T04:23:38Z",
+      "rank_change": -8,
+      "is_new": false,
+      "topic": "Darnold",
+      "description": "Sam Darnold is trending after enduring a difficult game against the 49ers involving nine sacks and two interceptions, leading to questions about his job security.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Darnold",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.6/Sb/DTpAK4PafVTp95z9g&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-30T03:23:32Z",
+      "first_seen": "2026-11-30T03:23:32Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "stokes",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 15,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
       "rank_history": [
         {
           "t": "2026-11-30T04:23:38Z",
           "r": 13
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 15
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -2,
+      "is_new": false,
       "topic": "Stokes",
-      "description": "Stokes is trending after scoring 14 points to help No. 12 Kansas pull away late for a win over Villanova.",
+      "description": "Stokes is trending after scoring 14 points to help No. 12 Kansas pull away late for a 65-50 victory over Villanova.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Stokes",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.lq1vz26h5kXMbZF2DDRFQw&pid=15.1",
@@ -478,37 +594,7 @@
       "started_trending": "2026-11-30T04:23:38Z",
       "first_seen": "2026-11-30T04:23:38Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "lvvscle",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-30T04:23:38Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#LVvsCLE",
-      "description": "",
-      "description_source": "",
-      "url": "https://sotwe.com/search/%23LVvsCLE",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-11-30T04:23:38Z",
-      "first_seen": "2026-11-30T04:23:38Z",
-      "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
+      "last_seen": "2026-11-30T05:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -517,9 +603,9 @@
     },
     {
       "id": "niners",
-      "rank": 15,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
+      "rank": 16,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
       "rank_history": [
         {
           "t": "2026-11-30T00:23:32Z",
@@ -540,12 +626,16 @@
         {
           "t": "2026-11-30T04:23:38Z",
           "r": 15
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 16
         }
       ],
-      "rank_change": -9,
+      "rank_change": -13,
       "is_new": false,
       "topic": "Niners",
-      "description": "The Niners are trending following a massive comeback victory and multiple sacks against the Seahawks.",
+      "description": "The Niners are trending after a massive comeback win against the Seahawks where they sacked Sam Darnold nine times and completed a season sweep.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Niners",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.P_urVtr3U7DfnJeWhU9nfAHaFA&pid=15.1",
@@ -554,40 +644,10 @@
       "started_trending": "2026-11-30T00:23:32Z",
       "first_seen": "2026-11-30T00:23:32Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "jared-verse",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-11-30T04:23:38Z",
-          "r": 16
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Jared Verse",
-      "description": "Jared Verse is trending as sports analysts discuss his potential to end a sackless streak against a rookie quarterback on Sunday night.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Jared%20Verse",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.To9oAR22uYqxKwanQxj7Nw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-30T04:23:38Z",
-      "first_seen": "2026-11-30T04:23:38Z",
-      "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -604,12 +664,16 @@
         {
           "t": "2026-11-30T04:23:38Z",
           "r": 17
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 17
         }
       ],
       "rank_change": -5,
       "is_new": false,
       "topic": "Chivas",
-      "description": "Chivas is trending after fighting back to thrash Pachuca and secure their spot in the AP26 semi-finals.",
+      "description": "Chivas is trending after defeating Pachuca 4-1 to advance to the semifinals of the Liga MX Apertura 2026.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/Chivas",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.46iXnCst__Rxs_om2CunkQHaEk&pid=15.1",
@@ -618,10 +682,10 @@
       "started_trending": "2026-11-30T03:23:32Z",
       "first_seen": "2026-11-30T03:23:32Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -642,6 +706,10 @@
         {
           "t": "2026-11-30T04:23:38Z",
           "r": 18
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 18
         }
       ],
       "rank_change": -11,
@@ -656,16 +724,50 @@
       "started_trending": "2026-11-30T02:23:42Z",
       "first_seen": "2026-11-30T02:23:42Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jared-verse",
+      "rank": 19,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
+      "rank_history": [
+        {
+          "t": "2026-11-30T04:23:38Z",
+          "r": 16
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 19
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Jared Verse",
+      "description": "Jared Verse is trending on social media as he talks about his first sack of the season and prepares to face the Browns.",
+      "description_source": "gemini",
+      "url": "https://sotwe.com/search/Jared%20Verse",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.To9oAR22uYqxKwanQxj7Nw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-11-30T04:23:38Z",
+      "first_seen": "2026-11-30T04:23:38Z",
+      "published": null,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "aj-preller",
-      "rank": 19,
+      "rank": 20,
       "previous_rank": 13,
       "rank_4h_ago": 13,
       "rank_history": [
@@ -676,12 +778,16 @@
         {
           "t": "2026-11-30T04:23:38Z",
           "r": 19
+        },
+        {
+          "t": "2026-11-30T05:23:32Z",
+          "r": 20
         }
       ],
-      "rank_change": -6,
+      "rank_change": -7,
       "is_new": false,
       "topic": "AJ Preller",
-      "description": "A.J. Preller is trending following the Padres' historic free-agent binge, which included signing Seiya Suzuki, Michael King, Shane Bieber, and Ty France.",
+      "description": "AJ Preller is trending after pulling off a historic free-agent binge for the Padres, securing notable players like Seiya Suzuki, Michael King, and Ty France.",
       "description_source": "gemini",
       "url": "https://sotwe.com/search/AJ%20Preller",
       "image_url": "https://ts1.explicit.bing.net/th?id=OIP.hIQnyK9Qxccvy0f1Cgn4zQAAAA&pid=15.1",
@@ -690,44 +796,10 @@
       "started_trending": "2026-11-30T03:23:32Z",
       "first_seen": "2026-11-30T03:23:32Z",
       "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "seattle",
-      "rank": 20,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-11-30T03:23:32Z",
-          "r": 14
-        },
-        {
-          "t": "2026-11-30T04:23:38Z",
-          "r": 20
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Seattle",
-      "description": "Seattle is trending due to the Seahawks' loss to the 49ers, coastal flooding weather, and local sports news.",
-      "description_source": "gemini",
-      "url": "https://sotwe.com/search/Seattle",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.NP5ZEFRO7ltM55-cYI38MQHaE7&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-11-30T03:23:32Z",
-      "first_seen": "2026-11-30T03:23:32Z",
-      "published": null,
-      "last_seen": "2026-11-30T04:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-11-30T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     }
