@@ -20,6 +20,7 @@ import sys
 import time
 import unicodedata
 import warnings
+from dataclasses import asdict, is_dataclass
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -58,6 +59,28 @@ except ImportError:  # pragma: no cover - older, renamed package
 
         class TimeoutException(DDGSException):
             pass
+
+
+# The two engines used for picture lookups: small subclasses of the `ddgs` library's own engines.
+#  * DuckDuckGo: the stock engine adds a "Connection: keep-alive" header. HTTP/2 forbids that header, so
+#    every request to DuckDuckGo died with "user error: malformed headers" (and the library quietly fell
+#    back to Bing, whose engine sends no safe-search setting at all). This copy leaves that one header out.
+#  * Bing: adds &adlt=strict, the switch Microsoft documents for forcing strict SafeSearch whatever the
+#    session's own setting is. Used only as a fallback when DuckDuckGo fails.
+try:
+    from ddgs.engines.bing_images import BingImages as _BingImages
+    from ddgs.engines.duckduckgo_images import DuckduckgoImages as _DuckImages
+
+    class SafeDuckImages(_DuckImages):
+        headers_update = {k: v for k, v in _DuckImages.headers_update.items() if k.lower() != "connection"}
+
+    class StrictBingImages(_BingImages):
+        def build_payload(self, *args, **kwargs):
+            payload = super().build_payload(*args, **kwargs)
+            payload["adlt"] = "strict"
+            return payload
+except Exception:  # pragma: no cover - older package, or the library's layout changed
+    SafeDuckImages = StrictBingImages = None
 
 
 UA = (
@@ -543,10 +566,18 @@ def heuristic_query(topic: str, description: str = "") -> str:
     return " ".join([t] + extras)[:120].strip()
 
 
+def has_real_description(it: dict) -> bool:
+    """A description of its own that is not a generic template line."""
+    return bool(it.get("description")) and it.get("description_source") != "template"
+
+
 def items_needing_images(raw_items: list[dict], previous_doc: dict, limit: int) -> list[dict]:
     """Items that still need a picture: none saved yet, or the saved DuckDuckGo/Bing preview is
     broken (download fails, not an image, or Bing's grey 80x80 "no image" placeholder).
-    Saved pictures that were never verified are downloaded and checked first (see ThumbChecker)."""
+    Saved pictures that were never verified are downloaded and checked first (see ThumbChecker).
+    Only topics that have a description - or are about to get one from Gemini (they have news /
+    context) or keep the one saved last run - are looked up: a search for a topic with nothing
+    written about it only finds random pictures."""
     prev = {x.get("id"): x for x in (previous_doc.get("items") or []) if isinstance(x, dict)}
     unverified = [
         old["image_url"] for it in raw_items
@@ -559,6 +590,8 @@ def items_needing_images(raw_items: list[dict], previous_doc: dict, limit: int) 
     out = []
     for it in raw_items:
         old = prev.get(it["id"])
+        if not (has_real_description(it) or it.get("_has_context") or has_real_description(old or {})):
+            continue
         if old and old.get("image_url") and old.get("image_source") == DDG_SOURCE:
             if old.get("image_verified") or CHECKER.status(old["image_url"]) is not False:
                 continue
@@ -670,6 +703,50 @@ def _tokens(text: str) -> set[str]:
             if len(t) > 1 and t not in _TITLE_STOP}
 
 
+# ----------------------------------------------- keeping adult results out of the pictures
+
+# Extra safety on top of the engines' own safe search. A search result has no "adult" field, so words in
+# its URLs, title and site name are the only give-away. Bing also serves thumbnails of content it suspects
+# is explicit from hosts like ts2.explicit.bing.net (Microsoft documents this for content filters), so the
+# word "explicit" in a host name flags it by itself.
+_ADULT_PARTS = ("porn", "hentai", "onlyfans", "xvideos", "xnxx", "xhamster", "redtube", "youporn",
+                "brazzers", "chaturbate", "rule34", "fapello", "nsfw", "erotic", "camgirl", "bdsm")
+_ADULT_WORDS = frozenset({"xxx", "nude", "nudes", "naked", "sex", "sexy", "sexual", "explicit", "adult",
+                          "fetish", "lingerie", "topless", "boobs", "nipple", "nipples", "milf",
+                          "stripper", "strippers", "playboy"})
+_NON_ALNUM = re.compile(r"[^a-z0-9]+")
+
+
+def looks_adult(*texts: Any) -> bool:
+    """True when any text (a URL, a title, a topic ...) contains an adult word. Parts such as "porn" match
+    inside a longer word (pornhub, freeporn); the others only as whole words, so XXXTentacion or Essex
+    don't match. Over-cautious on purpose: the cost of a false alarm is one skipped picture."""
+    for t in texts:
+        low = str(t or "").lower()
+        if not low:
+            continue
+        if any(part in low for part in _ADULT_PARTS):
+            return True
+        if _ADULT_WORDS.intersection(_NON_ALNUM.split(low)):
+            return True
+    return False
+
+
+def unsafe_result(r: dict) -> bool:
+    """A search result that looks adult (see looks_adult)."""
+    return looks_adult(r.get("title"), r.get("source"), r.get("image"), r.get("thumbnail"), r.get("url"))
+
+
+def _as_dict(r: Any) -> dict:
+    """An engine result (a dataclass) as a plain dict; width / height as numbers when they are digits."""
+    d = asdict(r) if is_dataclass(r) else dict(r)
+    for k in ("width", "height"):
+        v = d.get(k)
+        if isinstance(v, str) and v.strip().isdigit():
+            d[k] = int(v)
+    return d
+
+
 def rank_images(results: list[dict], topic: str, query: str) -> list[str]:
     """DuckDuckGo's candidates, best first, as their search-engine previews.
 
@@ -721,7 +798,7 @@ def pick_best_image(results: list[dict], topic: str, query: str) -> Optional[str
 def _retryable(msg: str) -> bool:
     m = msg.lower()
     return any(k in m for k in (
-        "malformed headers", "error sending request", "connection", "connecterror",
+        "malformed headers", "error sending request", "no response", "connection", "connecterror",
         "readerror", "remoteprotocolerror", "temporarily unavailable", "timeout",
         "502", "503", "504",
     ))
@@ -861,7 +938,9 @@ CHECKER = ThumbChecker()
 
 
 class ImageFinder:
-    """Looks up one image per new topic on DuckDuckGo Images.
+    """Looks up one image per new topic on DuckDuckGo Images (strict safe search). If DuckDuckGo fails,
+    Bing is asked instead, forced into strict mode (turn that off with IMAGE_BING_FALLBACK=off). Every
+    candidate from either engine is also screened for adult words (see looks_adult).
 
     Rate-limit friendliness (same ideas as AddImageUrl.py): a single DDGS session, a random
     delay between requests, exponential backoff with jitter, a per-run cache, a cap on lookups
@@ -879,6 +958,7 @@ class ImageFinder:
         self.region = os.environ.get("IMAGE_REGION", "us-en")
         # Safe search is always ON (strictest); there is deliberately no setting to loosen it.
         self.safesearch = SAFESEARCH
+        self.bing_fallback = os.environ.get("IMAGE_BING_FALLBACK", "on").strip().lower() not in ("off", "0", "false", "no")
         self.timeout = 20
         self.candidates = int(os.environ.get("IMAGE_CANDIDATES", "12"))
         self.verify_candidates = int(os.environ.get("IMAGE_VERIFY_CANDIDATES", "6"))
@@ -887,46 +967,90 @@ class ImageFinder:
         self.blocked = False
         self.cache: dict[str, Optional[str]] = {}
         self._client_obj = None
+        self._duck_obj = None
+        self._bing_obj = None
         if self.enabled and DDGS is None:
             warn("ddgs isn't installed (pip install ddgs) - skipping image lookups.")
             self.enabled = False
+        elif self.enabled and SafeDuckImages is None:
+            warn("The ddgs engine classes weren't found (library changed?) - using the library's own "
+                 "DuckDuckGo search, with no Bing fallback.")
 
     def _client(self):
         if self._client_obj is None:
             self._client_obj = DDGS(proxy=self.proxy, timeout=self.timeout)
         return self._client_obj
 
-    def _search(self, query: str) -> tuple[list[dict], str]:
+    def _reset_clients(self) -> None:
+        """Drop every HTTP client so the next request starts from a fresh one."""
+        self._client_obj = self._duck_obj = self._bing_obj = None
+
+    def _request(self, which: str, query: str) -> list[dict]:
+        """One request to one engine: the candidates as plain dicts (possibly none), or an exception."""
+        kw = dict(region=self.region, safesearch=self.safesearch, max_results=self.candidates)
+        if which == "bing":
+            if self._bing_obj is None:
+                self._bing_obj = StrictBingImages(proxy=self.proxy, timeout=self.timeout)
+            raw = self._bing_obj.search(query, **kw)
+        elif SafeDuckImages is not None:
+            if self._duck_obj is None:
+                self._duck_obj = SafeDuckImages(proxy=self.proxy, timeout=self.timeout)
+            raw = self._duck_obj.search(query, **kw)
+        else:   # engine classes unavailable (older package / changed layout): the library's own search
+            extra = {"backend": IMAGE_BACKEND} if _DDGS_BACKENDS else {}
+            raw = list(self._client().images(query, **kw, **extra))
+        if raw is None:                      # the engine got an HTTP error or a block page
+            raise DDGSException("no response (HTTP error or block page)")
+        return [_as_dict(r) for r in raw][:self.candidates]
+
+    def _search_engine(self, which: str, query: str) -> tuple[list[dict], str]:
+        """Candidates for a query from one engine, with retries. Results that look adult are dropped."""
+        label = "Bing" if which == "bing" else "DuckDuckGo"
         backoff = 4.0
         reason = "retry_exhausted"
         for attempt in range(1, self.max_retries + 1):
             try:
-                extra = {"backend": IMAGE_BACKEND} if _DDGS_BACKENDS else {}   # DuckDuckGo engine only
-                results = list(self._client().images(
-                    query, region=self.region, safesearch=self.safesearch,
-                    max_results=self.candidates, **extra))
-                return results, ("ok" if results else "no_results")
+                results = self._request(which, query)
+                safe = [r for r in results if not unsafe_result(r)]
+                if len(safe) != len(results):
+                    info(f"  {label}: left out {len(results) - len(safe)} result(s) that look adult")
+                return safe, ("ok" if safe else "no_results")
             except RatelimitException:
                 reason = "ratelimit"
             except TimeoutException:
                 reason = "timeout"
             except Exception as e:  # DDGSException and anything the HTTP layer raises
                 reason = f"error: {e}"
-                if not _retryable(str(e)):
-                    return [], reason
+                if not _retryable(str(e)) or "malformed headers" in str(e).lower():
+                    return [], reason        # not worth retrying (a header problem never fixes itself)
+                self._reset_clients()        # a connection error: the next attempt starts from a fresh client
             if attempt < self.max_retries:
                 wait = min(backoff + random.uniform(0, backoff * 0.5), 60.0)
-                warn(f"  image search {reason} on {query!r} (attempt {attempt}/{self.max_retries}) "
+                warn(f"  {label} image search {reason} on {query!r} (attempt {attempt}/{self.max_retries}) "
                      f"- retrying in {wait:.0f}s")
                 time.sleep(wait)
                 backoff = min(backoff * 2, 60.0)
         return [], reason
+
+    def _search(self, query: str) -> tuple[list[dict], str]:
+        results, reason = self._search_engine("duckduckgo", query)
+        if results or reason == "no_results" or not self.bing_fallback or StrictBingImages is None:
+            return results, reason
+        # DuckDuckGo itself failed (an empty answer is normal and is not retried elsewhere).
+        warn(f"  DuckDuckGo failed ({reason}) - asking Bing in strict safe-search mode instead")
+        results, why = self._search_engine("bing", query)
+        if results:
+            return results, "ok"
+        return [], ("no_results" if why == "no_results" else reason)
 
     def find(self, query: str, topic: Optional[str] = None) -> Optional[str]:
         """A verified picture for the topic, or None. Tries the best-ranked candidates in turn
         (each is downloaded and checked), then a plainer search with just the topic."""
         q = re.sub(r"\s+", " ", query or "").replace('"', "").strip()[:200]
         if not q or not self.enabled or self.blocked:
+            return None
+        if looks_adult(q, topic):
+            info(f"  image: {q!r} -> skipped (the topic looks adult)")
             return None
         key = f"{q.lower()}|{(topic or '').lower()}"
         if key in self.cache:
@@ -973,8 +1097,8 @@ class ImageFinder:
             self.failures_in_a_row += 1
             if self.failures_in_a_row >= self.abort_after:
                 self.blocked = True
-                warn("DuckDuckGo looks rate limited from this IP - skipping the remaining image "
-                     "lookups this run. They'll be retried on the next run.")
+                warn("Image search keeps failing (DuckDuckGo" + (" and Bing" if self.bing_fallback else "") + ") - "
+                     "skipping the remaining image lookups this run. They'll be retried on the next run.")
         info(f"  image: {q!r} -> {url or reason}")
         time.sleep(random.uniform(self.min_delay, self.max_delay))
         return url
@@ -994,8 +1118,10 @@ def apply_images(items: list[dict], previous_doc: dict, finder: ImageFinder) -> 
                 it["image_url"], it["image_source"] = old_url, DDG_SOURCE
                 it["image_verified"] = st is True
                 continue
-        query = it.get("_image_query") or heuristic_query(it["topic"], it.get("description", ""))
-        url = finder.find(query, topic=it["topic"])
+        url = None
+        if has_real_description(it):       # no description, no search: it would only find random pictures
+            query = it.get("_image_query") or heuristic_query(it["topic"], it.get("description", ""))
+            url = finder.find(query, topic=it["topic"])
         if url:
             it["image_url"], it["image_source"], it["image_verified"] = url, DDG_SOURCE, True
             continue
@@ -1008,4 +1134,4 @@ def apply_images(items: list[dict], previous_doc: dict, finder: ImageFinder) -> 
         if old_url and old.get("image_source") != DDG_SOURCE and CHECKER.status(old_url) is not False:
             it["image_url"], it["image_source"] = old_url, old.get("image_source") or "feed"
     info(f"Images: {sum(1 for i in items if i['image_url'])}/{len(items)} topics have one "
-         f"({finder.lookups} DuckDuckGo lookup(s) this run).")
+         f"({finder.lookups} image lookup(s) this run).")

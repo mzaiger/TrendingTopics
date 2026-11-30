@@ -299,9 +299,13 @@ GitHub's free Actions minutes (public repos are unlimited).
 
 ---
 
-## Images (DuckDuckGo)
+## Images (DuckDuckGo, with Bing as a strict-mode fallback)
 
-Each new topic gets one picture, in three steps:
+Each new topic gets one picture, in three steps. **A topic is only searched when it has a real
+description** (its own text, Gemini's, or one saved by the last run; a generic line such as
+"Trending on Google Search right now." doesn't count). A search for a topic with nothing written about
+it only finds random pictures, so those tiles get no search: they use the feed's own picture if there is
+one, otherwise "No Image". Pictures saved earlier are kept; nothing new is pulled for them.
 
 1. **Search words.** DuckDuckGo only matches keywords - it can't follow instructions like "the topic is
    A and the description is B". So Gemini (in the run's single call, new topics only) turns the topic **and its
@@ -319,16 +323,29 @@ Each new topic gets one picture, in three steps:
 3. **Fallback.** Google topics then use Google's own news photo; Reddit uses the post's thumbnail;
    otherwise the tile shows "No Image".
 
-**Safe search is always on, at its strictest level, and there is no setting to loosen it.** The search
-also uses DuckDuckGo's own image engine only (`backend="duckduckgo"`): the `ddgs` library's default
-("auto") picks between DuckDuckGo and Bing's image engine at random, and Bing's ignores safe search
-(as of `ddgs` 9.16). The catch: if DuckDuckGo rate-limits the run there is no Bing to fall back on,
-so a few pictures may only fill in on a later run.
+**Safe search is always on, at its strictest level, and there is no setting to loosen it.** Four layers:
+
+1. **DuckDuckGo** is asked with its strict flag (`p=1`).
+2. **Bing, only if DuckDuckGo fails** (an empty answer is not a failure), is forced into strict mode with
+   `&adlt=strict`, the switch Microsoft documents for content filters; it overrides any other setting.
+   The `ddgs` library's own Bing engine never sends it, so the project uses a small subclass that does.
+   Turn the fallback off with `IMAGE_BING_FALLBACK=off`.
+3. **Every candidate from either engine is screened.** Bing serves thumbnails of content it suspects is
+   explicit from `*.explicit.bing.net` hosts, so that host name rejects a candidate on its own. Adult words
+   (`porn`, `nude`, `explicit`, `xxx` ...) in the candidate's image URL, page URL, title or site name reject it
+   too (`looks_adult()` in `trend_common.py`). This is a keyword guess: nothing in a search result says
+   "adult" directly, so it can miss things and occasionally skips a harmless picture.
+4. **A topic that itself looks adult is never searched.**
+
+Why Bing is a fallback and not the main engine: the `ddgs` library's DuckDuckGo engine sends a
+`Connection: keep-alive` header, which HTTP/2 forbids, so every request failed with `user error: malformed
+headers` (and the library quietly used Bing instead, without any safe-search setting). The project's copy of
+that engine leaves the header out. If a connection error does happen it is retried with a fresh client.
 
 Pictures are saved in the JSON and **re-used on every later run**, so only new topics are searched. To
 be gentle on DuckDuckGo (same approach as `AddImageUrl.py`): one session, random delays, exponential
 backoff, a cache, at most 20 searches per script per run, and a stop after 3 failures in a row. The
-search is unofficial and DuckDuckGo may rate-limit GitHub's servers; the run still finishes and the next
+search is unofficial and the engines may rate-limit GitHub's servers; the run still finishes and the next
 run tries again. Pictures are linked from their original sites, so an occasional one may fail to load;
 the page then shows "No Image".
 
@@ -360,7 +377,8 @@ the page then shows "No Image".
 | `SKIP_IMAGES` | all | - | set to `1` to skip DuckDuckGo |
 | `IMAGE_QUERY_GEMINI` | all | 1 | `0` = don't ask Gemini for image search words (keyword fallback only) |
 | `IMAGE_CANDIDATES` | all | 12 | pictures DuckDuckGo returns to choose from |
-| `IMAGE_MAX_LOOKUPS` | all | 20 | DuckDuckGo searches per run |
+| `IMAGE_MAX_LOOKUPS` | all | 20 | picture searches per run |
+| `IMAGE_BING_FALLBACK` | all | on | `off` = never use Bing when DuckDuckGo fails (strict mode is forced on Bing either way) |
 | `IMAGE_MIN_DELAY` / `IMAGE_MAX_DELAY` | all | 2.0 / 5.0 | seconds between searches |
 | `DDG_PROXY` | all | - | e.g. `socks5://127.0.0.1:9150` |
 
@@ -393,7 +411,7 @@ python -m http.server 8000       # then open http://localhost:8000
 | Reddit log says "left as they are until the next slot" | The RSS feed is down and the Apify fallbacks are not due yet (4 h / 8 h gaps) or returned nothing; that is the cost limit working. |
 | Social media log says "Used the fallback actor" | The primary Apify actor failed or returned nothing; the fallback ran (about $0.0076). Check the primary actor's page if it keeps happening. |
 | Social media log says Apify 402 | The free credit is used up for the month. |
-| Images missing or wrong | DuckDuckGo rate limiting (see Images), or no candidate matched the topic. Re-running later usually fills gaps; a better Gemini query is the main lever. |
+| Images missing or wrong | The topic has no description yet (no search is made), the search engines are rate limiting (see Images), every candidate was screened out as adult-looking, or none matched the topic. Re-running later usually fills gaps; a better Gemini query is the main lever. |
 | Google tab has few topics | The feed only has 10 at a time; the 48-hour list fills up as runs accumulate. Add the 15/30-minute `triggerFeedsOnly` trigger. |
 | Stars disappeared | Favorites live in one browser; a different browser or a cleared cache starts empty. |
 | Every topic says `<1hr trend` after the first run | Hours trending count from when a topic was added to the JSON, so they all start at zero together. |
