@@ -5,7 +5,7 @@ a title, a full description, a picture, a rank, a "trending for" figure, and the
 
 | Tab | Where the topics come from | Rank means | Volume line | Click goes to |
 |---|---|---|---|---|
-| **Social Media** | the Apify API (US top 20) | the platform's own rank (#1 = top trend) | hours trending (`12hr trend`) | a twstalker search for the topic |
+| **Social Media** | the Apify API (US top 20) | the platform's own rank (#1 = top trend) | hours trending (`12hr trend`) | nothing: the tile has per-network search icons instead |
 | **Google** | Google's public "Daily Search Trends" RSS feed | search volume (most searches = #1) | searches (e.g. `10K+ searches`) | a Google search for the topic |
 | **Reddit** | Reddit's public r/popular RSS feed | hours trending (longest on the list = #1) | hours trending (`12hr trend`) | the post on Reddit |
 
@@ -44,10 +44,15 @@ event (or when you press **Run workflow** in the Actions tab).
 1. **Get the list**
    - Social media: one Apify call for the US top 20 (paid/promoted trends are dropped).
    - Google: the public RSS feed. Reddit: the public r/popular RSS feed, or, when the feed fails, an Apify Reddit actor (2nd tier at most every 4 hours, 3rd tier at most every 8 hours, only if the 2nd just failed).
+   - **No adult posts from the Apify Reddit actors.** The 3rd tier (`harshmaur/reddit-scraper-pro`) is
+     called with its own safe-search switch on (`includeNSFW: false`). The 2nd tier
+     (`thirdwatch/reddit-scraper`) has no such input, so its only adult-related option
+     (`includeAdultSearchSupplement`) is pinned off and every post it marks NSFW is dropped. The same
+     drop applies to the 3rd tier's rows.
 2. **Description**
    - Google: Google's own news snippet, or the top news headline. Reddit: the post's own text.
-   - Social media has no description of its own, so the script reads recent posts (Sotwe) and the
-     last 24 hours of news headlines (Google News RSS) for each topic.
+   - Social media has no description of its own, so the script reads the last 24 hours of news
+     headlines (Google News RSS) for each topic and Gemini writes the reason from them.
    - **Gemini is only used when a topic has no description, and a run makes at most ONE Gemini call
      per script.** That single call returns both the missing descriptions and the best image search
      words for new topics (see "Images"). If nothing needs either, there is no call at all. The only
@@ -61,6 +66,27 @@ event (or when you press **Run workflow** in the Actions tab).
 4. **Image** - one picture per *new* topic (see "Images" below).
 5. **Write** - the JSON file is saved and committed. If a source can't be read, the old file is
    left untouched, so the page keeps showing the last good list.
+
+### Topics that are left out
+Some topics are mostly noise, so they are **left out of the results altogether**: they are not
+listed, and nothing more is looked up for them.
+
+- a topic that starts with **`me_irl` / `meirl`** (also `me irl`),
+- a topic with a **letter that is not in the Latin alphabet** (Chinese, Japanese, Korean, Arabic,
+  Cyrillic, Thai and so on), or with no English letter or digit at all (emoji only). Accented Latin
+  letters, like the é in Mbappé, still count as English,
+- a **hashtag** (starts with `#`) that has **neither a description nor any news about it** (hashtags
+  are usually garbage). A hashtag that has one of them stays, like any other topic. A description is
+  the topic's own text or one saved by the last run (not a generic line such as "Trending on Google
+  Search right now."); news is the headlines the script found (social media) or the news in Google's
+  feed. A Reddit post always counts as having its own content, so a Reddit title that starts with `#` stays.
+
+The first two are decided from the topic text alone, so each script drops them as soon as it has its
+list, before any lookups. Hashtags are judged once the news lookup has run (social media) or the feed
+has been read (Google). `finalize()` repeats both checks as a last line of defence. Google also applies
+them to the topics it kept from earlier runs, so ones already in a JSON file disappear on the next
+run. The lists can end up a little shorter than 20 (social media) or 25 (Reddit). The rules live in
+`trend_common.py` (`is_junk_topic()` and `drop_bare_hashtags()`); edit them there.
 
 ### Google: a rolling list
 Google retired its old "daily trends" feed. The only feed left is the RSS feed whose title is
@@ -129,6 +155,8 @@ the script runs, the fuller the list.
   `12hr trend`, or `<1hr trend`) or `searches` (Google: `volume_value` = Google's approximate search count).
 - `last_seen` is the last run in which the topic was in the feed.
 - `description_source` is `feed`, `gemini`, `template`, or whatever it was when carried over.
+- `url` is where clicking the topic goes: a Google search (Google) or the post (Reddit). Social media
+  topics have no whole-tile link (their tile has per-network search icons), so their `url` is empty.
 - `image_source` is `duckduckgo_thumb` (DuckDuckGo's own preview image, hosted by the search engine), or `feed` when DuckDuckGo had no good match and the feed's own picture was used.
 
 ---
@@ -291,6 +319,12 @@ Each new topic gets one picture, in three steps:
 3. **Fallback.** Google topics then use Google's own news photo; Reddit uses the post's thumbnail;
    otherwise the tile shows "No Image".
 
+**Safe search is always on, at its strictest level, and there is no setting to loosen it.** The search
+also uses DuckDuckGo's own image engine only (`backend="duckduckgo"`): the `ddgs` library's default
+("auto") picks between DuckDuckGo and Bing's image engine at random, and Bing's ignores safe search
+(as of `ddgs` 9.16). The catch: if DuckDuckGo rate-limits the run there is no Bing to fall back on,
+so a few pictures may only fill in on a later run.
+
 Pictures are saved in the JSON and **re-used on every later run**, so only new topics are searched. To
 be gentle on DuckDuckGo (same approach as `AddImageUrl.py`): one session, random delays, exponential
 backoff, a cache, at most 20 searches per script per run, and a stop after 3 failures in a row. The
@@ -313,7 +347,7 @@ the page then shows "No Image".
 | `APIFY_MAX_CHARGE_USD` | social media | 0.02 | spending cap per run |
 | `GOOGLE_TRENDS_GEO` | Google | US | country code |
 | `GOOGLE_KEEP_HOURS` | Google | 48 | hours a topic is kept after it was added; older ones are truncated |
-| `REDDIT_APIFY_ACTOR` | Reddit | `dami_studio~reddit-scraper` | 2nd-tier Apify actor, used when the RSS feed fails |
+| `REDDIT_APIFY_ACTOR` | Reddit | `thirdwatch~reddit-scraper` | 2nd-tier Apify actor, used when the RSS feed fails |
 | `REDDIT_APIFY_EVERY_HOURS` | Reddit | 4 | minimum hours between Apify runs |
 | `REDDIT_APIFY_MAX_CHARGE_USD` | Reddit | 0.05 | spending cap per 2nd-tier run |
 | `REDDIT_APIFY3_ACTOR` | Reddit | `harshmaur~reddit-scraper-pro` | 3rd-tier actor, used only when the 2nd tier fails |
@@ -326,7 +360,6 @@ the page then shows "No Image".
 | `SKIP_IMAGES` | all | - | set to `1` to skip DuckDuckGo |
 | `IMAGE_QUERY_GEMINI` | all | 1 | `0` = don't ask Gemini for image search words (keyword fallback only) |
 | `IMAGE_CANDIDATES` | all | 12 | pictures DuckDuckGo returns to choose from |
-| `IMAGE_SAFESEARCH` | all | on | DuckDuckGo safe search for image lookups: `on` (strictest), `moderate` or `off` |
 | `IMAGE_MAX_LOOKUPS` | all | 20 | DuckDuckGo searches per run |
 | `IMAGE_MIN_DELAY` / `IMAGE_MAX_DELAY` | all | 2.0 / 5.0 | seconds between searches |
 | `DDG_PROXY` | all | - | e.g. `socks5://127.0.0.1:9150` |
@@ -360,7 +393,6 @@ python -m http.server 8000       # then open http://localhost:8000
 | Reddit log says "left as they are until the next slot" | The RSS feed is down and the Apify fallbacks are not due yet (4 h / 8 h gaps) or returned nothing; that is the cost limit working. |
 | Social media log says "Used the fallback actor" | The primary Apify actor failed or returned nothing; the fallback ran (about $0.0076). Check the primary actor's page if it keeps happening. |
 | Social media log says Apify 402 | The free credit is used up for the month. |
-| Social media log says Sotwe 403 | Sotwe blocked GitHub's IP; the script carries on with news headlines only. |
 | Images missing or wrong | DuckDuckGo rate limiting (see Images), or no candidate matched the topic. Re-running later usually fills gaps; a better Gemini query is the main lever. |
 | Google tab has few topics | The feed only has 10 at a time; the 48-hour list fills up as runs accumulate. Add the 15/30-minute `triggerFeedsOnly` trigger. |
 | Stars disappeared | Favorites live in one browser; a different browser or a cleared cache starts empty. |

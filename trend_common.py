@@ -18,6 +18,7 @@ import random
 import re
 import sys
 import time
+import unicodedata
 import warnings
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -33,9 +34,11 @@ try:  # bs4 warns when text "looks like" a URL/filename
 except ImportError:  # pragma: no cover
     pass
 
+_DDGS_BACKENDS = False     # True with the new `ddgs` package; its image search takes a `backend`
 try:
     from ddgs import DDGS
     from ddgs.exceptions import DDGSException, RatelimitException, TimeoutException
+    _DDGS_BACKENDS = True
 except ImportError:  # pragma: no cover - older, renamed package
     try:
         from duckduckgo_search import DDGS
@@ -183,27 +186,75 @@ def unique_ids(raw_items: list[dict]) -> None:
             it["id"] = f"{base}-{n + 1}"
 
 
-# ------------------------------------------------ topics that get no description or picture
+# --------------------------------------------------------------- topics left out of the lists
 
-# These topics stay on the page but are never looked up (hashtags and the like are mostly garbage in,
-# garbage out): no Gemini description, no feed text, no news fetch, no DuckDuckGo search and
-# no feed thumbnail either. Every step that writes a description or finds a picture asks this one
-# function, so the rule only lives here.
-_HAN = re.compile("[\u3100-\u312f\u31a0-\u31bf\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff"
-                  "\U00020000-\U0002fa1f]")
+# Some topics are noise, so they are left out of the results altogether: they are not listed and
+# nothing more is looked up for them. Two checks, both repeated in finalize() as a last line of defence:
+#   * drop_junk()          me_irl titles and topics not written in English letters. The topic text alone
+#                          decides, so every script runs it first, before any lookups.
+#   * drop_bare_hashtags() hashtags with neither a description nor any news. It needs the news lookup
+#                          (or the feed's own text) first, so it runs once a script has that.
 _ME_IRL = re.compile(r"^[\W_]*me[\s_.\-]*irl(?![A-Za-z0-9])", re.I)
 
 
-def skip_enrichment(topic: Any) -> bool:
-    """True when a topic gets NO description and NO picture:
-      * it contains Chinese characters (Han ideographs or Bopomofo; Japanese kanji match too)
-      * it starts with "#" (hashtags are usually garbage)
+def is_junk_topic(topic: Any) -> bool:
+    """True when a topic is left out of the results whatever else is known about it:
       * it starts with "me_irl" / "meirl" / "me irl" (Reddit's one-word meme titles)
-    """
+      * it has a letter outside the Latin alphabet (Chinese, Japanese, Korean, Arabic, Cyrillic,
+        Thai ...), or nothing English at all (no letter and no digit: emoji, symbols)
+    Accented Latin letters (the e-acute in Mbappe) still count as English, and so do punctuation,
+    digits and emoji that sit next to English words. Hashtags are judged by drop_bare_hashtags()."""
     t = str(topic or "").strip()
     if not t:
         return False
-    return t.startswith(("#", "\uff03")) or bool(_HAN.search(t)) or bool(_ME_IRL.match(t))
+    if _ME_IRL.match(t):
+        return True
+    english = False
+    for ch in unicodedata.normalize("NFKC", t):    # NFKC: fullwidth / fancy-font letters -> plain
+        if ch.isalpha():
+            if not unicodedata.name(ch, "").startswith("LATIN"):
+                return True
+            english = True
+        elif ch in "0123456789":
+            english = True
+    return not english
+
+
+def is_hashtag(topic: Any) -> bool:
+    return str(topic or "").strip().startswith(("#", "\uff03"))
+
+
+def log_dropped(names: list, why: str = "me_irl / not English") -> None:
+    """One log line naming the topics that were left out (nothing when there are none)."""
+    if names:
+        shown = ", ".join(str(n)[:40] for n in names[:10])
+        info(f"Left out {len(names)} topic(s) ({why}): {shown}" + (" ..." if len(names) > 10 else ""))
+
+
+def drop_junk(items: list[dict]) -> list[dict]:
+    """The items without the topics is_junk_topic() rejects; the dropped ones are logged."""
+    log_dropped([it.get("topic") for it in items if is_junk_topic(it.get("topic"))])
+    return [it for it in items if not is_junk_topic(it.get("topic"))]
+
+
+def drop_bare_hashtags(items: list[dict], previous_doc: dict) -> list[dict]:
+    """Hashtag topics ("#...") stay only when they have a description or news about them; a hashtag
+    with neither is usually garbage and is left out (and logged). Other topics are never touched.
+      description  one of its own that is not a generic template line, or one the last run saved
+      news         the script found news / feed text for it (the private "_has_context" flag)"""
+    prev = {x.get("id"): x for x in (previous_doc.get("items") or []) if isinstance(x, dict)}
+    kept, gone = [], []
+    for it in items:
+        if is_hashtag(it.get("topic")):
+            old = prev.get(it.get("id")) or {}
+            own = bool(it.get("description")) and it.get("description_source") != "template"
+            earlier = bool(old.get("description")) and old.get("description_source") != "template"
+            if not (own or earlier or it.get("_has_context")):
+                gone.append(it.get("topic"))
+                continue
+        kept.append(it)
+    log_dropped(gone, "hashtag with no description or news")
+    return kept
 
 
 # --------------------------------------------------------- ranking + history bookkeeping
@@ -275,6 +326,8 @@ def finalize(raw_items: list[dict], previous_doc: dict, *, rank_mode: str,
     "rank_history" (one entry per run, kept for a few hours) stored on every item.
     For volume_unit "hours" the volume is the whole hours trending as of this run.
     """
+    raw_items = drop_junk(raw_items)       # last line of defence: no junk topic is ever written
+    raw_items = drop_bare_hashtags(raw_items, previous_doc)
     prev_items = {x.get("id"): x for x in (previous_doc.get("items") or []) if isinstance(x, dict)}
     had_previous = bool(prev_items)
 
@@ -329,8 +382,6 @@ def finalize(raw_items: list[dict], previous_doc: dict, *, rank_mode: str,
             "volume_unit": unit,
             "extra": it.get("extra") or {},
         }
-        if skip_enrichment(it["topic"]):      # hashtag / Chinese / me_irl: no description at all
-            final["description"] = final["description_source"] = ""
         for k, v in it.items():          # keep private "_..." keys for the image step
             if k.startswith("_"):
                 final[k] = v
@@ -365,7 +416,7 @@ def reuse_previous(raw_items: list[dict], previous_doc: dict) -> int:
     prev = {x.get("id"): x for x in (previous_doc.get("items") or []) if isinstance(x, dict)}
     n = 0
     for it in raw_items:
-        if it.get("description") or skip_enrichment(it["topic"]):
+        if it.get("description"):
             continue
         p = prev.get(it["id"])
         if p and p.get("description") and p.get("description_source") != "template":
@@ -377,7 +428,7 @@ def reuse_previous(raw_items: list[dict], previous_doc: dict) -> int:
 
 def apply_templates(raw_items: list[dict]) -> None:
     for it in raw_items:
-        if not it.get("description") and it.get("_template") and not skip_enrichment(it["topic"]):
+        if not it.get("description") and it.get("_template"):
             it["description"] = it["_template"]
             it["description_source"] = "template"
 
@@ -501,14 +552,12 @@ def items_needing_images(raw_items: list[dict], previous_doc: dict, limit: int) 
         old["image_url"] for it in raw_items
         for old in [prev.get(it["id"])]
         if old and old.get("image_url") and old.get("image_source") == DDG_SOURCE
-        and not old.get("image_verified") and not skip_enrichment(it["topic"])
+        and not old.get("image_verified")
     ]
     if unverified:
         CHECKER.audit(unverified)
     out = []
     for it in raw_items:
-        if skip_enrichment(it["topic"]):
-            continue
         old = prev.get(it["id"])
         if old and old.get("image_url") and old.get("image_source") == DDG_SOURCE:
             if old.get("image_verified") or CHECKER.status(old["image_url"]) is not False:
@@ -561,8 +610,6 @@ def gemini_enrich(desc_targets: list[dict], image_targets: list[dict], task: str
                    search words out). A keyword fallback is set first, in case Gemini can't help.
     Items can be in both lists. Returns the model used, or None if no call was made / it failed.
     """
-    desc_targets = [t for t in desc_targets if not skip_enrichment(t["topic"])]
-    image_targets = [t for t in image_targets if not skip_enrichment(t["topic"])]
     for t in image_targets:
         t["_image_query"] = heuristic_query(t["topic"], t.get("description", ""))
     desc_ids = {id(t) for t in desc_targets}
@@ -605,6 +652,10 @@ def gemini_enrich(desc_targets: list[dict], image_targets: list[dict], task: str
 # Items saved earlier with the old "duckduckgo" tag hotlinked the full picture on another site,
 # so they don't match this tag and get looked up again (their old picture stays until then).
 DDG_SOURCE = "duckduckgo_thumb"
+# Safe search for every image pull: the strictest level ("on"), and the DuckDuckGo engine only. The ddgs
+# library's default ("auto") also asks Bing's image engine, which ignores the safe-search setting.
+SAFESEARCH = "on"
+IMAGE_BACKEND = "duckduckgo"
 
 _TITLE_STOP = {"the", "a", "an", "of", "and", "vs", "v", "in", "on", "at", "to", "for", "with",
                "is", "are", "by", "from", "new", "news", "photo", "image", "pictures", "picture",
@@ -826,11 +877,8 @@ class ImageFinder:
         self.abort_after = int(os.environ.get("IMAGE_ABORT_AFTER", "3"))
         self.proxy = os.environ.get("DDG_PROXY") or None
         self.region = os.environ.get("IMAGE_REGION", "us-en")
-        # Safe search is ON (strictest) for every image pull; override with IMAGE_SAFESEARCH=moderate|off.
-        self.safesearch = os.environ.get("IMAGE_SAFESEARCH", "on").strip().lower()
-        if self.safesearch not in ("on", "moderate", "off"):
-            warn(f"IMAGE_SAFESEARCH={self.safesearch!r} isn't valid (on / moderate / off) - using 'on'.")
-            self.safesearch = "on"
+        # Safe search is always ON (strictest); there is deliberately no setting to loosen it.
+        self.safesearch = SAFESEARCH
         self.timeout = 20
         self.candidates = int(os.environ.get("IMAGE_CANDIDATES", "12"))
         self.verify_candidates = int(os.environ.get("IMAGE_VERIFY_CANDIDATES", "6"))
@@ -853,9 +901,10 @@ class ImageFinder:
         reason = "retry_exhausted"
         for attempt in range(1, self.max_retries + 1):
             try:
+                extra = {"backend": IMAGE_BACKEND} if _DDGS_BACKENDS else {}   # DuckDuckGo engine only
                 results = list(self._client().images(
                     query, region=self.region, safesearch=self.safesearch,
-                    max_results=self.candidates))
+                    max_results=self.candidates, **extra))
                 return results, ("ok" if results else "no_results")
             except RatelimitException:
                 reason = "ratelimit"
@@ -877,7 +926,7 @@ class ImageFinder:
         """A verified picture for the topic, or None. Tries the best-ranked candidates in turn
         (each is downloaded and checked), then a plainer search with just the topic."""
         q = re.sub(r"\s+", " ", query or "").replace('"', "").strip()[:200]
-        if not q or not self.enabled or self.blocked or skip_enrichment(q if topic is None else topic):
+        if not q or not self.enabled or self.blocked:
             return None
         key = f"{q.lower()}|{(topic or '').lower()}"
         if key in self.cache:
@@ -937,10 +986,6 @@ def apply_images(items: list[dict], previous_doc: dict, finder: ImageFinder) -> 
     else leave it empty so the next run tries again. Broken / placeholder pictures are never kept."""
     prev = {x.get("id"): x for x in (previous_doc.get("items") or []) if isinstance(x, dict)}
     for it in items:
-        if skip_enrichment(it["topic"]):      # hashtag / Chinese / me_irl: leave the picture empty
-            it["image_url"] = it["image_source"] = ""
-            it["image_verified"] = False
-            continue
         old = prev.get(it["id"])
         old_url = (old or {}).get("image_url") or ""
         if old_url and old.get("image_source") == DDG_SOURCE:

@@ -8,7 +8,11 @@ Reddit popular posts (public RSS feed, Apify fallback) -> reddit_trends.json
       3rd tier  harshmaur/reddit-scraper-pro ("No RSS"), at most once every 8 hours
                 (REDDIT_APIFY3_EVERY_HOURS), tried only when the 2nd tier has just failed.
     In between, the JSON is left as it is. When each tier last ran is kept in the JSON.
-  * Topic = the post title. Description = the post's own text when it has any.
+  * Topic = the post title. Description = the post's own text when it has any. Titles that start
+    with "me_irl" / "meirl", and titles not written in English letters, are left out.
+  * Adult posts are kept out of the Apify results: the 3rd-tier actor runs with its own NSFW switch
+    off (includeNSFW: false); the 2nd-tier actor has no such switch, so its only adult-related option
+    (includeAdultSearchSupplement) is pinned off, and every row either actor marks as NSFW is dropped.
   * Posts with no text (images, links) are described by Gemini. That is the ONLY Gemini call of
     the run: it also writes image search words for new posts, and it is skipped entirely when
     nothing needs either.
@@ -189,20 +193,37 @@ def _run_actor(actor: str, body: dict, max_charge: str) -> list:
 
 def fetch_apify() -> list:
     """2nd tier: the top TOP_N of r/popular (hot) from thirdwatch/reddit-scraper, about $0.001 per post.
-    (dami_studio/reddit-scraper can read single subreddits but answers NOT_FOUND for r/popular.)"""
+    (dami_studio/reddit-scraper can read single subreddits but answers NOT_FOUND for r/popular.)
+    This actor has no "exclude NSFW" input. Its one adult-related switch, includeAdultSearchSupplement
+    (extra adult-marked search hits), is pinned off, and parse_apify() drops every row it flags NSFW."""
     return _run_actor(APIFY_REDDIT_ACTOR,
-                      {"queries": ["r/popular"], "sort": "hot", "maxResults": TOP_N},
+                      {"queries": ["r/popular"], "sort": "hot", "maxResults": TOP_N,
+                       "includeAdultSearchSupplement": False},
                       APIFY_REDDIT_MAX_CHARGE)
 
 
 def fetch_apify3() -> list:
     """3rd tier: r/popular through a start URL. Comments and community rows are switched off because
-    every stored row is billed."""
+    every stored row is billed. includeNSFW is this actor's own safe-search switch (false = no
+    adult posts; that is also its default, it is pinned here on purpose)."""
     return _run_actor(APIFY3_ACTOR,
                       {"startUrls": [{"url": "https://www.reddit.com/r/popular/"}],
                        "maxPostsCount": TOP_N, "maxCommentsCount": 0, "maxCommentsPerPost": 0,
                        "maxCommunitiesCount": 0, "crawlCommentsPerPost": False, "includeNSFW": False},
                       APIFY3_MAX_CHARGE)
+
+
+_NSFW_FLAGS = ("isNSFW", "over18", "over_18", "nsfw", "isNsfw", "is_nsfw", "isOver18", "adult")
+
+
+def _is_nsfw(row: dict) -> bool:
+    """True when the actor marks the post as adult (NSFW). The flag comes under different names
+    depending on the actor, as true/false or sometimes as the text "true"/"false"."""
+    for k in _NSFW_FLAGS:
+        v = row.get(k)
+        if v is True or v == 1 or (isinstance(v, str) and v.strip().lower() in ("true", "1", "yes", "y")):
+            return True
+    return False
 
 
 def parse_apify(items: list) -> list[dict]:
@@ -219,8 +240,8 @@ def parse_apify(items: list) -> list[dict]:
         link = d.get("postUrl") or d.get("permalink") or d.get("url") or ""
         if link.startswith("/"):
             link = "https://www.reddit.com" + link
-        if not title or not link or d.get("over18") or d.get("over_18") or d.get("isNSFW"):
-            continue
+        if not title or not link or _is_nsfw(d):
+            continue                                   # adult (NSFW) posts never make the list
         sub = (d.get("communityName") or d.get("community") or d.get("subreddit") or d.get("parsedCommunityName") or "").strip()
         sub = sub if sub.startswith("r/") else ("r/" + sub if sub else "reddit")
         body = _plain(d.get("selftext") or d.get("body") or d.get("narration") or "")
@@ -331,6 +352,7 @@ def main() -> int:
                     f"in {OUT_FILE} are left as they are until the next slot.")
             return 0
     tc.info(f"Got {len(raw)} Reddit posts")
+    raw = tc.drop_junk(raw)      # me_irl and non-English titles are left out
 
     # Description: post text -> last run -> Gemini -> template.
     # ONE Gemini call covers both the posts with no text and the image search words for new posts.

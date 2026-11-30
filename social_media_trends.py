@@ -2,17 +2,18 @@
 """
 Social media trends: US top 20 -> social_media_trends.json
 
-  1. Trend list from an Apify actor (one call, promoted/paid trends dropped).
-  2. Context for each topic: its last-24h news headlines (Google News RSS).
-     Topics with Chinese characters, topics starting with "#" and me_irl / meirl are skipped
-     (tc.skip_enrichment): no context, no description, no picture.
+  1. Trend list from an Apify actor (one call, promoted/paid trends dropped). me_irl / meirl and topics
+     that are not written in English letters are left out of the list (tc.drop_junk).
+  2. Context for each topic: its last-24h news headlines (Google News RSS). A hashtag that ends up
+     with no news and no description is left out too (tc.drop_bare_hashtags); other hashtags stay.
   3. ONE Gemini call (the only one per run) writes a short description for every topic and the
      best image search words for new topics.
   4. Rank = the platform's own rank. Rank change vs the last run, and the date it first
      started trending, are kept in the JSON. The volume line is "hours trending", counted from when the script first saw (added) the topic.
   5. One image per new topic from DuckDuckGo, searched with words Gemini writes from the topic
      and its description, then the most relevant candidate is picked.
-  Each topic links to a sotwe.com search.
+  Social media topics have no whole-tile link: the page's per-network search icons are the only
+  links, so every item's "url" is empty.
 
 Env vars:
   APIFY_TOKEN          required
@@ -32,14 +33,12 @@ import re
 import sys
 import time
 import xml.etree.ElementTree as ET
-from urllib.parse import quote
 
 import requests
 
 import schedule
 import trend_common as tc
 
-sotwe = "https://sotwe.com"          # only used for the link each tile opens
 NEWS_RSS = "https://news.google.com/rss/search"
 
 TOP_N = 20
@@ -114,7 +113,6 @@ def _normalize(items: list) -> list[dict]:
         out.append({
             "topic": topic,
             "query": query,
-            "url": f"{sotwe}/search/{quote(query, safe='')}",
         })
         if len(out) == TOP_N:
             break
@@ -214,28 +212,25 @@ def main() -> int:
         tc.warn(f"Only got {len(trends)} trends - aborting without writing.")
         return 1
     tc.info(f"Got {len(trends)} trends: {', '.join(t['topic'] for t in trends)}")
+    trends = tc.drop_junk(trends)      # me_irl and non-English topics are left out
 
     # 1) Gather context for every topic: its last-24h news headlines
     raw = []
     for pos, t in enumerate(trends):
         tc.info(f"[{pos + 1}/{len(trends)}] {t['topic']}")
+        time.sleep(PAGE_DELAY)
         news = ""
-        if tc.skip_enrichment(t["topic"]):
-            # hashtag / Chinese / me_irl: no news, so no description and no picture later
-            tc.info("  no description or picture for this topic - skipping the lookups.")
-        else:
-            time.sleep(PAGE_DELAY)
-            try:
-                news = get_headlines(t)
-            except (requests.RequestException, ET.ParseError) as e:
-                tc.warn(f"  News fetch failed: {e}")
+        try:
+            news = get_headlines(t)
+        except (requests.RequestException, ET.ParseError) as e:
+            tc.warn(f"  News fetch failed: {e}")
 
         raw.append({
             "id": tc.slugify(t["topic"]),
             "topic": t["topic"],
             "description": "",
             "description_source": "",
-            "url": t["url"],
+            "url": "",                     # no whole-tile link; the page's search icons are the links
             "feed_pos": pos,
             "source_start": None,          # the platform doesn't say; first_seen is used
             "volume_unit": "hours",        # volume line = hours trending
@@ -244,6 +239,7 @@ def main() -> int:
             "_material": f"Recent news headlines:\n{news or '(none available)'}",
         })
     tc.unique_ids(raw)
+    raw = tc.drop_bare_hashtags(raw, previous)    # a hashtag with no news and no description is junk
 
     # 2) ONE Gemini call: a description for every topic with context, plus the best image search
     #    words (from topic + description) for every topic that still needs a picture

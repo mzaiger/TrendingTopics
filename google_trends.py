@@ -8,6 +8,9 @@ Google trending searches (public "Daily Search Trends" RSS) -> google_trends.jso
   * Topic + short description come straight from the feed (Google's own news snippet, or the top
     news headline). Gemini is only used for a topic with no description - and it is the ONLY Gemini
     call of the run (it also writes image search words for new topics).
+  * Topics that start with "me_irl" / "meirl", or that are not written in English letters, are left
+    out, and so is a hashtag ("#...") with no description and no news - from the feed and from the
+    topics kept from earlier runs. Hashtags that have a description or news stay.
   * Rank = search volume (Google's "approx traffic", highest = #1; ties -> longer on the list first).
   * Hours trending / time filters count from the date a topic was ADDED to the JSON; Google's own
     start time is kept as "published" for the "time ago" text.
@@ -119,9 +122,12 @@ def parse_feed(content: bytes) -> list[dict]:
 def carry_over(previous: dict, fresh_ids: set, now) -> list[dict]:
     """Topics that left the feed stay until they are KEEP_HOURS old (counted from when they were
     added to the JSON); older ones are truncated."""
-    out = []
+    out, left_out = [], []
     for p in previous.get("items") or []:
         if not isinstance(p, dict) or p.get("id") in fresh_ids or not p.get("topic"):
+            continue
+        if tc.is_junk_topic(p["topic"]):          # left out from now on, even if it was listed before
+            left_out.append(p["topic"])
             continue
         added = tc.parse_time(p.get("first_seen")) or tc.parse_time(p.get("started_trending"))
         if not added or (now - added).total_seconds() > KEEP_HOURS * 3600:
@@ -139,7 +145,8 @@ def carry_over(previous: dict, fresh_ids: set, now) -> list[dict]:
             "extra": p.get("extra") or {},
             "last_seen": seen,
         })
-    return out
+    tc.log_dropped(left_out)
+    return tc.drop_bare_hashtags(out, previous)
 
 
 def main() -> int:
@@ -157,6 +164,8 @@ def main() -> int:
         tc.warn(f"The Google Trends feed had no items - {OUT_FILE} was not changed.")
         return 1
     tc.info(f"Got {len(raw)} Google trends: {', '.join(r['topic'] for r in raw)}")
+    raw = tc.drop_junk(raw)      # me_irl and non-English topics are left out
+    raw = tc.drop_bare_hashtags(raw, previous)      # so is a hashtag with no description and no news
 
     # Description: feed -> last run -> Gemini -> generic template.
     # ONE Gemini call covers both the leftovers with no description and the image search words.
