@@ -306,6 +306,9 @@ description** (its own text, Gemini's, or one saved by the last run; a generic l
 "Trending on Google Search right now." doesn't count). A search for a topic with nothing written about
 it only finds random pictures, so those tiles get no search: they use the feed's own picture if there is
 one, otherwise "No Image". Pictures saved earlier are kept; nothing new is pulled for them.
+Gemini is also told to leave the image query empty when a topic has nothing specific to photograph (a
+vague word such as "Dozens"); that topic keeps its description but gets no search either, and the log
+says `skipped (nothing specific to photograph)`.
 
 1. **Search words.** DuckDuckGo only matches keywords - it can't follow instructions like "the topic is
    A and the description is B". So Gemini (in the run's single call, new topics only) turns the topic **and its
@@ -333,8 +336,10 @@ one, otherwise "No Image". Pictures saved earlier are kept; nothing new is pulle
 3. **Every candidate from either engine is screened.** Bing serves thumbnails of content it suspects is
    explicit from `*.explicit.bing.net` hosts, so that host name rejects a candidate on its own. Adult words
    (`porn`, `nude`, `explicit`, `xxx` ...) in the candidate's image URL, page URL, title or site name reject it
-   too (`looks_adult()` in `trend_common.py`). This is a keyword guess: nothing in a search result says
-   "adult" directly, so it can miss things and occasionally skips a harmless picture.
+   too (`adult_match()` in `trend_common.py`). This is a keyword guess: nothing in a search result says
+   "adult" directly, so it can miss things and occasionally skips a harmless picture. The log names what
+   matched (`left out 1 result(s) that look adult (matched: nude in title)`) so false alarms are easy to
+   spot and the word lists easy to tune.
 4. **A topic that itself looks adult is never searched.**
 
 Why Bing is a fallback and not the main engine: the `ddgs` library's DuckDuckGo engine sends a
@@ -411,6 +416,7 @@ python -m http.server 8000       # then open http://localhost:8000
 | Reddit log says "left as they are until the next slot" | The RSS feed is down and the Apify fallbacks are not due yet (4 h / 8 h gaps) or returned nothing; that is the cost limit working. |
 | Social media log says "Used the fallback actor" | The primary Apify actor failed or returned nothing; the fallback ran (about $0.0076). Check the primary actor's page if it keeps happening. |
 | Social media log says Apify 402 | The free credit is used up for the month. |
+| Log says `DuckDuckGo image search error: no response (HTTP 403)` | DuckDuckGo answered with that HTTP status (403 / 429 / 202 mean it is blocking or rate limiting the runner's IP). The run retries, then asks Bing in strict mode, so pictures still arrive; it usually clears by itself. Send the code if it keeps happening. |
 | Images missing or wrong | The topic has no description yet (no search is made), the search engines are rate limiting (see Images), every candidate was screened out as adult-looking, or none matched the topic. Re-running later usually fills gaps; a better Gemini query is the main lever. |
 | Google tab has few topics | The feed only has 10 at a time; the 48-hour list fills up as runs accumulate. Add the 15/30-minute `triggerFeedsOnly` trigger. |
 | Stars disappeared | Favorites live in one browser; a different browser or a cleared cache starts empty. |

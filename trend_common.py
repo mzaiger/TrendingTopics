@@ -71,10 +71,19 @@ try:
     from ddgs.engines.bing_images import BingImages as _BingImages
     from ddgs.engines.duckduckgo_images import DuckduckgoImages as _DuckImages
 
-    class SafeDuckImages(_DuckImages):
+    class _RemembersStatus:
+        """The library's request(), but it keeps the HTTP status so a failure can say what it was."""
+        last_status = None
+
+        def request(self, *args, **kwargs):
+            resp = self.http_client.request(*args, **kwargs)
+            self.last_status = resp.status_code
+            return resp.text if resp.status_code == 200 else None
+
+    class SafeDuckImages(_RemembersStatus, _DuckImages):
         headers_update = {k: v for k, v in _DuckImages.headers_update.items() if k.lower() != "connection"}
 
-    class StrictBingImages(_BingImages):
+    class StrictBingImages(_RemembersStatus, _BingImages):
         def build_payload(self, *args, **kwargs):
             payload = super().build_payload(*args, **kwargs)
             payload["adlt"] = "strict"
@@ -460,6 +469,9 @@ class ModelUnavailable(Exception):
     pass
 
 
+_NO_QUERY = ("none", "n/a", "null", "no image", "-")
+
+
 def _parse_topics(raw: str) -> Optional[dict[int, dict]]:
     """{id: {"description": ..., "image_query": ...}} from the model's JSON, or None."""
     try:
@@ -472,8 +484,10 @@ def _parse_topics(raw: str) -> Optional[dict[int, dict]]:
             q = str(row.get("image_query") or "").strip()
             if d:
                 entry["description"] = d
-            if q:
+            if q and q.lower() not in _NO_QUERY:
                 entry["image_query"] = q
+            elif isinstance(row.get("image_query"), str):
+                entry["no_image"] = True       # asked for a query, answered "" / "none": nothing to photograph
             if entry:
                 out[int(row["id"])] = entry
         return out or None
@@ -620,7 +634,9 @@ def _enrich_prompt(entries: list[dict], task: str) -> str:
         "subject on an image search engine. The topic is the subject of the picture; use the "
         "description/material only to pick the right meaning (which person, team, event, product or "
         "place). Prefer proper names. For a match-up like \"A vs B\" include both sides. Do not add "
-        "words like photo, image, picture, news or today. No hashtags or quotes.\n\n"
+        "words like photo, image, picture, news or today. No hashtags or quotes. If there is no "
+        "specific person, team, event, product or place to photograph (the topic is a vague word "
+        "or phrase), return an empty string for image_query instead of guessing.\n\n"
         "Rules:\n"
         "- Use only the material shown under that topic. Do not invent facts or add background.\n"
         "- Do not mix up topics: each answer must come from its own topic's material.\n"
@@ -674,6 +690,8 @@ def gemini_enrich(desc_targets: list[dict], image_targets: list[dict], task: str
             q = re.sub(r"\s+", " ", r["image_query"]).replace('"', "").strip()
             if q:
                 t["_image_query"] = q[:120]
+        elif id(t) in img_ids and r.get("no_image"):
+            t["_no_image"] = True            # nothing specific to photograph: no picture, not a random one
     if result:
         info(f"Got {len(result)} answer(s) from {model}")
     return model
@@ -685,8 +703,9 @@ def gemini_enrich(desc_targets: list[dict], image_targets: list[dict], task: str
 # Items saved earlier with the old "duckduckgo" tag hotlinked the full picture on another site,
 # so they don't match this tag and get looked up again (their old picture stays until then).
 DDG_SOURCE = "duckduckgo_thumb"
-# Safe search for every image pull: the strictest level ("on"), and the DuckDuckGo engine only. The ddgs
-# library's default ("auto") also asks Bing's image engine, which ignores the safe-search setting.
+# Safe search for every image pull: DuckDuckGo's strictest level ("on"). Bing, used only as a fallback, is
+# forced into strict mode separately (StrictBingImages adds &adlt=strict). IMAGE_BACKEND is only used when
+# the engine classes above can't be imported and the library's own search has to do the job.
 SAFESEARCH = "on"
 IMAGE_BACKEND = "duckduckgo"
 
@@ -717,24 +736,39 @@ _ADULT_WORDS = frozenset({"xxx", "nude", "nudes", "naked", "sex", "sexy", "sexua
 _NON_ALNUM = re.compile(r"[^a-z0-9]+")
 
 
-def looks_adult(*texts: Any) -> bool:
-    """True when any text (a URL, a title, a topic ...) contains an adult word. Parts such as "porn" match
-    inside a longer word (pornhub, freeporn); the others only as whole words, so XXXTentacion or Essex
-    don't match. Over-cautious on purpose: the cost of a false alarm is one skipped picture."""
+def adult_match(*texts: Any) -> Optional[str]:
+    """The adult word found in any of the texts (a URL, a title, a topic ...), or None. Parts such as
+    "porn" match inside a longer word (pornhub, freeporn); the others only as whole words, so XXXTentacion
+    or Essex don't match. Over-cautious on purpose: the cost of a false alarm is one skipped picture."""
     for t in texts:
         low = str(t or "").lower()
         if not low:
             continue
-        if any(part in low for part in _ADULT_PARTS):
-            return True
-        if _ADULT_WORDS.intersection(_NON_ALNUM.split(low)):
-            return True
-    return False
+        for part in _ADULT_PARTS:
+            if part in low:
+                return part
+        hit = _ADULT_WORDS.intersection(_NON_ALNUM.split(low))
+        if hit:
+            return sorted(hit)[0]
+    return None
+
+
+def looks_adult(*texts: Any) -> bool:
+    return adult_match(*texts) is not None
+
+
+def unsafe_match(r: dict) -> Optional[str]:
+    """Why a search result looks adult ("word in field"), or None when it doesn't."""
+    for field in ("title", "source", "image", "thumbnail", "url"):
+        word = adult_match(r.get(field))
+        if word:
+            return f"{word} in {field}"
+    return None
 
 
 def unsafe_result(r: dict) -> bool:
-    """A search result that looks adult (see looks_adult)."""
-    return looks_adult(r.get("title"), r.get("source"), r.get("image"), r.get("thumbnail"), r.get("url"))
+    """A search result that looks adult (see adult_match)."""
+    return unsafe_match(r) is not None
 
 
 def _as_dict(r: Any) -> dict:
@@ -988,19 +1022,23 @@ class ImageFinder:
     def _request(self, which: str, query: str) -> list[dict]:
         """One request to one engine: the candidates as plain dicts (possibly none), or an exception."""
         kw = dict(region=self.region, safesearch=self.safesearch, max_results=self.candidates)
+        eng = None
         if which == "bing":
             if self._bing_obj is None:
                 self._bing_obj = StrictBingImages(proxy=self.proxy, timeout=self.timeout)
-            raw = self._bing_obj.search(query, **kw)
+            eng = self._bing_obj
+            raw = eng.search(query, **kw)
         elif SafeDuckImages is not None:
             if self._duck_obj is None:
                 self._duck_obj = SafeDuckImages(proxy=self.proxy, timeout=self.timeout)
-            raw = self._duck_obj.search(query, **kw)
+            eng = self._duck_obj
+            raw = eng.search(query, **kw)
         else:   # engine classes unavailable (older package / changed layout): the library's own search
             extra = {"backend": IMAGE_BACKEND} if _DDGS_BACKENDS else {}
             raw = list(self._client().images(query, **kw, **extra))
         if raw is None:                      # the engine got an HTTP error or a block page
-            raise DDGSException("no response (HTTP error or block page)")
+            status = getattr(eng, "last_status", None)
+            raise DDGSException(f"no response (HTTP {status})" if status else "no response (HTTP error or block page)")
         return [_as_dict(r) for r in raw][:self.candidates]
 
     def _search_engine(self, which: str, query: str) -> tuple[list[dict], str]:
@@ -1011,9 +1049,12 @@ class ImageFinder:
         for attempt in range(1, self.max_retries + 1):
             try:
                 results = self._request(which, query)
-                safe = [r for r in results if not unsafe_result(r)]
+                why_not = [unsafe_match(r) for r in results]
+                safe = [r for r, why in zip(results, why_not) if not why]
                 if len(safe) != len(results):
-                    info(f"  {label}: left out {len(results) - len(safe)} result(s) that look adult")
+                    hits = sorted({w for w in why_not if w})
+                    info(f"  {label}: left out {len(results) - len(safe)} result(s) that look adult "
+                         f"(matched: {', '.join(hits)})")
                 return safe, ("ok" if safe else "no_results")
             except RatelimitException:
                 reason = "ratelimit"
@@ -1119,7 +1160,9 @@ def apply_images(items: list[dict], previous_doc: dict, finder: ImageFinder) -> 
                 it["image_verified"] = st is True
                 continue
         url = None
-        if has_real_description(it):       # no description, no search: it would only find random pictures
+        if it.get("_no_image"):
+            info(f"  image: {it['topic']!r} -> skipped (nothing specific to photograph)")
+        elif has_real_description(it):     # no description, no search: it would only find random pictures
             query = it.get("_image_query") or heuristic_query(it["topic"], it.get("description", ""))
             url = finder.find(query, topic=it["topic"])
         if url:
