@@ -1,15 +1,49 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-03T13:26:11Z",
+  "updated": "2026-12-03T14:25:15Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 15,
   "items": [
     {
-      "id": "good-thursday",
+      "id": "bitcoin",
       "rank": 1,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
+      "rank_history": [
+        {
+          "t": "2026-12-03T13:23:35Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-03T14:23:39Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Bitcoin",
+      "description": "Bitcoin is plunging and hitting a two-year low amid growing security worries following an NSA quantum warning and AI cryptography breakthroughs.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.wfoWa-b5GODN_X3ZLoPuDwHaE7&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-03T13:23:35Z",
+      "first_seen": "2026-12-03T13:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-03T14:23:39Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "good-thursday",
+      "rank": 2,
       "previous_rank": 6,
       "rank_4h_ago": 6,
       "rank_history": [
@@ -28,54 +62,28 @@
         {
           "t": "2026-12-03T13:23:35Z",
           "r": 1
-        }
-      ],
-      "rank_change": 5,
-      "is_new": false,
-      "topic": "Good Thursday",
-      "description": "This topic is trending due to various local weather updates, sports injury reports, and news headlines for Thursday.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.1jbUgwVpteH6Q_y7mg_0EAHaF7&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T10:23:36Z",
-      "first_seen": "2026-12-03T10:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "bitcoin",
-      "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
+        },
         {
-          "t": "2026-12-03T13:23:35Z",
+          "t": "2026-12-03T14:23:39Z",
           "r": 2
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Bitcoin",
-      "description": "Bitcoin plunged more than 10 percent to a two-year low following warnings from the NSA and tech giants regarding quantum security and encryption vulnerabilities.",
-      "description_source": "gemini",
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "Good Thursday",
+      "description": "It is unclear why this topic is trending based on the available material.",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.wfoWa-b5GODN_X3ZLoPuDwHaE7&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T13:23:35Z",
-      "first_seen": "2026-12-03T13:23:35Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-03T10:23:36Z",
+      "first_seen": "2026-12-03T10:23:36Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-03T14:23:39Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -104,12 +112,16 @@
         {
           "t": "2026-12-03T13:23:35Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-03T14:23:39Z",
+          "r": 3
         }
       ],
       "rank_change": -2,
       "is_new": false,
-      "topic": "JUNGKOOK",
-      "description": "BTS member Jungkook is trending after a producer expressed awe over his six-hour continuous recording session, alongside global streaming updates.",
+      "topic": "jungkook",
+      "description": "Jungkook is trending on social media after completing a six-hour recording session without a break, leaving a producer stunned.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.3I9bI8PXNUMXmzMphr_vqwAAAA&pid=15.1",
@@ -118,28 +130,32 @@
       "started_trending": "2026-12-03T09:23:42Z",
       "first_seen": "2026-12-03T09:23:42Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-03T14:23:39Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "btc",
       "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
       "rank_history": [
         {
           "t": "2026-12-03T13:23:35Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-03T14:23:39Z",
+          "r": 4
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "$BTC",
-      "description": "Bitcoin dropped toward a two-year low following an encryption alert and warnings from the NSA and tech giants regarding quantum security risks.",
+      "description": "Bitcoin crashed below $54,000 to a two-year low, triggering massive liquidations as quantum security worries and an NSA warning rattled traders.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.Mjs0E0SbHi_mFYEf4sXZjwHaFP&pid=15.1",
@@ -148,7 +164,37 @@
       "started_trending": "2026-12-03T13:23:35Z",
       "first_seen": "2026-12-03T13:23:35Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
+      "last_seen": "2026-12-03T14:23:39Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "love-is-not-over",
+      "rank": 5,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-03T14:23:39Z",
+          "r": 5
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "LOVE IS NOT OVER",
+      "description": "It is unclear why this topic is trending based on the available material.",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-03T14:23:39Z",
+      "first_seen": "2026-12-03T14:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-03T14:23:39Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -157,7 +203,7 @@
     },
     {
       "id": "happy-friday-eve",
-      "rank": 5,
+      "rank": 6,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -168,13 +214,17 @@
         {
           "t": "2026-12-03T13:23:35Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-03T14:23:39Z",
+          "r": 6
         }
       ],
-      "rank_change": -2,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Happy Friday Eve",
-      "description": "The material does not provide enough information to explain why this topic is trending.",
-      "description_source": "no_info",
+      "description": "",
+      "description_source": "",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -182,57 +232,19 @@
       "started_trending": "2026-12-03T12:23:50Z",
       "first_seen": "2026-12-03T12:23:50Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "valle-de-bravo",
-      "rank": 6,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-03T12:23:50Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-03T13:23:35Z",
-          "r": 6
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Valle de Bravo",
-      "description": "Valle de Bravo is trending after its Morena mayor, Michelle Núñez, was detained for alleged extortion and misappropriation of public funds during an operation.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.kpejSaIGFLcijXMPf35xpgHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T12:23:50Z",
-      "first_seen": "2026-12-03T12:23:50Z",
-      "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-03T14:23:39Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "cloudflare",
       "rank": 7,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
       "rank_history": [
-        {
-          "t": "2026-12-03T08:23:35Z",
-          "r": 2
-        },
         {
           "t": "2026-12-03T09:23:42Z",
           "r": 3
@@ -252,12 +264,16 @@
         {
           "t": "2026-12-03T13:23:35Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-03T14:23:39Z",
+          "r": 7
         }
       ],
-      "rank_change": -5,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Cloudflare",
-      "description": "Cloudflare's CEO issued urgent warnings urging immediate action following an NSA cybersecurity alert concerning internet encryption and post-quantum security.",
+      "description": "Cloudflare is trending as its CEO issues urgent warnings and tech stocks soar following an NSA security alert regarding internet encryption and quantum threats.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.O3C9KlA_srDFCfNsUPl0sQHaEK?r=0&pid=Api",
@@ -266,16 +282,54 @@
       "started_trending": "2026-12-03T06:23:36Z",
       "first_seen": "2026-12-03T06:23:36Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
+      "last_seen": "2026-12-03T14:23:39Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "valle-de-bravo",
+      "rank": 8,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-03T12:23:50Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-03T13:23:35Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-03T14:23:39Z",
+          "r": 8
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Valle de Bravo",
+      "description": "Valle de Bravo is trending following the arrest of its Morena mayor, Michelle Núpez, for extortion and misappropriation of public funds.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.kpejSaIGFLcijXMPf35xpgHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-03T12:23:50Z",
+      "first_seen": "2026-12-03T12:23:50Z",
+      "published": null,
+      "last_seen": "2026-12-03T14:23:39Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "quantum",
-      "rank": 8,
+      "rank": 9,
       "previous_rank": 14,
       "rank_4h_ago": 14,
       "rank_history": [
@@ -294,12 +348,16 @@
         {
           "t": "2026-12-03T13:23:35Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-03T14:23:39Z",
+          "r": 9
         }
       ],
-      "rank_change": 6,
+      "rank_change": 5,
       "is_new": false,
       "topic": "Quantum",
-      "description": "Tech giants and federal agencies are urging a swift transition to post-quantum encryption following recent cybersecurity warnings and cryptography discoveries.",
+      "description": "Quantum technology and security are trending after an NSA warning prompted tech giants to urge an immediate shift to post-quantum encryption.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.8AT3nt6Chii-EY5sq3hnXgHaHa?r=0&pid=Api",
@@ -308,16 +366,16 @@
       "started_trending": "2026-12-03T10:23:36Z",
       "first_seen": "2026-12-03T10:23:36Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-03T14:23:39Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "the-nsa",
-      "rank": 9,
+      "rank": 10,
       "previous_rank": 11,
       "rank_4h_ago": 11,
       "rank_history": [
@@ -332,12 +390,16 @@
         {
           "t": "2026-12-03T13:23:35Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-03T14:23:39Z",
+          "r": 10
         }
       ],
-      "rank_change": 2,
+      "rank_change": 1,
       "is_new": false,
       "topic": "The NSA",
-      "description": "The NSA issued a cybersecurity warning and advised an immediate transition to post-quantum cryptography to protect national security systems.",
+      "description": "The NSA is trending after issuing a chilling cybersecurity warning and advising an immediate transition to post-quantum cryptography to protect national security.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.UPgBlCufxXq1CXtlHRz2TgHaEp?r=0&pid=Api",
@@ -346,28 +408,32 @@
       "started_trending": "2026-12-03T11:23:33Z",
       "first_seen": "2026-12-03T11:23:33Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-03T14:23:39Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "la-granja",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 11,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
           "t": "2026-12-03T13:23:35Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-03T14:23:39Z",
+          "r": 11
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -1,
+      "is_new": false,
       "topic": "La Granja",
-      "description": "The material does not provide enough information to explain why this topic is trending.",
+      "description": "It is unclear why this topic is trending based on the available material.",
       "description_source": "no_info",
       "url": "",
       "image_url": "",
@@ -376,37 +442,37 @@
       "started_trending": "2026-12-03T13:23:35Z",
       "first_seen": "2026-12-03T13:23:35Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-03T14:23:39Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "thankful-thursday",
-      "rank": 11,
+      "id": "love-you-so-what",
+      "rank": 12,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-03T13:23:35Z",
-          "r": 11
+          "t": "2026-12-03T14:23:39Z",
+          "r": 12
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Thankful Thursday",
-      "description": "This topic is trending alongside Thanksgiving holiday reflections, local community news updates, and sports milestones.",
-      "description_source": "gemini",
+      "topic": "LOVE YOU SO WHAT",
+      "description": "It is unclear why this topic is trending based on the available material.",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.VKYaaw5gN_znVf67WdTC8AHaJQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T13:23:35Z",
-      "first_seen": "2026-12-03T13:23:35Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-03T14:23:39Z",
+      "first_seen": "2026-12-03T14:23:39Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
+      "last_seen": "2026-12-03T14:23:39Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -414,71 +480,29 @@
       "extra": {}
     },
     {
-      "id": "orange-jimin",
-      "rank": 12,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-03T10:23:36Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-03T11:23:33Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-03T12:23:50Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-03T13:23:35Z",
-          "r": 12
-        }
-      ],
-      "rank_change": -8,
-      "is_new": false,
-      "topic": "ORANGE JIMIN",
-      "description": "Fans are reacting on social media after BTS member Jimin debuted a new orange hairstyle, comparing his look to an animated character.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.IzlquryDELBRVxJsuQ8NcgHaJ3&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T10:23:36Z",
-      "first_seen": "2026-12-03T10:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "st-francis-xavier",
+      "id": "inbursa",
       "rank": 13,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-03T13:23:35Z",
+          "t": "2026-12-03T14:23:39Z",
           "r": 13
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "St. Francis Xavier",
-      "description": "Catholics are commemorating the feast day and missionary zeal of St. Francis Xavier, with events and reflections held globally.",
-      "description_source": "gemini",
+      "topic": "Inbursa",
+      "description": "",
+      "description_source": "",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.SM8b6wdFihGJw43Y_WdLOgHaHa?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T13:23:35Z",
-      "first_seen": "2026-12-03T13:23:35Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-03T14:23:39Z",
+      "first_seen": "2026-12-03T14:23:39Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
+      "last_seen": "2026-12-03T14:23:39Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -486,29 +510,29 @@
       "extra": {}
     },
     {
-      "id": "michael-saylor",
+      "id": "satoshi",
       "rank": 14,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-03T13:23:35Z",
+          "t": "2026-12-03T14:23:39Z",
           "r": 14
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Michael Saylor",
-      "description": "Michael Saylor's corporate strategy is making news as Bitcoin prices crash to a two-year low, prompting massive cryptocurrency liquidations.",
+      "topic": "Satoshi",
+      "description": "Satoshi-era Bitcoin wallets have awakened after nearly 17 years, adding to market pressure as BTC plunges amid quantum security fears.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.gA6zHuqBYbWhDpyo8UbkHQHaIl?r=0&pid=Api",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.nYiuHhy3pZijTeblr0fw4Q&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-03T13:23:35Z",
-      "first_seen": "2026-12-03T13:23:35Z",
+      "started_trending": "2026-12-03T14:23:39Z",
+      "first_seen": "2026-12-03T14:23:39Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
+      "last_seen": "2026-12-03T14:23:39Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -516,33 +540,29 @@
       "extra": {}
     },
     {
-      "id": "geraldo",
+      "id": "erik-lira",
       "rank": 15,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-03T12:23:50Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-03T13:23:35Z",
+          "t": "2026-12-03T14:23:39Z",
           "r": 15
         }
       ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Geraldo",
-      "description": "This topic is trending as various public figures named Geraldo make headlines in news commentary, political appointments, and sports discussions.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Erik Lira",
+      "description": "Erik Lira is trending amid transfer speculation linking him with a potential move from Cruz Azul to Atlas ahead of 2027.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.QZ0ZZqlpvvdKIHAXyrqDBAHaFj?r=0&pid=Api",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.tSaNrQctmJhCeNVe5iUnnQHaE8?pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-03T12:23:50Z",
-      "first_seen": "2026-12-03T12:23:50Z",
+      "started_trending": "2026-12-03T14:23:39Z",
+      "first_seen": "2026-12-03T14:23:39Z",
       "published": null,
-      "last_seen": "2026-12-03T13:23:35Z",
+      "last_seen": "2026-12-03T14:23:39Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
