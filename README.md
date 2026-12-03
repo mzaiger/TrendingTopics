@@ -54,11 +54,12 @@ event (or when you press **Run workflow** in the Actions tab).
    - Social media has no description of its own, so the script reads the last 24 hours of news
      headlines (Google News RSS) for each topic and Gemini writes the reason from them.
    - **Gemini is only used when a topic has no description, and a run makes at most ONE Gemini call
-     per script.** That single call returns both the missing descriptions and the best image search
-     words for new topics (see "Images"). If nothing needs either, there is no call at all. The only
+     per script.** That single call returns the missing descriptions (each with a yes/no `has_info`, see
+     below) and the best image search words for new topics (see "Images"). If nothing needs either, there is no call at all. The only
      time a second request is sent is when a model fails (rate limit / retired model / unusable reply)
      and the script falls back along `gemini-3.5-flash-lite` -> `gemini-3.1-flash-lite` ->
-     `gemini-2.5-flash-lite`. A description from the last run is re-used instead of asking again. If
+     `gemini-2.5-flash-lite`. A description from the last run is re-used instead of asking again, except a "no information" one
+     (see below). If
      Gemini fails, the old description is kept; Google/Reddit fall back to a plain line such as
      "Popular post in r/pics."
 3. **History** - the script reads the previous JSON file to work out when the topic was first added
@@ -154,7 +155,9 @@ the script runs, the fuller the list.
 - `volume_unit` is `hours` (social media, Reddit: `volume_value` = whole hours trending, shown as
   `12hr trend`, or `<1hr trend`) or `searches` (Google: `volume_value` = Google's approximate search count).
 - `last_seen` is the last run in which the topic was in the feed.
-- `description_source` is `feed`, `gemini`, `template`, or whatever it was when carried over.
+- `description_source` is `feed`, `gemini`, `template`, `no_info`, or whatever it was when carried over.
+  `no_info` means Gemini answered `has_info: no` for the topic: the material doesn't tell what it is, and
+  the description is just a note saying so.
 - `url` is where clicking the topic goes: a Google search (Google) or the post (Reddit). Social media
   topics have no whole-tile link (their tile has per-network search icons), so their `url` is empty.
 - `image_source` is `duckduckgo_thumb` (DuckDuckGo's own preview image, hosted by the search engine), or `feed` when DuckDuckGo had no good match and the feed's own picture was used.
@@ -309,6 +312,17 @@ one, otherwise "No Image". Pictures saved earlier are kept; nothing new is pulle
 Gemini is also told to leave the image query empty when a topic has nothing specific to photograph (a
 vague word such as "Dozens"); that topic keeps its description but gets no search either, and the log
 says `skipped (nothing specific to photograph)`.
+
+**"No information" topics.** For every description it writes, Gemini also answers `has_info` yes or no in
+the same call (no extra call). When the material doesn't tell it what a topic is, it answers `no` even
+though it still writes a note such as "The material does not make the description clear." For such a topic:
+
+- the note is kept as its description, saved with `description_source: "no_info"`,
+- no picture is searched, and a search picture saved earlier is dropped (the feed's own picture, if the
+  feed gave one, is still used),
+- it is **asked about again on the next run**: a `no_info` description is never carried over like a
+  normal one (Google and Reddit would otherwise re-use it and never ask again). The same applies to old
+  descriptions saved before the flag existed that say "the material does not make ... clear".
 
 1. **Search words.** DuckDuckGo only matches keywords - it can't follow instructions like "the topic is
    A and the description is B". So Gemini (in the run's single call, new topics only) turns the topic **and its
