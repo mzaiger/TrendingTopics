@@ -1,7 +1,7 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-03T03:26:52Z",
+  "updated": "2026-12-03T04:25:37Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
@@ -24,12 +24,16 @@
         {
           "t": "2026-12-03T03:23:35Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 1
         }
       ],
       "rank_change": 0,
       "is_new": false,
       "topic": "#AEWDynamite",
-      "description": "AEW Dynamite is trending following its latest episode, which featured match results, highlights, and a tribute from Will Ospreay to the late Jermaine Haley.",
+      "description": "Will Ospreay vacated the AEW World Championship due to an injury on AEW Dynamite, prompting major reactions across social media.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.ObS6hUs8cKz4E2vrAJjziA&pid=15.1",
@@ -38,10 +42,10 @@
       "started_trending": "2026-12-03T01:23:39Z",
       "first_seen": "2026-12-03T01:23:39Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -62,12 +66,16 @@
         {
           "t": "2026-12-03T03:23:35Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 2
         }
       ],
       "rank_change": 5,
       "is_new": false,
       "topic": "Jokic",
-      "description": "Nikola Jokic and the Denver Nuggets are trending after suffering a blowout loss to a short-handed Philadelphia 76ers team.",
+      "description": "Nikola Jokic and the Nuggets suffered a 119-103 rout against a shorthanded Sixers team on social media.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.G18BPMvXSyChhd5Qmd249QHaE8&pid=15.1",
@@ -76,28 +84,92 @@
       "started_trending": "2026-12-03T01:23:39Z",
       "first_seen": "2026-12-03T01:23:39Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "mark-pope",
+      "id": "knicks",
       "rank": 3,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-03T03:23:35Z",
+          "t": "2026-12-03T04:23:34Z",
           "r": 3
         }
       ],
       "rank_change": null,
       "is_new": true,
+      "topic": "Knicks",
+      "description": "Karl-Anthony Towns missed the Knicks' game against the Bucks due to Achilles soreness and a bizarre personal issue, drawing heavy social media discussion.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.cyMONkW7ceXyqxpR4riQ1wHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-03T04:23:34Z",
+      "first_seen": "2026-12-03T04:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bucks",
+      "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 4
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Bucks",
+      "description": "The Bucks defeated the Knicks 114-103 for their third straight win, capturing significant attention on social media.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.UFNaTs5YwTswSd7TI39/lw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-03T04:23:34Z",
+      "first_seen": "2026-12-03T04:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mark-pope",
+      "rank": 5,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-12-03T03:23:35Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 5
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
       "topic": "Mark Pope",
-      "description": "Kentucky basketball coach Mark Pope is trending after leading his team to an upset victory over No. 2 Virginia, easing pressure regarding his job security.",
+      "description": "Kentucky coach Mark Pope's hot seat cooled down significantly on social media after his team handed No. 2 Virginia its first loss.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.w4WgmcYpdbThl2bv0YuL/Q&pid=15.1",
@@ -106,7 +178,7 @@
       "started_trending": "2026-12-03T03:23:35Z",
       "first_seen": "2026-12-03T03:23:35Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
+      "last_seen": "2026-12-03T04:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -114,87 +186,75 @@
       "extra": {}
     },
     {
-      "id": "sharonda",
-      "rank": 4,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "id": "aewcollision",
+      "rank": 6,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-03T02:23:35Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-03T03:23:35Z",
-          "r": 4
+          "t": "2026-12-03T04:23:34Z",
+          "r": 6
         }
       ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Sharonda",
-      "description": "Sharonda is trending due to her ongoing performance and strategic gameplay on the latest episode of the reality competition series Survivor 51.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#AEWCollision",
+      "description": "Fans on social media are discussing upcoming matches and ticket sales updates for AEW Collision.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.DXkhBU8pB4WVqF5OX7i0wwHaHa&pid=15.1",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.RBxCDyu39iW-2yUWInZJSgHaJQ?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-03T02:23:35Z",
-      "first_seen": "2026-12-03T02:23:35Z",
+      "started_trending": "2026-12-03T04:23:34Z",
+      "first_seen": "2026-12-03T04:23:34Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "nuggets",
-      "rank": 5,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
+      "id": "pelicans",
+      "rank": 7,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
       "rank_history": [
         {
-          "t": "2026-12-03T01:23:39Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-03T02:23:35Z",
-          "r": 4
-        },
-        {
           "t": "2026-12-03T03:23:35Z",
-          "r": 5
+          "r": 12
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 7
         }
       ],
-      "rank_change": 3,
+      "rank_change": 5,
       "is_new": false,
-      "topic": "Nuggets",
-      "description": "The Denver Nuggets are trending after losing their third consecutive game in a lopsided defeat against the Philadelphia 76ers.",
+      "topic": "Pelicans",
+      "description": "Social media is buzzing over NBA trade rumors connecting the Pelicans and Suns in a potential deal involving Jalen Green and Dejounte Murray.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.jRupm52AK3uKiBWDsqcifw&pid=15.1",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.Qa96hyjT9Bm7rgwMkJBdxQ&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-03T01:23:39Z",
-      "first_seen": "2026-12-03T01:23:39Z",
+      "started_trending": "2026-12-03T03:23:35Z",
+      "first_seen": "2026-12-03T03:23:35Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "spotify",
-      "rank": 6,
+      "rank": 8,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-02T21:23:38Z",
-          "r": 1
-        },
         {
           "t": "2026-12-02T22:23:35Z",
           "r": 1
@@ -218,12 +278,16 @@
         {
           "t": "2026-12-03T03:23:35Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 8
         }
       ],
-      "rank_change": -5,
+      "rank_change": -7,
       "is_new": false,
       "topic": "Spotify",
-      "description": "Spotify is trending as users share their annual Spotify Wrapped results, specifically focusing on the new 'Audio Twin' feature and viral artist videos.",
+      "description": "Users across social media are sharing and reacting to their Spotify Wrapped stats, audio twins, and top artists of the year.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.l0ZNXhcz19VJKjDjdiMPpg&pid=15.1",
@@ -232,45 +296,45 @@
       "started_trending": "2026-12-02T16:28:22Z",
       "first_seen": "2026-12-02T16:28:22Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 10,
-      "volume": "10hr trend",
-      "volume_value": 10,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 11,
+      "volume": "11hr trend",
+      "volume_value": 11,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "tacko-fall",
-      "rank": 7,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
+      "id": "sharonda",
+      "rank": 9,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
       "rank_history": [
         {
-          "t": "2026-12-03T01:23:39Z",
-          "r": 5
-        },
-        {
           "t": "2026-12-03T02:23:35Z",
-          "r": 6
+          "r": 7
         },
         {
           "t": "2026-12-03T03:23:35Z",
-          "r": 7
+          "r": 4
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 9
         }
       ],
       "rank_change": -2,
       "is_new": false,
-      "topic": "Tacko Fall",
-      "description": "Tacko Fall is trending after delivering a career-high performance to help the short-handed Philadelphia 76ers defeat the Denver Nuggets.",
+      "topic": "Sharonda",
+      "description": "Fans are reacting on social media to Sharonda's central role and gameplay drama in the latest episode of Survivor 51.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.3AZHjtVfhKu7diefADVszAHaFP&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.DXkhBU8pB4WVqF5OX7i0wwHaHa&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-03T01:23:39Z",
-      "first_seen": "2026-12-03T01:23:39Z",
+      "started_trending": "2026-12-03T02:23:35Z",
+      "first_seen": "2026-12-03T02:23:35Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
+      "last_seen": "2026-12-03T04:23:34Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -278,15 +342,53 @@
       "extra": {}
     },
     {
+      "id": "nuggets",
+      "rank": 10,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-12-03T01:23:39Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-03T02:23:35Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-03T03:23:35Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 10
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Nuggets",
+      "description": "The Denver Nuggets are drawing heavy criticism on social media following a disastrous 119-103 defeat to the Philadelphia 76ers.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.jRupm52AK3uKiBWDsqcifw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-03T01:23:39Z",
+      "first_seen": "2026-12-03T01:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
       "id": "ar-15",
-      "rank": 8,
+      "rank": 11,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
-        {
-          "t": "2026-12-02T21:23:38Z",
-          "r": 2
-        },
         {
           "t": "2026-12-02T22:23:35Z",
           "r": 2
@@ -310,12 +412,16 @@
         {
           "t": "2026-12-03T03:23:35Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 11
         }
       ],
-      "rank_change": -6,
+      "rank_change": -9,
       "is_new": false,
       "topic": "AR-15",
-      "description": "The AR-15 is trending as the U.S. Supreme Court hears arguments regarding the constitutionality of state-level bans on the semi-automatic rifles.",
+      "description": "Social media is reacting as the Supreme Court hears arguments and appears divided over the constitutionality of bans on AR-15-style rifles.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.kEreACt2qhGqai_maBL6IAHaFj?r=0&pid=Api",
@@ -324,16 +430,46 @@
       "started_trending": "2026-12-02T14:23:39Z",
       "first_seen": "2026-12-02T14:23:39Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 12,
-      "volume": "12hr trend",
-      "volume_value": 12,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 13,
+      "volume": "13hr trend",
+      "volume_value": 13,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "zion",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Zion",
+      "description": "Zion Williamson is trending on social media amid reports of a projected trade package from the Celtics.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.J9CE5v183l-KP8eX3JNGPwHaE7?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-03T04:23:34Z",
+      "first_seen": "2026-12-03T04:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "kyle-fletcher",
-      "rank": 9,
+      "rank": 13,
       "previous_rank": 13,
       "rank_4h_ago": 13,
       "rank_history": [
@@ -348,12 +484,16 @@
         {
           "t": "2026-12-03T03:23:35Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 13
         }
       ],
-      "rank_change": 4,
+      "rank_change": 0,
       "is_new": false,
       "topic": "Kyle Fletcher",
-      "description": "Kyle Fletcher is trending after being set to face MJF for the vacant AEW World Title following Will Ospreay's injury-related departure.",
+      "description": "Kyle Fletcher is trending on social media after it was announced he will face MJF for the vacant AEW World Title in a ladder match.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.1kL_SAD_JahVnOnBHDuFoAHaEI?r=0&pid=Api",
@@ -362,16 +502,126 @@
       "started_trending": "2026-12-03T01:23:39Z",
       "first_seen": "2026-12-03T01:23:39Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "tacko-fall",
+      "rank": 14,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-03T01:23:39Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-03T02:23:35Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-03T03:23:35Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 14
+        }
+      ],
+      "rank_change": -9,
+      "is_new": false,
+      "topic": "Tacko Fall",
+      "description": "Tacko Fall is trending on social media after a career-high performance and impressive plays in the Sixers' rout over the Nuggets.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.3AZHjtVfhKu7diefADVszAHaFP&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-03T01:23:39Z",
+      "first_seen": "2026-12-03T01:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "john-mobley",
+      "rank": 15,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-03T03:23:35Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 15
+        }
+      ],
+      "rank_change": -4,
+      "is_new": false,
+      "topic": "John Mobley",
+      "description": "John Mobley Jr. is trending on social media after scoring a career-high 35 points to lead Ohio State in an upset win over No. 18 Nebraska.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.SOvqjDcaLoRnXwu25tLV4wHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-03T03:23:35Z",
+      "first_seen": "2026-12-03T03:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jay-hill",
+      "rank": 16,
+      "previous_rank": 19,
+      "rank_4h_ago": 19,
+      "rank_history": [
+        {
+          "t": "2026-12-03T03:23:35Z",
+          "r": 19
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 16
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "Jay Hill",
+      "description": "Reports that Cincinnati is targeting Michigan defensive coordinator Jay Hill as their next head coach are generating significant buzz on social media.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.gfoTNOHnKYIdetbnGQfOJAHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-03T03:23:35Z",
+      "first_seen": "2026-12-03T03:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "ospreay",
-      "rank": 10,
+      "rank": 17,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -386,12 +636,16 @@
         {
           "t": "2026-12-03T03:23:35Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-03T04:23:34Z",
+          "r": 17
         }
       ],
-      "rank_change": -6,
+      "rank_change": -13,
       "is_new": false,
       "topic": "Ospreay",
-      "description": "Will Ospreay is trending after announcing he must vacate the AEW World Championship due to an injury sustained following an attack by MJF.",
+      "description": "Will Ospreay is trending on social media after relinquishing the AEW World Championship due to an injury and blaming MJF.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.ZhvIKR-9hZECNKJpCk6WewHaEK&pid=15.1",
@@ -400,263 +654,37 @@
       "started_trending": "2026-12-03T01:23:39Z",
       "first_seen": "2026-12-03T01:23:39Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-03T04:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "john-mobley",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-03T03:23:35Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "John Mobley",
-      "description": "John Mobley Jr. is trending after scoring a career-high 35 points to lead Ohio State to a victory over No. 18 Nebraska.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.SOvqjDcaLoRnXwu25tLV4wHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T03:23:35Z",
-      "first_seen": "2026-12-03T03:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "pelicans",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-03T03:23:35Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Pelicans",
-      "description": "The New Orleans Pelicans are trending amid reports of ongoing trade negotiations with the Phoenix Suns involving Jalen Green and Dejounte Murray.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.Qa96hyjT9Bm7rgwMkJBdxQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T03:23:35Z",
-      "first_seen": "2026-12-03T03:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "virginia",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-03T03:23:35Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Virginia",
-      "description": "The University of Virginia men's basketball team is trending after suffering a surprising upset loss at home to Kentucky.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.WUmnU_K7CZVr7B7YYQ0DpAHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T03:23:35Z",
-      "first_seen": "2026-12-03T03:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "abbottelementary",
-      "rank": 14,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-03T02:23:35Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-03T03:23:35Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "#AbbottElementary",
-      "description": "Abbott Elementary is trending as the show celebrates its 100th episode with a special installment filmed at Disneyland featuring a major character moment.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.14sZ4jblxL4hkgrwi2_QiAHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T02:23:35Z",
-      "first_seen": "2026-12-03T02:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mistico",
-      "rank": 15,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
-      "rank_history": [
-        {
-          "t": "2026-12-03T02:23:35Z",
-          "r": 18
-        },
-        {
-          "t": "2026-12-03T03:23:35Z",
-          "r": 15
-        }
-      ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Mistico",
-      "description": "Mistico is trending due to his positive impact on AEW ticket sales and his scheduled appearances for the promotion.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.UrB7x6SjojM9mlpJGn3ASgHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T02:23:35Z",
-      "first_seen": "2026-12-03T02:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "sixers",
-      "rank": 16,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-03T02:23:35Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-03T03:23:35Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "Sixers",
-      "description": "The Philadelphia 76ers are trending after securing a decisive victory over the Denver Nuggets despite missing several key starters.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.fzkkNH5mpX_Dw8NCrQ3vHgHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T02:23:35Z",
-      "first_seen": "2026-12-03T02:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ciampa",
-      "rank": 17,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-03T02:23:35Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-03T03:23:35Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "Ciampa",
-      "description": "Ciampa is trending following his appearance on the latest episode of AEW Dynamite, which included a match against Jon Moxley.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.uUt-uA2ymWBv2PbcKixvZgHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-03T02:23:35Z",
-      "first_seen": "2026-12-03T02:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mason-williams",
+      "id": "allforcity",
       "rank": 18,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-03T03:23:35Z",
+          "t": "2026-12-03T04:23:34Z",
           "r": 18
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Mason Williams",
-      "description": "Mason Williams is trending after recording a double-double to help lead the La Salle women's basketball team to a comeback victory.",
+      "topic": "#AllForCITY",
+      "description": "St. Louis is trending on social media after ousting LAFC to reach the West semifinals for the first time.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.suaiUtbFJ7ToXEJGjOdXmg&pid=15.1",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.wucCqLziwcnCNvXPiBVPTQHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-03T03:23:35Z",
-      "first_seen": "2026-12-03T03:23:35Z",
+      "started_trending": "2026-12-03T04:23:34Z",
+      "first_seen": "2026-12-03T04:23:34Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
+      "last_seen": "2026-12-03T04:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -664,29 +692,29 @@
       "extra": {}
     },
     {
-      "id": "jay-hill",
+      "id": "orange-cassidy",
       "rank": 19,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-03T03:23:35Z",
+          "t": "2026-12-03T04:23:34Z",
           "r": 19
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Jay Hill",
-      "description": "Michigan defensive coordinator Jay Hill is trending amid reports that he is a top candidate for the head coaching position at the University of Cincinnati.",
+      "topic": "Orange Cassidy",
+      "description": "Orange Cassidy is generating buzz on social media alongside the latest announcements and previews for upcoming AEW events.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.gfoTNOHnKYIdetbnGQfOJAHaEK&pid=15.1",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.b3Bkq2pRr4hQ7TnReWcfIwHaHa?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-03T03:23:35Z",
-      "first_seen": "2026-12-03T03:23:35Z",
+      "started_trending": "2026-12-03T04:23:34Z",
+      "first_seen": "2026-12-03T04:23:34Z",
       "published": null,
-      "last_seen": "2026-12-03T03:23:35Z",
+      "last_seen": "2026-12-03T04:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
