@@ -271,20 +271,25 @@ def drop_junk(items: list[dict]) -> list[dict]:
 
 def drop_bare_hashtags(items: list[dict], previous_doc: dict) -> list[dict]:
     """Hashtag topics ("#...") stay only when they have a description or news about them; a hashtag
-    with neither is usually garbage and is left out (and logged). Other topics are never touched.
-      description  one of its own that says something (not a generic template line or a "no information"
-                   note), or one the last run saved
+    with neither is usually garbage and is left out (and logged). A hashtag Gemini has no information on
+    is left out whatever news it has. Other topics are never touched.
+      description  one of its own that says something (not a generic template line), or one the last
+                   run saved
       news         the script found news / feed text for it (the private "_has_context" flag)"""
     prev = {x.get("id"): x for x in (previous_doc.get("items") or []) if isinstance(x, dict)}
-    kept, gone = [], []
+    kept, bare, no_info = [], [], []
     for it in items:
         if is_hashtag(it.get("topic")):
             old = prev.get(it.get("id")) or {}
+            if no_info_description(it):
+                no_info.append(it.get("topic"))
+                continue
             if not (has_real_description(it) or has_real_description(old) or it.get("_has_context")):
-                gone.append(it.get("topic"))
+                bare.append(it.get("topic"))
                 continue
         kept.append(it)
-    log_dropped(gone, "hashtag with no description or news")
+    log_dropped(bare, "hashtag with no description or news")
+    log_dropped(no_info, "hashtag Gemini has no information on")
     return kept
 
 
@@ -359,6 +364,10 @@ def finalize(raw_items: list[dict], previous_doc: dict, *, rank_mode: str,
     """
     raw_items = drop_junk(raw_items)       # last line of defence: no junk topic is ever written
     raw_items = drop_bare_hashtags(raw_items, previous_doc)
+    for it in raw_items:                   # every topic with no information looks the same: blank description
+        if no_info_description(it):
+            it["description"] = ""
+            it["description_source"] = NO_INFO_SOURCE
     prev_items = {x.get("id"): x for x in (previous_doc.get("items") or []) if isinstance(x, dict)}
     had_previous = bool(prev_items)
 
@@ -443,15 +452,22 @@ def build_doc(source: str, label: str, items: list[dict], *, rank_basis: str,
 # --------------------------------------------------------------- descriptions + Gemini
 
 def reuse_previous(raw_items: list[dict], previous_doc: dict) -> int:
-    """Fill empty descriptions from the last run. A generic template line is never re-used, and neither is a
-    "no information" note: that topic stays without a description so it is asked about again."""
+    """Fill empty descriptions from the last run. A generic template line is never re-used. A topic Gemini
+    has no information on is never filled in either: one it just answered "no" for keeps no description,
+    and one the last run marked no_info keeps that mark (still blank, no template line) until Gemini, asked
+    again, has something to say."""
     prev = {x.get("id"): x for x in (previous_doc.get("items") or []) if isinstance(x, dict)}
     n = 0
     for it in raw_items:
         if it.get("description"):
             continue
         p = prev.get(it["id"])
-        if p and p.get("description") and p.get("description_source") != "template" and not no_info_description(p):
+        if not p or it.get("_no_info"):
+            continue
+        if no_info_description(p):
+            it["description_source"] = NO_INFO_SOURCE
+            continue
+        if p.get("description") and p.get("description_source") != "template":
             it["description"] = p["description"]
             it["description_source"] = p.get("description_source") or "carried_over"
             n += 1
@@ -460,7 +476,7 @@ def reuse_previous(raw_items: list[dict], previous_doc: dict) -> int:
 
 def apply_templates(raw_items: list[dict]) -> None:
     for it in raw_items:
-        if not it.get("description") and it.get("_template"):
+        if not it.get("description") and it.get("_template") and not no_info_description(it):
             it["description"] = it["_template"]
             it["description_source"] = "template"
 
@@ -582,7 +598,7 @@ def heuristic_query(topic: str, description: str = "") -> str:
     return " ".join([t] + extras)[:120].strip()
 
 
-NO_INFO_SOURCE = "no_info"      # description_source of a description that only says there is nothing to say
+NO_INFO_SOURCE = "no_info"      # description_source of a topic Gemini has no information on (description left blank)
 
 # The filler Gemini writes when the material doesn't tell it anything ("The material does not make the
 # description clear."). New answers are flagged by Gemini itself (has_info = no); this catches the same
@@ -593,8 +609,8 @@ _NO_INFO_TEXT = re.compile(r"(?i)\bmaterial\b[^.]{0,60}\b(?:does not|doesn't|do 
 
 
 def no_info_description(it: dict) -> bool:
-    """True when Gemini said it has no information on the topic: flagged this run, saved as no_info by an
-    earlier run, or a description that is just the usual 'the material doesn't make it clear' filler."""
+    """True when Gemini has no information on the topic: flagged this run, marked no_info by an earlier
+    run, or carrying the usual 'the material doesn't make it clear' filler text."""
     return (bool(it.get("_no_info")) or it.get("description_source") == NO_INFO_SOURCE
             or bool(_NO_INFO_TEXT.search(it.get("description") or "")))
 
@@ -653,8 +669,8 @@ def _enrich_prompt(entries: list[dict], task: str) -> str:
         f"There are {len(entries)} topics below. Each says what is Needed:\n"
         f"- description: {task} Write ONE or TWO short sentences (max 40 words).\n"
         "- has_info: \"yes\" or \"no\", always answered together with description. \"no\" means the material "
-        "does not actually tell what the topic is or why it is trending, so all you could write is that it "
-        "is unclear; \"yes\" means it does. Answer \"no\" even when you still write such a description.\n"
+        "does not actually tell what the topic is or why it is trending; then leave description empty. "
+        "\"yes\" means it does.\n"
         "- image_query: ONE short query (2 to 7 words) that will find a photo of the topic's main "
         "subject on an image search engine. The topic is the subject of the picture; use the "
         "description/material only to pick the right meaning (which person, team, event, product or "
@@ -667,7 +683,7 @@ def _enrich_prompt(entries: list[dict], task: str) -> str:
         "- Do not mix up topics: each answer must come from its own topic's material.\n"
         "- If something is unconfirmed, say \"reportedly\" or \"unconfirmed\".\n"
         "- Ignore spam, ads, insults and unrelated arguments. Never repeat slurs or personal attacks.\n"
-        "- If the material doesn't make a description clear, say so plainly (and answer has_info \"no\").\n"
+        "- If the material doesn't make a description clear, answer has_info \"no\" and leave description empty.\n"
         "- Plain language. No hashtags, emojis or usernames. Never name the social network a post "
         "came from; just say \"social media\".\n\n"
         "Return JSON only, one entry per topic id, including a field ONLY when it is Needed:\n"
@@ -709,15 +725,16 @@ def gemini_enrich(desc_targets: list[dict], image_targets: list[dict], task: str
     n_no_info = 0
     for i, t in enumerate(union, start=1):
         r = result.get(i) or {}
-        no_info = id(t) in desc_ids and bool(r.get("no_info"))
-        if id(t) in desc_ids and r.get("description"):
-            t["description"] = shorten(r["description"], 300)
-            t["description_source"] = NO_INFO_SOURCE if no_info else "gemini"
-        if no_info:
-            t["_no_info"] = True               # no picture, and it is asked about again next run
+        if id(t) in desc_ids and r.get("no_info"):
+            t["description"] = ""              # whatever generic note Gemini wrote is thrown away
+            t["description_source"] = NO_INFO_SOURCE
+            t["_no_info"] = True               # no picture, no template line, asked again next run
             t["_no_image"] = True
             n_no_info += 1
             continue
+        if id(t) in desc_ids and r.get("description"):
+            t["description"] = shorten(r["description"], 300)
+            t["description_source"] = "gemini"
         if id(t) in img_ids and r.get("image_query"):
             q = re.sub(r"\s+", " ", r["image_query"]).replace('"', "").strip()
             if q:
@@ -726,7 +743,7 @@ def gemini_enrich(desc_targets: list[dict], image_targets: list[dict], task: str
             t["_no_image"] = True            # nothing specific to photograph: no picture, not a random one
     if result:
         info(f"Got {len(result)} answer(s) from {model}"
-             + (f"; {n_no_info} marked 'no info' (no picture, asked again next run)" if n_no_info else ""))
+             + (f"; {n_no_info} marked 'no info' (blank description, no picture, asked again next run)" if n_no_info else ""))
     return model
 
 

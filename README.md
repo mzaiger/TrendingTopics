@@ -58,8 +58,8 @@ event (or when you press **Run workflow** in the Actions tab).
      below) and the best image search words for new topics (see "Images"). If nothing needs either, there is no call at all. The only
      time a second request is sent is when a model fails (rate limit / retired model / unusable reply)
      and the script falls back along `gemini-3.5-flash-lite` -> `gemini-3.1-flash-lite` ->
-     `gemini-2.5-flash-lite`. A description from the last run is re-used instead of asking again, except a "no information" one
-     (see below). If
+     `gemini-2.5-flash-lite`. A description from the last run is re-used instead of asking again; a topic with no information has none
+     to re-use, so it is asked again (see below). If
      Gemini fails, the old description is kept; Google/Reddit fall back to a plain line such as
      "Popular post in r/pics."
 3. **History** - the script reads the previous JSON file to work out when the topic was first added
@@ -156,8 +156,8 @@ the script runs, the fuller the list.
   `12hr trend`, or `<1hr trend`) or `searches` (Google: `volume_value` = Google's approximate search count).
 - `last_seen` is the last run in which the topic was in the feed.
 - `description_source` is `feed`, `gemini`, `template`, `no_info`, or whatever it was when carried over.
-  `no_info` means Gemini answered `has_info: no` for the topic: the material doesn't tell what it is, and
-  the description is just a note saying so.
+  `no_info` means Gemini answered `has_info: no` for the topic: the material doesn't tell what it is. The
+  description is blank (the page shows "No summary yet.").
 - `url` is where clicking the topic goes: a Google search (Google) or the post (Reddit). Social media
   topics have no whole-tile link (their tile has per-network search icons), so their `url` is empty.
 - `image_source` is `duckduckgo_thumb` (DuckDuckGo's own preview image, hosted by the search engine), or `feed` when DuckDuckGo had no good match and the feed's own picture was used.
@@ -314,31 +314,21 @@ vague word such as "Dozens"); that topic keeps its description but gets no searc
 says `skipped (nothing specific to photograph)`.
 
 **"No information" topics.** For every description it writes, Gemini also answers `has_info` yes or no in
-the same call (no extra call). When the material doesn't tell it what a topic is, it answers `no` even
-though it still writes a note such as "The material does not make the description clear." For such a topic:
+the same call (no extra call). When the material doesn't tell it what a topic is, it answers `no` and leaves
+the description empty. Whatever generic note it writes anyway (such as "The material does not make the
+description clear.") is thrown away. Every such topic is treated the same way, whichever tab it is on:
 
-- the note is kept as its description, saved with `description_source: "no_info"`,
+- its description is **blank**, so the page shows "No summary yet.", saved with
+  `description_source: "no_info"`; no generic template line ("Popular post in r/...", "Trending on Google
+  Search right now.") is filled in either,
 - no picture is searched, and a search picture saved earlier is dropped (the feed's own picture, if the
   feed gave one, is still used),
-- it is **asked about again on the next run**: a `no_info` description is never carried over like a
-  normal one (Google and Reddit would otherwise re-use it and never ask again). The same applies to old
-  descriptions saved before the flag existed that say "the material does not make ... clear".
+- it is **asked about again on the next run**. A topic marked `no_info` last run keeps the mark (still blank)
+  while Gemini has nothing to say, and Google / Reddit never re-use an old description for it,
+- a **hashtag** Gemini has no information on is **left out of the results** altogether, even if it had news.
 
-1. **Search words.** DuckDuckGo only matches keywords - it can't follow instructions like "the topic is
-   A and the description is B". So Gemini (in the run's single call, new topics only) turns the topic **and its
-   description** into a short search query, e.g. topic `cardinals vs giants` + a Week 4 headline ->
-   `Arizona Cardinals New York Giants game`. The description is used only to pick the right meaning.
-   Without a Gemini key it falls back to the topic plus the most distinctive capitalised words from the
-   description. Set `IMAGE_QUERY_GEMINI=0` to always use the fallback.
-2. **Pick the best match.** The script asks DuckDuckGo for 12 candidates and scores each one: how many
-   of the topic's words appear in the candidate's own title, how many of the query's extra words do,
-   decent size and shape, minus points for logos, clip art, tiny images and stock-photo watermarks.
-   If nothing shares a word with the topic, it takes no picture rather than a wrong one. The saved
-   `image_url` is DuckDuckGo's own **preview thumbnail** of the winning candidate (hosted by the search
-   engine), not the original picture on the other site. Topics saved by older versions (`image_source`
-   `duckduckgo`) are looked up again, up to `IMAGE_MAX_LOOKUPS` per run, and keep their old picture until then.
-3. **Fallback.** Google topics then use Google's own news photo; Reddit uses the post's thumbnail;
-   otherwise the tile shows "No Image".
+Old descriptions saved before this existed that say "the material does not make ... clear" are recognised
+the same way: they are blanked, lose their search picture, and (for hashtags) are dropped.
 
 **Safe search is always on, at its strictest level, and there is no setting to loosen it.** Four layers:
 
