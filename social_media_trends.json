@@ -1,36 +1,70 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-04T10:26:19Z",
+  "updated": "2026-12-04T11:24:45Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 17,
   "items": [
     {
-      "id": "sarov",
+      "id": "red-friday",
       "rank": 1,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-04T10:23:34Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "RED Friday",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T10:23:34Z",
+      "first_seen": "2026-12-04T10:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "thalia",
+      "rank": 2,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-04T10:23:34Z",
-          "r": 1
+          "t": "2026-12-04T11:23:35Z",
+          "r": 2
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Sarov",
-      "description": "A fatal incident involving a fire at Russia's main nuclear research center in Sarov has resulted in five deaths.",
-      "description_source": "gemini",
+      "topic": "thalia",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.FtyWiPYNWUOJaWOmWJsSGwHaFz&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T10:23:34Z",
-      "first_seen": "2026-12-04T10:23:34Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T11:23:35Z",
+      "first_seen": "2026-12-04T11:23:35Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
+      "last_seen": "2026-12-04T11:23:35Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -38,19 +72,45 @@
       "extra": {}
     },
     {
-      "id": "rams",
-      "rank": 2,
+      "id": "sarov",
+      "rank": 3,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
         {
-          "t": "2026-12-04T04:23:35Z",
+          "t": "2026-12-04T10:23:34Z",
           "r": 1
         },
         {
-          "t": "2026-12-04T05:23:35Z",
-          "r": 1
-        },
+          "t": "2026-12-04T11:23:35Z",
+          "r": 3
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Sarov",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T10:23:34Z",
+      "first_seen": "2026-12-04T10:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "rams",
+      "rank": 4,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
+      "rank_history": [
         {
           "t": "2026-12-04T06:23:32Z",
           "r": 1
@@ -70,9 +130,13 @@
         {
           "t": "2026-12-04T10:23:34Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 4
         }
       ],
-      "rank_change": -1,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Rams",
       "description": "",
@@ -84,153 +148,19 @@
       "started_trending": "2026-12-04T01:23:37Z",
       "first_seen": "2026-12-04T01:23:37Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "pvalley",
-      "rank": 3,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-04T06:23:32Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-04T07:23:34Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-04T08:23:34Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-04T09:23:37Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-04T10:23:34Z",
-          "r": 3
-        }
-      ],
-      "rank_change": 8,
-      "is_new": false,
-      "topic": "#PValley",
-      "description": "The final season of the television series 'P-Valley' is trending as fans watch the reopening of The Pynk and follow its focus on Black and queer stories.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.DXT_1BSvC3omQ2pLenJvsgHaKk&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T06:23:32Z",
-      "first_seen": "2026-12-04T06:23:32Z",
-      "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "red-friday",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-04T10:23:34Z",
-          "r": 4
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "RED Friday",
-      "description": "Retailers and shoppers are discussing Black Friday sales, including holiday shopping deals and discounts on popular items like red light masks.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.QLVj7AXZEYOVRt2ZUuu12w&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T10:23:34Z",
-      "first_seen": "2026-12-04T10:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "chiefs",
-      "rank": 5,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-04T04:23:35Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-04T05:23:35Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-04T06:23:32Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-04T07:23:34Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-04T08:23:34Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-04T09:23:37Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-04T10:23:34Z",
-          "r": 5
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Chiefs",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-04T04:23:35Z",
-      "first_seen": "2026-12-04T04:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 9,
+      "volume": "9hr trend",
+      "volume_value": 9,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "don-toliver",
-      "rank": 6,
+      "rank": 5,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
-        {
-          "t": "2026-12-04T05:23:35Z",
-          "r": 15
-        },
         {
           "t": "2026-12-04T06:23:32Z",
           "r": 4
@@ -250,41 +180,37 @@
         {
           "t": "2026-12-04T10:23:34Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 5
         }
       ],
-      "rank_change": -2,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Don Toliver",
-      "description": "Musician Don Toliver is trending on social media following the release of his new album 'NITROUS', featuring collaborations with Kanye West and SZA.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.n7kNfvr2nccCQJqayFIL7AHaFJ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-04T05:23:35Z",
       "first_seen": "2026-12-04T05:23:35Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "mahomes",
-      "rank": 7,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
+      "rank": 6,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
-        {
-          "t": "2026-12-04T04:23:35Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-04T05:23:35Z",
-          "r": 2
-        },
         {
           "t": "2026-12-04T06:23:32Z",
           "r": 3
@@ -304,6 +230,10 @@
         {
           "t": "2026-12-04T10:23:34Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 6
         }
       ],
       "rank_change": -4,
@@ -318,53 +248,113 @@
       "started_trending": "2026-12-04T02:23:37Z",
       "first_seen": "2026-12-04T02:23:37Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "nitrous",
-      "rank": 8,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
+      "id": "hades",
+      "rank": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-04T06:23:32Z",
-          "r": 12
-        },
+          "t": "2026-12-04T11:23:35Z",
+          "r": 7
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Hades",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T11:23:35Z",
+      "first_seen": "2026-12-04T11:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "happy-hanukkah",
+      "rank": 8,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
         {
-          "t": "2026-12-04T07:23:34Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-04T08:23:34Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-04T09:23:37Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-04T10:23:34Z",
+          "t": "2026-12-04T11:23:35Z",
           "r": 8
         }
       ],
-      "rank_change": 4,
-      "is_new": false,
-      "topic": "#nitrous",
-      "description": "Don Toliver's new album release, 'NITROUS', is trending online alongside related album reviews and livestream events.",
-      "description_source": "gemini",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Happy Hanukkah",
+      "description": "",
+      "description_source": "",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.VGBqyjiBDMqHy8ur4T1Npw?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T06:23:32Z",
-      "first_seen": "2026-12-04T06:23:32Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T11:23:35Z",
+      "first_seen": "2026-12-04T11:23:35Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "octane",
+      "rank": 9,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-12-04T07:23:34Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-04T08:23:34Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-04T09:23:37Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-04T10:23:34Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 9
+        }
+      ],
+      "rank_change": 5,
+      "is_new": false,
+      "topic": "Octane",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T07:23:34Z",
+      "first_seen": "2026-12-04T07:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-04T11:23:35Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -372,73 +362,11 @@
       "extra": {}
     },
     {
-      "id": "chris-jones",
-      "rank": 9,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-04T04:23:35Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-04T05:23:35Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-04T06:23:32Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-04T07:23:34Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-04T08:23:34Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-04T09:23:37Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-04T10:23:34Z",
-          "r": 9
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Chris Jones",
-      "description": "Chiefs defensive player Chris Jones is trending after recording a key sack and discussing his career milestones following a win against the Rams.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.osLTbFkdpIYSH8W5Xl4ndwHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T04:23:35Z",
-      "first_seen": "2026-12-04T04:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "mcvay",
       "rank": 10,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
       "rank_history": [
-        {
-          "t": "2026-12-04T04:23:35Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-04T05:23:35Z",
-          "r": 6
-        },
         {
           "t": "2026-12-04T06:23:32Z",
           "r": 6
@@ -458,83 +386,67 @@
         {
           "t": "2026-12-04T10:23:34Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 10
         }
       ],
-      "rank_change": -4,
+      "rank_change": -3,
       "is_new": false,
       "topic": "McVay",
-      "description": "Rams head coach Sean McVay is drawing social media discussion following his team's 17-10 loss to the Kansas City Chiefs and injury updates.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.4OnLdU9LkHfVYm7Yk_L-rwHaE7?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-04T04:23:35Z",
       "first_seen": "2026-12-04T04:23:35Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "octane",
+      "id": "seokjin",
       "rank": 11,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-04T07:23:34Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-04T08:23:34Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-04T09:23:37Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-04T10:23:34Z",
+          "t": "2026-12-04T11:23:35Z",
           "r": 11
         }
       ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Octane",
-      "description": "Octane is trending after extending Forest River Finance to four pontoon boat brands to expand financing opportunities for dealers and buyers.",
-      "description_source": "gemini",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "seokjin",
+      "description": "",
+      "description_source": "",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.B_fs0Kkms9ZFGc3mTbXl8gHaE3&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T07:23:34Z",
-      "first_seen": "2026-12-04T07:23:34Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T11:23:35Z",
+      "first_seen": "2026-12-04T11:23:35Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "stafford",
       "rank": 12,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
       "rank_history": [
-        {
-          "t": "2026-12-04T04:23:35Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-04T05:23:35Z",
-          "r": 5
-        },
         {
           "t": "2026-12-04T06:23:32Z",
           "r": 7
@@ -554,55 +466,97 @@
         {
           "t": "2026-12-04T10:23:34Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 12
         }
       ],
-      "rank_change": -5,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Stafford",
-      "description": "Matthew Stafford is trending following an arm injury he sustained during the Rams' game against the Kansas City Chiefs.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.QnP4Hq-Qjkrt5fu2D3x9_gHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-04T02:23:37Z",
       "first_seen": "2026-12-04T02:23:37Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "dispatch-season-2",
+      "id": "keyshawn",
       "rank": 13,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
       "rank_history": [
         {
+          "t": "2026-12-04T08:23:34Z",
+          "r": 16
+        },
+        {
           "t": "2026-12-04T09:23:37Z",
-          "r": 14
+          "r": 15
         },
         {
           "t": "2026-12-04T10:23:34Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
           "r": 13
         }
       ],
-      "rank_change": 1,
+      "rank_change": 3,
       "is_new": false,
-      "topic": "Dispatch Season 2",
-      "description": "AdHoc Studio has officially announced 'Dispatch Season 2', sharing a new teaser video and early details about the upcoming project.",
-      "description_source": "gemini",
+      "topic": "Keyshawn",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.aA9I3pTfiVYbxLpH1boyqAHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T09:23:37Z",
-      "first_seen": "2026-12-04T09:23:37Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T08:23:34Z",
+      "first_seen": "2026-12-04T08:23:34Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "chiefskingdom",
+      "rank": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 14
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#chiefskingdom",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T11:23:35Z",
+      "first_seen": "2026-12-04T11:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-04T11:23:35Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -611,7 +565,7 @@
     },
     {
       "id": "toby-fox",
-      "rank": 14,
+      "rank": 15,
       "previous_rank": 15,
       "rank_4h_ago": 15,
       "rank_history": [
@@ -630,122 +584,34 @@
         {
           "t": "2026-12-04T10:23:34Z",
           "r": 14
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Toby Fox",
-      "description": "Toby Fox is trending on social media as players discuss a playable draft of Deltarune Chapter 6 alongside online speculation about his personal life.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.kuQ7sjzdlWnydhP5d__YQwHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T07:23:34Z",
-      "first_seen": "2026-12-04T07:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "josh-downs",
-      "rank": 15,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-04T04:23:35Z",
-          "r": 6
         },
         {
-          "t": "2026-12-04T05:23:35Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-04T06:23:32Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-04T07:23:34Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-04T08:23:34Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-04T09:23:37Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-04T10:23:34Z",
+          "t": "2026-12-04T11:23:35Z",
           "r": 15
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Josh Downs",
-      "description": "Josh Downs is receiving social media attention after recording a breakout performance and season-best game with the Chiefs.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.2zjs8HbKv1EMOC3nXcBYhQHaE7?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T02:23:37Z",
-      "first_seen": "2026-12-04T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "keyshawn",
-      "rank": 16,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-12-04T08:23:34Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-04T09:23:37Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-04T10:23:34Z",
-          "r": 16
         }
       ],
       "rank_change": 0,
       "is_new": false,
-      "topic": "Keyshawn",
+      "topic": "Toby Fox",
       "description": "",
       "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-04T08:23:34Z",
-      "first_seen": "2026-12-04T08:23:34Z",
+      "started_trending": "2026-12-04T07:23:34Z",
+      "first_seen": "2026-12-04T07:23:34Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "wally",
-      "rank": 17,
+      "rank": 16,
       "previous_rank": 9,
       "rank_4h_ago": 9,
       "rank_history": [
@@ -768,100 +634,78 @@
         {
           "t": "2026-12-04T10:23:34Z",
           "r": 17
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 16
         }
       ],
-      "rank_change": -8,
+      "rank_change": -7,
       "is_new": false,
       "topic": "Wally",
-      "description": "Wally Campbell is making news as Goodyear plans a public farewell for the council member.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.6Jcv87ZszUuen9HCROwjnwHaEo&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T06:23:32Z",
-      "first_seen": "2026-12-04T06:23:32Z",
-      "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "2-much",
-      "rank": 18,
-      "previous_rank": 17,
-      "rank_4h_ago": 17,
-      "rank_history": [
-        {
-          "t": "2026-12-04T08:23:34Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-04T09:23:37Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-04T10:23:34Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "2 MUCH",
       "description": "",
       "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-04T08:23:34Z",
-      "first_seen": "2026-12-04T08:23:34Z",
+      "started_trending": "2026-12-04T06:23:32Z",
+      "first_seen": "2026-12-04T06:23:32Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "kyren",
-      "rank": 19,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
+      "id": "chris-jones",
+      "rank": 17,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
+          "t": "2026-12-04T06:23:32Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-04T07:23:34Z",
+          "r": 6
+        },
+        {
           "t": "2026-12-04T08:23:34Z",
-          "r": 18
+          "r": 7
         },
         {
           "t": "2026-12-04T09:23:37Z",
-          "r": 18
+          "r": 7
         },
         {
           "t": "2026-12-04T10:23:34Z",
-          "r": 19
+          "r": 9
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 17
         }
       ],
-      "rank_change": -1,
+      "rank_change": -11,
       "is_new": false,
-      "topic": "Kyren",
-      "description": "Kyren Williams is trending among fantasy football players after being limited to just five touches in a recent Rams loss.",
-      "description_source": "gemini",
+      "topic": "Chris Jones",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.1gxN_mAi3s_FzjeyGva0ZQHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T08:23:34Z",
-      "first_seen": "2026-12-04T08:23:34Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T04:23:35Z",
+      "first_seen": "2026-12-04T04:23:35Z",
       "published": null,
-      "last_seen": "2026-12-04T10:23:34Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-04T11:23:35Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     }
