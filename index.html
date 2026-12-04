@@ -455,14 +455,18 @@ function changeHtml(it) {
 }
 function thumbHtml(it) {
   const url = safeUrl(it.image_url);
-  return url
-    ? `<img src="${esc(url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth&lt;100&amp;&amp;this.naturalHeight&lt;100)this.onerror()" onerror="this.outerHTML='<div class=&quot;thumb-fallback&quot;>No Image</div>'">`
+  const fallback = it.source === 'social_media' ? 'SocialMedia.png' : '';
+  const image = url || fallback;
+  return image
+    ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth&lt;100&amp;&amp;this.naturalHeight&lt;100)this.onerror()" onerror="${fallback && url ? `this.onerror=null;this.src='${fallback}'` : `this.outerHTML='<div class=&quot;thumb-fallback&quot;>No Image</div>'`}">`
     : '<div class="thumb-fallback">No Image</div>';
 }
 function rowThumbHtml(it) {
   const url = safeUrl(it.image_url);
-  return url
-    ? `<img src="${esc(url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth&lt;100&amp;&amp;this.naturalHeight&lt;100)this.onerror()" onerror="this.parentElement.innerHTML='<div class=&quot;row-thumb-fallback&quot;>No Img</div>'">`
+  const fallback = it.source === 'social_media' ? 'SocialMedia.png' : '';
+  const image = url || fallback;
+  return image
+    ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth&lt;100&amp;&amp;this.naturalHeight&lt;100)this.onerror()" onerror="${fallback && url ? `this.onerror=null;this.src='${fallback}'` : `this.parentElement.innerHTML='<div class=&quot;row-thumb-fallback&quot;>No Img</div>'`}">`
     : '<div class="row-thumb-fallback">No Img</div>';
 }
 function favToggleHtml(it, cls) {
