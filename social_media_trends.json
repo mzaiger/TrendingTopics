@@ -1,11 +1,11 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-04T17:27:44Z",
+  "updated": "2026-12-04T18:26:38Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 18,
+  "count": 17,
   "items": [
     {
       "id": "happy-hanukkah",
@@ -13,10 +13,6 @@
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
-        {
-          "t": "2026-12-04T12:13:43Z",
-          "r": 7
-        },
         {
           "t": "2026-12-04T13:23:33Z",
           "r": 3
@@ -36,12 +32,16 @@
         {
           "t": "2026-12-04T17:23:48Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 1
         }
       ],
       "rank_change": 2,
       "is_new": false,
       "topic": "Happy Hanukkah",
-      "description": "Hanukkah is trending as people across social media share greetings for the start of the Jewish holiday.",
+      "description": "Hanukkah begins tonight, prompting holiday greetings from various organizations and individuals around the world, alongside news of related political tensions in the West Bank.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.UQi5EijPDST3VgdiE1o1eQHaE8&pid=15.1",
@@ -50,26 +50,30 @@
       "started_trending": "2026-12-04T11:23:35Z",
       "first_seen": "2026-12-04T11:23:35Z",
       "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "teamily-ai-700k",
       "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-04T17:23:48Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 2
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Teamily AI 700K",
       "description": "",
       "description_source": "",
@@ -80,7 +84,41 @@
       "started_trending": "2026-12-04T17:23:48Z",
       "first_seen": "2026-12-04T17:23:48Z",
       "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "frank-martin",
+      "rank": 3,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-04T17:23:48Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Frank Martin",
+      "description": "UMass is reportedly placing basketball coach Frank Martin on administrative leave after a profane locker room tirade leaked on social media.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.h1ETlM6auYI5N0lRZ0IzFw?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T17:23:48Z",
+      "first_seen": "2026-12-04T17:23:48Z",
+      "published": null,
+      "last_seen": "2026-12-04T18:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -89,7 +127,7 @@
     },
     {
       "id": "10-q",
-      "rank": 3,
+      "rank": 4,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -108,12 +146,16 @@
         {
           "t": "2026-12-04T17:23:48Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 4
         }
       ],
-      "rank_change": 1,
+      "rank_change": 0,
       "is_new": false,
       "topic": "10-Q",
-      "description": "Nvidia stock is sliding amid reports that the company is expected to delay filing its 10-Q.",
+      "description": "Nvidia stock plummeted amid reports that the company is expected to delay filing its 10-Q report following a Senate grilling of its CEO.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.vCCP54Tu5ePpfFQkLLu9_gHaDt?r=0&pid=Api",
@@ -122,48 +164,18 @@
       "started_trending": "2026-12-04T14:23:36Z",
       "first_seen": "2026-12-04T14:23:36Z",
       "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "frank-martin",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-04T17:23:48Z",
-          "r": 4
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Frank Martin",
-      "description": "UMass basketball head coach Frank Martin has reportedly been placed on administrative leave following leaked audio.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-04T17:23:48Z",
-      "first_seen": "2026-12-04T17:23:48Z",
-      "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "chobani",
       "rank": 5,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
           "t": "2026-12-04T13:23:33Z",
@@ -184,9 +196,13 @@
         {
           "t": "2026-12-04T17:23:48Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 5
         }
       ],
-      "rank_change": 3,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Chobani",
       "description": "",
@@ -198,16 +214,194 @@
       "started_trending": "2026-12-04T13:23:33Z",
       "first_seen": "2026-12-04T13:23:33Z",
       "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "la-habana",
+      "rank": 6,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-12-04T17:23:48Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "La Habana",
+      "description": "A small plane flew over Havana, Cuba, dropping leaflets that criticized the regime and called for a political transition, prompting strong condemnation from Cuban leadership.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.SgxlEpM5RsIVyEFaE7lOwAHaFj&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T17:23:48Z",
+      "first_seen": "2026-12-04T17:23:48Z",
+      "published": null,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "john-bolton",
+      "rank": 7,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-04T13:23:33Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-04T14:23:36Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-04T16:23:43Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-04T17:23:48Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 7
+        }
+      ],
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "John Bolton",
+      "description": "Former national security advisor John Bolton is facing sentencing for retaining defense information and sending classified material to relatives.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.zWOdNlcE7kiLWAbxfsm96Q&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T13:23:33Z",
+      "first_seen": "2026-12-04T13:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "craig-bell",
+      "rank": 8,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-04T17:23:48Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 8
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "Craig Bell",
+      "description": "Elko New Market Police Chief Craig Bell was shot and killed outside his south Minneapolis home while off duty, leading to a shelter-in-place order.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.Ue_lNjPIzJj1hriBgGM_-AHaE6&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T17:23:48Z",
+      "first_seen": "2026-12-04T17:23:48Z",
+      "published": null,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "chip",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 9
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Chip",
+      "description": "Chip Kelly is emerging as a candidate for the Oregon Ducks offensive coordinator opening, while news also focuses on chip factories and manufacturing investments.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.0SvKnpu1g80eNV5FVqMcAA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T18:23:41Z",
+      "first_seen": "2026-12-04T18:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "umass",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "UMass",
+      "description": "UMass is placing basketball coach Frank Martin on administrative leave with pay after a profane locker room audio recording leaked on social media.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.ID1-m_fOCZo1OZWr5TDC9wHaGx?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T18:23:41Z",
+      "first_seen": "2026-12-04T18:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "rove",
-      "rank": 6,
+      "rank": 11,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -226,12 +420,16 @@
         {
           "t": "2026-12-04T17:23:48Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 11
         }
       ],
-      "rank_change": -1,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Rove",
-      "description": "GOP strategist Karl Rove is trending after criticizing JD Vance's populist speech as not conservative, prompting a swift response from Vance.",
+      "description": "GOP strategist Karl Rove criticized JD Vance over a populist speech, arguing he is not a conservative, which prompted a sharp response from Vance.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.B5w2_oYL1yVsMEklDEuS1AHaE8?r=0&pid=Api",
@@ -240,23 +438,79 @@
       "started_trending": "2026-12-04T14:23:36Z",
       "first_seen": "2026-12-04T14:23:36Z",
       "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "conroe",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Conroe",
+      "description": "A suspect was captured following a multi-day manhunt after escaping a Conroe hospital, while a separate barricade situation in Montgomery County left multiple officers injured and the suspect killed.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.UElgO99Yh2Jj830Ka-dTgQAAAA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T18:23:41Z",
+      "first_seen": "2026-12-04T18:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "viva-cuba-libre",
+      "rank": 13,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 13
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "VIVA CUBA LIBRE",
+      "description": "A small plane flew over Havana, Cuba, releasing revolutionary leaflets to criticize the regime and support a political transition, drawing swift condemnation from Cuban authorities.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.FLIV-8egxCEhHnsCQ_W7wwHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T18:23:41Z",
+      "first_seen": "2026-12-04T18:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "good-friday",
-      "rank": 7,
+      "rank": 14,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-04T12:13:43Z",
-          "r": 1
-        },
         {
           "t": "2026-12-04T13:23:33Z",
           "r": 1
@@ -276,131 +530,59 @@
         {
           "t": "2026-12-04T17:23:48Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 14
         }
       ],
-      "rank_change": -6,
+      "rank_change": -13,
       "is_new": false,
       "topic": "Good Friday",
-      "description": "",
-      "description_source": "no_info",
+      "description": "Local media outlets are sharing uplifting stories and community updates under a recurring 'Feel Good Friday' feature, ranging from anniversary surprises to local fundraisers.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.d4hAL-oKCrop2bTL1F_R8wHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-04T12:13:43Z",
       "first_seen": "2026-12-04T12:13:43Z",
       "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-04T18:23:41Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "chip-kelly",
-      "rank": 8,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
+      "id": "nflpa",
+      "rank": 15,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
       "rank_history": [
         {
-          "t": "2026-12-04T16:23:43Z",
-          "r": 5
+          "t": "2026-12-04T17:23:48Z",
+          "r": 17
         },
         {
-          "t": "2026-12-04T17:23:48Z",
-          "r": 8
+          "t": "2026-12-04T18:23:41Z",
+          "r": 15
         }
       ],
-      "rank_change": -3,
+      "rank_change": 2,
       "is_new": false,
-      "topic": "Chip Kelly",
-      "description": "Chip Kelly has emerged as a potential candidate for the Oregon Ducks offensive coordinator position on Dan Lanning's coaching staff.",
+      "topic": "NFLPA",
+      "description": "The NFL and NFLPA have launched a joint independent review into quarterback Jalen Hurts' medical diagnosis and treatment for a blood clot.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.5j0wWRS13C719p3kgXl0jwHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T16:23:43Z",
-      "first_seen": "2026-12-04T16:23:43Z",
-      "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "john-bolton",
-      "rank": 9,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-12-04T13:23:33Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-04T15:23:36Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-04T16:23:43Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-04T17:23:48Z",
-          "r": 9
-        }
-      ],
-      "rank_change": 5,
-      "is_new": false,
-      "topic": "John Bolton",
-      "description": "Former national security adviser John Bolton faces a sentencing hearing for retaining classified information used for a book.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.zWOdNlcE7kiLWAbxfsm96Q&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T13:23:33Z",
-      "first_seen": "2026-12-04T13:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "la-habana",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-04T17:23:48Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "La Habana",
-      "description": "A small plane flew over Havana, Cuba, dropping anti-government leaflets and prompting condemnation from Cuban leaders.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.SgxlEpM5RsIVyEFaE7lOwAHaFj&pid=15.1",
+      "image_url": "https://tse4.mm.bing.net/th?id=OIF.ug4/h6hgQjgKaczoxl2BHg&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-04T17:23:48Z",
       "first_seen": "2026-12-04T17:23:48Z",
       "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
+      "last_seen": "2026-12-04T18:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -408,29 +590,33 @@
       "extra": {}
     },
     {
-      "id": "craig-bell",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "soobin",
+      "rank": 16,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
       "rank_history": [
         {
           "t": "2026-12-04T17:23:48Z",
-          "r": 11
+          "r": 13
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 16
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Craig Bell",
-      "description": "An off-duty Elko New Market police chief was fatally shot in Minneapolis while reportedly trying to stop a crime.",
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "soobin",
+      "description": "TXT member Soobin is trending as fans celebrate his birthday with Weverse updates, brand collaborations, and new photo releases.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.Ue_lNjPIzJj1hriBgGM_-AHaE6&pid=15.1",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.ha7wmTRTtddvR3hQFWMkBgHaLG&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-04T17:23:48Z",
       "first_seen": "2026-12-04T17:23:48Z",
       "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
+      "last_seen": "2026-12-04T18:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -439,7 +625,7 @@
     },
     {
       "id": "happy-birthday-dan",
-      "rank": 12,
+      "rank": 17,
       "previous_rank": 11,
       "rank_4h_ago": 11,
       "rank_history": [
@@ -454,9 +640,13 @@
         {
           "t": "2026-12-04T17:23:48Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-04T18:23:41Z",
+          "r": 17
         }
       ],
-      "rank_change": -1,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Happy Birthday Dan",
       "description": "",
@@ -468,226 +658,10 @@
       "started_trending": "2026-12-04T15:23:36Z",
       "first_seen": "2026-12-04T15:23:36Z",
       "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "soobin",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-04T17:23:48Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "soobin",
-      "description": "TXT member Soobin is trending on social media following a new collaboration and campaign with CHAGEE and Dolce&Gabbana Beauty.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.ha7wmTRTtddvR3hQFWMkBgHaLG&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T17:23:48Z",
-      "first_seen": "2026-12-04T17:23:48Z",
-      "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "red-friday",
-      "rank": 14,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-04T12:13:43Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-04T13:23:33Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-04T15:23:36Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-04T16:23:43Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-04T17:23:48Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -12,
-      "is_new": false,
-      "topic": "RED Friday",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-04T10:23:34Z",
-      "first_seen": "2026-12-04T10:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "happy-founders",
-      "rank": 15,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-04T15:23:36Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-04T16:23:43Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-04T17:23:48Z",
-          "r": 15
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Happy Founders",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-04T14:23:36Z",
-      "first_seen": "2026-12-04T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
+      "last_seen": "2026-12-04T18:23:41Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "havana",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-04T17:23:48Z",
-          "r": 16
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Havana",
-      "description": "A small plane flew over Havana, Cuba, dropping leaflets that called for free elections and a political transition.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-04T17:23:48Z",
-      "first_seen": "2026-12-04T17:23:48Z",
-      "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nflpa",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-04T17:23:48Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "NFLPA",
-      "description": "The NFL and NFLPA have launched a joint independent review into Jalen Hurts' medical diagnosis and blood clot treatment.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th?id=OIF.ug4/h6hgQjgKaczoxl2BHg&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T17:23:48Z",
-      "first_seen": "2026-12-04T17:23:48Z",
-      "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nationalcookieday",
-      "rank": 18,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
-      "rank_history": [
-        {
-          "t": "2026-12-04T16:23:43Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-04T17:23:48Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "#NationalCookieDay",
-      "description": "Social media users are celebrating National Cookie Day by sharing various deals, freebies, and promotions from popular food chains.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.2Telzo2ly5u0uXu1qK8bYw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T16:23:43Z",
-      "first_seen": "2026-12-04T16:23:43Z",
-      "published": null,
-      "last_seen": "2026-12-04T17:23:48Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     }
