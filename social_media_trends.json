@@ -1,15 +1,49 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-04T14:25:41Z",
+  "updated": "2026-12-04T15:25:01Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 16,
+  "count": 15,
   "items": [
     {
-      "id": "good-friday",
+      "id": "10-q",
       "rank": 1,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-04T14:23:36Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "10-Q",
+      "description": "Nvidia stock plummeted and slid on social media following reports that the company is reportedly delaying its 10-Q filing.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.vCCP54Tu5ePpfFQkLLu9_gHaDt?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T14:23:36Z",
+      "first_seen": "2026-12-04T14:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "good-friday",
+      "rank": 2,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -24,13 +58,17 @@
         {
           "t": "2026-12-04T14:23:36Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 2
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Good Friday",
-      "description": "The term is trending as a common phrase used in local news headlines to describe positive stories or the arrival of Friday.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -38,56 +76,10 @@
       "started_trending": "2026-12-04T12:13:43Z",
       "first_seen": "2026-12-04T12:13:43Z",
       "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "red-friday",
-      "rank": 2,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-04T10:23:34Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-04T11:23:35Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-04T12:13:43Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-04T13:23:33Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 2
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "RED Friday",
-      "description": "The term is trending due to various sports matchups and retail sales events occurring on Friday, December 4.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.dXgN59hL_aZcGWco20hLoAHaEg?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T10:23:34Z",
-      "first_seen": "2026-12-04T10:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -112,12 +104,16 @@
         {
           "t": "2026-12-04T14:23:36Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 3
         }
       ],
       "rank_change": 5,
       "is_new": false,
       "topic": "Happy Hanukkah",
-      "description": "The phrase is trending following reports of Israeli settlers vandalizing Palestinian homes and vehicles with the slogan 'Happy Hanukkah, revenge' in the West Bank.",
+      "description": "Hanukkah discussions are trending on social media as the holiday begins, alongside reports of Israeli settlers vandalizing Palestinian homes and cars with graffiti in the West Bank.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.UQi5EijPDST3VgdiE1o1eQHaE8&pid=15.1",
@@ -126,58 +122,32 @@
       "started_trending": "2026-12-04T11:23:35Z",
       "first_seen": "2026-12-04T11:23:35Z",
       "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "10-q",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 4
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "10-Q",
-      "description": "Nvidia stock is falling amid reports that the company may delay the filing of its 10-Q quarterly report following a Senate hearing.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.vCCP54Tu5ePpfFQkLLu9_gHaDt?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T14:23:36Z",
-      "first_seen": "2026-12-04T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "rove",
-      "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 4,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
       "rank_history": [
         {
           "t": "2026-12-04T14:23:36Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 4
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "Rove",
-      "description": "Republican strategist Karl Rove is trending for publicly criticizing JD Vance, labeling his recent populist speech as not conservative.",
+      "description": "Republican strategist Karl Rove is trending on social media after criticizing JD Vance's populist speech and questioning his conservative credentials.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.B5w2_oYL1yVsMEklDEuS1AHaE8?r=0&pid=Api",
@@ -186,10 +156,60 @@
       "started_trending": "2026-12-04T14:23:36Z",
       "first_seen": "2026-12-04T14:23:36Z",
       "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "red-friday",
+      "rank": 5,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
+      "rank_history": [
+        {
+          "t": "2026-12-04T10:23:34Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-04T11:23:35Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-04T12:13:43Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-04T13:23:33Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-04T14:23:36Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 5
+        }
+      ],
+      "rank_change": -4,
+      "is_new": false,
+      "topic": "RED Friday",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T10:23:34Z",
+      "first_seen": "2026-12-04T10:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -206,6 +226,10 @@
         {
           "t": "2026-12-04T14:23:36Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 6
         }
       ],
       "rank_change": 2,
@@ -220,7 +244,41 @@
       "started_trending": "2026-12-04T13:23:33Z",
       "first_seen": "2026-12-04T13:23:33Z",
       "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "september-and-october",
+      "rank": 7,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-12-04T14:23:36Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 7
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "September and October",
+      "description": "U.S. economic data showing job losses in November and downward revisions for September and October are sparking discussions on social media.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.fxf2SWru03ff2j7dq8gRvgHaE7&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T14:23:36Z",
+      "first_seen": "2026-12-04T14:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-04T15:23:36Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -228,29 +286,139 @@
       "extra": {}
     },
     {
-      "id": "september-and-october",
-      "rank": 7,
+      "id": "john-bolton",
+      "rank": 8,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-12-04T13:23:33Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-04T14:23:36Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 8
+        }
+      ],
+      "rank_change": 6,
+      "is_new": false,
+      "topic": "John Bolton",
+      "description": "Former national security adviser John Bolton is trending on social media as he faces sentencing in a classified documents case.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.zWOdNlcE7kiLWAbxfsm96Q&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T13:23:33Z",
+      "first_seen": "2026-12-04T13:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "chris-hemsworth",
+      "rank": 9,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
+      "rank_history": [
+        {
+          "t": "2026-12-04T13:23:33Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-04T14:23:36Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 9
+        }
+      ],
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "Chris Hemsworth",
+      "description": "Chris Hemsworth is trending on social media after a man lunged at him during an Avengers event in Australia.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.RKcYAaY51hJtqhbaMEvT5gHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T13:23:33Z",
+      "first_seen": "2026-12-04T13:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "6-000-in-november",
+      "rank": 10,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-04T14:23:36Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 10
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
+      "topic": "6,000 in November",
+      "description": "Social media is reacting to the U.S. labor market stalling as reports show the economy lost 6,000 jobs in November and unemployment reached 4%.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.H56sKoBdszgeN8TYvnjWsQHaGE?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-04T14:23:36Z",
+      "first_seen": "2026-12-04T14:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "happy-birthday-dan",
+      "rank": 11,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 7
+          "t": "2026-12-04T15:23:36Z",
+          "r": 11
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "September and October",
-      "description": "The months are trending as a timeframe for various economic reports, humanitarian snapshots, and monthly performance recognitions.",
-      "description_source": "gemini",
+      "topic": "Happy Birthday Dan",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-04T14:23:36Z",
-      "first_seen": "2026-12-04T14:23:36Z",
+      "started_trending": "2026-12-04T15:23:36Z",
+      "first_seen": "2026-12-04T15:23:36Z",
       "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
+      "last_seen": "2026-12-04T15:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -259,7 +427,7 @@
     },
     {
       "id": "happy-friyay",
-      "rank": 8,
+      "rank": 12,
       "previous_rank": 7,
       "rank_4h_ago": 7,
       "rank_history": [
@@ -270,13 +438,17 @@
         {
           "t": "2026-12-04T14:23:36Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 12
         }
       ],
-      "rank_change": -1,
+      "rank_change": -5,
       "is_new": false,
       "topic": "Happy Friyay",
-      "description": "The term is trending as a popular social media expression used to celebrate the arrival of Friday.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -284,46 +456,16 @@
       "started_trending": "2026-12-04T13:23:33Z",
       "first_seen": "2026-12-04T13:23:33Z",
       "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "6-000-in-november",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 9
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "6,000 in November",
-      "description": "The U.S. labor market is trending after unexpectedly losing 6,000 jobs in November, defying forecasts of job growth.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.H56sKoBdszgeN8TYvnjWsQHaGE?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T14:23:36Z",
-      "first_seen": "2026-12-04T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "remember-everyone-deployed",
-      "rank": 10,
+      "rank": 13,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -338,9 +480,13 @@
         {
           "t": "2026-12-04T14:23:36Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 13
         }
       ],
-      "rank_change": -6,
+      "rank_change": -9,
       "is_new": false,
       "topic": "Remember Everyone Deployed",
       "description": "",
@@ -352,41 +498,41 @@
       "started_trending": "2026-12-04T12:13:43Z",
       "first_seen": "2026-12-04T12:13:43Z",
       "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "john-bolton",
-      "rank": 11,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "id": "happy-founders",
+      "rank": 14,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
       "rank_history": [
         {
-          "t": "2026-12-04T13:23:33Z",
-          "r": 14
+          "t": "2026-12-04T14:23:36Z",
+          "r": 16
         },
         {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 11
+          "t": "2026-12-04T15:23:36Z",
+          "r": 14
         }
       ],
-      "rank_change": 3,
+      "rank_change": 2,
       "is_new": false,
-      "topic": "John Bolton",
-      "description": "Former national security adviser John Bolton is trending as he faces sentencing for the mishandling of classified information.",
-      "description_source": "gemini",
+      "topic": "Happy Founders",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.zWOdNlcE7kiLWAbxfsm96Q&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T13:23:33Z",
-      "first_seen": "2026-12-04T13:23:33Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-04T14:23:36Z",
+      "first_seen": "2026-12-04T14:23:36Z",
       "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
+      "last_seen": "2026-12-04T15:23:36Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -394,38 +540,8 @@
       "extra": {}
     },
     {
-      "id": "nationalcookieday",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#NationalCookieDay",
-      "description": "National Cookie Day is trending as various businesses offer freebies and special deals on cookies to celebrate the occasion.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.NMY0FkVfKePNfSDmt-TuywHaLH?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T14:23:36Z",
-      "first_seen": "2026-12-04T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "perthsanta-pink-holiday-live",
-      "rank": 13,
+      "rank": 15,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -436,9 +552,13 @@
         {
           "t": "2026-12-04T14:23:36Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-04T15:23:36Z",
+          "r": 15
         }
       ],
-      "rank_change": -8,
+      "rank_change": -10,
       "is_new": false,
       "topic": "PERTHSANTA PINK HOLIDAY LIVE",
       "description": "",
@@ -450,120 +570,10 @@
       "started_trending": "2026-12-04T13:23:33Z",
       "first_seen": "2026-12-04T13:23:33Z",
       "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "sarov",
-      "rank": 14,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-12-04T10:23:34Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-04T11:23:35Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-04T12:13:43Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-04T13:23:33Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -13,
-      "is_new": false,
-      "topic": "Sarov",
-      "description": "A deadly explosion at a secretive Russian nuclear research facility in Sarov has resulted in five reported deaths.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.2U2UQ6Bf9VpI0HTXEGQMRQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T10:23:34Z",
-      "first_seen": "2026-12-04T10:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "chris-hemsworth",
-      "rank": 15,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-12-04T13:23:33Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Chris Hemsworth",
-      "description": "Actor Chris Hemsworth is trending after a man lunged at him during an Avengers: Doomsday promotional event in Australia.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.RKcYAaY51hJtqhbaMEvT5gHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-04T13:23:33Z",
-      "first_seen": "2026-12-04T13:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "happy-founders",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-04T14:23:36Z",
-          "r": 16
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Happy Founders",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-04T14:23:36Z",
-      "first_seen": "2026-12-04T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-04T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-04T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     }
