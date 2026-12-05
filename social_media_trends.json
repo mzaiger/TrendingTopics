@@ -1,15 +1,83 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-05T22:26:51Z",
+  "updated": "2026-12-05T23:25:39Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 20,
+  "count": 19,
   "items": [
     {
-      "id": "miami",
+      "id": "arch-manning",
       "rank": 1,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
+      "rank_history": [
+        {
+          "t": "2026-12-05T22:23:34Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Arch Manning",
+      "description": "Arch Manning is trending on social media amid NFL draft buzz, transfer destination discussions, and his performance in the college football conference championship game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.Xce9CJdz2lvXO6BFsmy_0AHaE7&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T22:23:34Z",
+      "first_seen": "2026-12-05T22:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "georgia",
+      "rank": 2,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-05T22:23:34Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 2
+        }
+      ],
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "Georgia",
+      "description": "Georgia is trending on social media as the Bulldogs face off against Texas in the SEC Championship Game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.ZOeD9AQ5mpjtmodXAt180QHaE7&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T22:23:34Z",
+      "first_seen": "2026-12-05T22:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "miami",
+      "rank": 3,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
@@ -20,12 +88,16 @@
         {
           "t": "2026-12-05T22:23:34Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 3
         }
       ],
-      "rank_change": 1,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Miami",
-      "description": "Miami is trending on social media after suffering a heartbreaking 34-31 loss to Wake Forest in the ACC Championship Game, leaving their College Football Playoff hopes in question.",
+      "description": "Miami is trending on social media after suffering a tough loss to Wake Forest in the ACC Championship Game, raising questions about their College Football Playoff chances.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.aXOtcv6UzfPHraDr7PPljw&pid=15.1",
@@ -34,7 +106,7 @@
       "started_trending": "2026-12-05T21:23:34Z",
       "first_seen": "2026-12-05T21:23:34Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
+      "last_seen": "2026-12-05T23:23:32Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -42,45 +114,11 @@
       "extra": {}
     },
     {
-      "id": "arch-manning",
-      "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-05T22:23:34Z",
-          "r": 2
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Arch Manning",
-      "description": "Arch Manning is trending on social media amid 2027 NFL Draft buzz, rumors linking him to an AFC franchise, and as the Longhorns prepare for championship week.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.Xce9CJdz2lvXO6BFsmy_0AHaE7&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-05T22:23:34Z",
-      "first_seen": "2026-12-05T22:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "wake-forest",
-      "rank": 3,
+      "rank": 4,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-05T17:23:31Z",
-          "r": 1
-        },
         {
           "t": "2026-12-05T18:23:39Z",
           "r": 1
@@ -100,12 +138,16 @@
         {
           "t": "2026-12-05T22:23:34Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 4
         }
       ],
-      "rank_change": -2,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Wake Forest",
-      "description": "Wake Forest is trending on social media after upsetting Miami 34-31 to win the ACC Championship and clinch a spot in the College Football Playoff.",
+      "description": "Wake Forest is trending on social media after defeating Miami to win the ACC Championship and clinch a spot in the playoffs.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.JH4XFnF6tlVypjK3M8WNmAHaE8&pid=15.1",
@@ -114,28 +156,32 @@
       "started_trending": "2026-12-05T17:23:31Z",
       "first_seen": "2026-12-05T17:23:31Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "izzy",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 5,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
       "rank_history": [
         {
           "t": "2026-12-05T22:23:34Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 5
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -1,
+      "is_new": false,
       "topic": "Izzy",
-      "description": "Israel Adesanya is trending on social media following his five-round fight against Roman Kopylov at UFC Saudi Arabia.",
+      "description": "Izzy, also known as Israel Adesanya, is trending on social media after suffering a fifth consecutive loss in a bout against Roman Kopylov, prompting retirement calls from fans.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.tPASwk3KwbM5TGwQMS4T0wHaHa&pid=15.1",
@@ -144,7 +190,75 @@
       "started_trending": "2026-12-05T22:23:34Z",
       "first_seen": "2026-12-05T22:23:34Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "secchampionship",
+      "rank": 6,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-05T22:23:34Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "#SECChampionship",
+      "description": "The SEC Championship is trending on social media as fans follow live updates, scores, and photos from the matchup between Georgia and Texas.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.TssfprZewW0jRpUsHNfFrAHaEc&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T22:23:34Z",
+      "first_seen": "2026-12-05T22:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "texas",
+      "rank": 7,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-05T22:23:34Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 7
+        }
+      ],
+      "rank_change": 5,
+      "is_new": false,
+      "topic": "Texas",
+      "description": "Texas is trending on social media during their high-stakes matchup against Georgia in the SEC Championship Game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.uj32OQN3A0UOVFKXqXSusA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T22:23:34Z",
+      "first_seen": "2026-12-05T22:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-05T23:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -153,7 +267,7 @@
     },
     {
       "id": "fortnite",
-      "rank": 5,
+      "rank": 8,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -168,12 +282,16 @@
         {
           "t": "2026-12-05T22:23:34Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 8
         }
       ],
-      "rank_change": 0,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Fortnite",
-      "description": "Fortnite is trending on social media due to Drake's virtual concert featuring a Captain X reveal, a server outage, and the launch of a new era with the Infinite Battle Pass.",
+      "description": "Fortnite is trending on social media due to the launch of its new era and features, alongside an epic in-game concert by Drake.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.4_K4Cqa4K_eSpJm0hvsZXAHaDt?r=0&pid=Api",
@@ -182,37 +300,71 @@
       "started_trending": "2026-12-05T20:23:32Z",
       "first_seen": "2026-12-05T20:23:32Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "georgia",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "sark",
+      "rank": 9,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
       "rank_history": [
         {
           "t": "2026-12-05T22:23:34Z",
-          "r": 6
+          "r": 18
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 9
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Georgia",
-      "description": "Georgia is trending on social media as the Bulldogs face Texas in the SEC Championship Game.",
+      "rank_change": 9,
+      "is_new": false,
+      "topic": "Sark",
+      "description": "Steve Sarkisian is trending on social media as his Texas team prepares to face Georgia in the SEC Championship Game.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.ZOeD9AQ5mpjtmodXAt180QHaE7&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.0hNG1jWYWsXCEKcbNQCYoQHaFG?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-05T22:23:34Z",
       "first_seen": "2026-12-05T22:23:34Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mario",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Mario",
+      "description": "Mario Cristobal is trending on social media as fans and analysts criticize his decision to attempt a fake field goal during Miami's ACC championship loss.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.b6MhSAoH_1MqvDmOWj8cqAHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T23:23:32Z",
+      "first_seen": "2026-12-05T23:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-05T23:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -221,7 +373,7 @@
     },
     {
       "id": "drake",
-      "rank": 7,
+      "rank": 11,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -240,12 +392,16 @@
         {
           "t": "2026-12-05T22:23:34Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 11
         }
       ],
-      "rank_change": -4,
+      "rank_change": -8,
       "is_new": false,
       "topic": "Drake",
-      "description": "Drake is trending on social media due to his virtual Fortnite concert and a close basketball matchup between Michigan State and Drake.",
+      "description": "Drake is trending on social media for headlining an epic virtual concert event in Fortnite.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.oNNjQ-DQNvFcBdt4_1PUUgHaE5&pid=15.1",
@@ -254,274 +410,32 @@
       "started_trending": "2026-12-05T19:23:37Z",
       "first_seen": "2026-12-05T19:23:37Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mario-cristobal",
-      "rank": 8,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-05T20:23:32Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-05T21:23:34Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-05T22:23:34Z",
-          "r": 8
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Mario Cristobal",
-      "description": "Miami coach Mario Cristobal is facing heavy criticism on social media for a costly and aggressive fake field goal call during their ACC championship loss to Wake Forest.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.b6MhSAoH_1MqvDmOWj8cqAHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-05T20:23:32Z",
-      "first_seen": "2026-12-05T20:23:32Z",
-      "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "secchampionship",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-05T22:23:34Z",
-          "r": 9
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#SECChampionship",
-      "description": "The SEC Championship is trending on social media as fans follow live updates, photos, and highlights from the high-stakes matchup between Georgia and Texas.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.TssfprZewW0jRpUsHNfFrAHaEc&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-05T22:23:34Z",
-      "first_seen": "2026-12-05T22:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ufcsaudiarabia",
-      "rank": 10,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-05T19:23:37Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-05T20:23:32Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-05T21:23:34Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-05T22:23:34Z",
-          "r": 10
-        }
-      ],
-      "rank_change": -8,
-      "is_new": false,
-      "topic": "#UFCSaudiArabia",
-      "description": "UFC Saudi Arabia is trending on social media following major fight results, including Ian Machado Garry's knockout win over Yaroslav Amosov and Israel Adesanya's bout against Roman Kopylov.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.HiD9hxLxAyZq8WrvJFwwQgHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-05T19:23:37Z",
-      "first_seen": "2026-12-05T19:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mensah",
-      "rank": 11,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-12-05T19:23:37Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-05T20:23:32Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-05T21:23:34Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-05T22:23:34Z",
-          "r": 11
-        }
-      ],
-      "rank_change": -10,
-      "is_new": false,
-      "topic": "Mensah",
-      "description": "Darian Mensah is trending on social media after sparking Heisman conversations with an evasive touchdown pass and his performance for Wake Forest in the ACC title game.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.lQBek75bL3nyG1jFbQJUmwHaE9&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-05T19:23:37Z",
-      "first_seen": "2026-12-05T19:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "texas",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-05T22:23:34Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Texas",
-      "description": "Texas is trending on social media as the Longhorns face Georgia in the SEC Championship Game.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.uj32OQN3A0UOVFKXqXSusA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-05T22:23:34Z",
-      "first_seen": "2026-12-05T22:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ian-garry",
-      "rank": 13,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-05T21:23:34Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-05T22:23:34Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "Ian Garry",
-      "description": "Ian Machado Garry is trending on social media after securing a late TKO and statement knockout victory over Yaroslav Amosov at UFC Saudi Arabia.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.JYAMiMRhjGc_oU2kzMoiowHaIV&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-05T21:23:34Z",
-      "first_seen": "2026-12-05T21:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "gunner-stockton",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-05T22:23:34Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Gunner Stockton",
-      "description": "Gunner Stockton is trending on social media as he warms up for the SEC Championship Game alongside the Georgia quarterbacks.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.JC5AnxxYujAOZLh0md8ncw?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-05T22:23:34Z",
-      "first_seen": "2026-12-05T22:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "dawgs",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 12,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
       "rank_history": [
         {
           "t": "2026-12-05T22:23:34Z",
           "r": 15
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 12
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 3,
+      "is_new": false,
       "topic": "Dawgs",
-      "description": "Fans are using social media to share game-day picks, chants, and live updates as championship week concludes for college football teams.",
+      "description": "Dawgs is trending on social media as Georgia fans gather and rally ahead of the SEC Championship Game.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.Mt5cNQ_ZnkNlRqAIoC4wQAHaD4?r=0&pid=Api",
@@ -530,37 +444,7 @@
       "started_trending": "2026-12-05T22:23:34Z",
       "first_seen": "2026-12-05T22:23:34Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "toney",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-05T22:23:34Z",
-          "r": 16
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Toney",
-      "description": "Miami wide receiver Malachi Toney is trending on social media following injury updates and his speedy return to the field for the ACC championship game.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.Jf9llXP83mFPtxV2ChA40gHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-05T22:23:34Z",
-      "first_seen": "2026-12-05T22:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
+      "last_seen": "2026-12-05T23:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -569,7 +453,7 @@
     },
     {
       "id": "nidal-hasan",
-      "rank": 17,
+      "rank": 13,
       "previous_rank": 11,
       "rank_4h_ago": 11,
       "rank_history": [
@@ -592,12 +476,16 @@
         {
           "t": "2026-12-05T22:23:34Z",
           "r": 17
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 13
         }
       ],
-      "rank_change": -6,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Nidal Hasan",
-      "description": "Nidal Hasan is trending on social media following military confirmations and news reports that the Fort Hood shooter was executed by a U.S. Army firing squad.",
+      "description": "Nidal Hasan is trending on social media following news of his execution by firing squad at Fort Hood.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIF.zvnCiVcfZvsVVuxV3hJfAQ?r=0&pid=Api",
@@ -606,37 +494,41 @@
       "started_trending": "2026-12-05T18:23:39Z",
       "first_seen": "2026-12-05T18:23:39Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "sark",
-      "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "gunner-stockton",
+      "rank": 14,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
       "rank_history": [
         {
           "t": "2026-12-05T22:23:34Z",
-          "r": 18
+          "r": 14
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 14
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Sark",
-      "description": "Steve Sarkisian is trending on social media as comments from Nick Saban surface and he prepares the Texas team to face Georgia in the SEC Championship Game.",
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Gunner Stockton",
+      "description": "Gunner Stockton is trending on social media as the Georgia quarterback takes the field for the SEC Championship Game.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.0hNG1jWYWsXCEKcbNQCYoQHaFG?r=0&pid=Api",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIF.JC5AnxxYujAOZLh0md8ncw?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-05T22:23:34Z",
       "first_seen": "2026-12-05T22:23:34Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
+      "last_seen": "2026-12-05T23:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -644,21 +536,71 @@
       "extra": {}
     },
     {
+      "id": "mensah",
+      "rank": 15,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
+      "rank_history": [
+        {
+          "t": "2026-12-05T19:23:37Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-05T20:23:32Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-05T21:23:34Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-05T22:23:34Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 15
+        }
+      ],
+      "rank_change": -14,
+      "is_new": false,
+      "topic": "Mensah",
+      "description": "Darian Mensah is trending on social media after an impressive performance and touchdown pass for Miami during the ACC championship game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.lQBek75bL3nyG1jFbQJUmwHaE9&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T19:23:37Z",
+      "first_seen": "2026-12-05T19:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
       "id": "cam-coleman",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 16,
+      "previous_rank": 19,
+      "rank_4h_ago": 19,
       "rank_history": [
         {
           "t": "2026-12-05T22:23:34Z",
           "r": 19
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 16
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 3,
+      "is_new": false,
       "topic": "Cam Coleman",
-      "description": "",
-      "description_source": "no_info",
+      "description": "Cam Coleman is trending on social media as his name circulates in NFL draft watch discussions during the SEC Championship Game.",
+      "description_source": "gemini",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -666,7 +608,7 @@
       "started_trending": "2026-12-05T22:23:34Z",
       "first_seen": "2026-12-05T22:23:34Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
+      "last_seen": "2026-12-05T23:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -674,48 +616,112 @@
       "extra": {}
     },
     {
-      "id": "gio-lopez",
-      "rank": 20,
+      "id": "ufcsaudiarabia",
+      "rank": 17,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
         {
-          "t": "2026-12-05T18:23:39Z",
+          "t": "2026-12-05T19:23:37Z",
           "r": 2
         },
         {
-          "t": "2026-12-05T19:23:37Z",
-          "r": 6
-        },
-        {
           "t": "2026-12-05T20:23:32Z",
-          "r": 7
+          "r": 9
         },
         {
           "t": "2026-12-05T21:23:34Z",
-          "r": 10
+          "r": 7
         },
         {
           "t": "2026-12-05T22:23:34Z",
-          "r": 20
+          "r": 10
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 17
         }
       ],
-      "rank_change": -18,
+      "rank_change": -15,
       "is_new": false,
-      "topic": "Gio Lopez",
-      "description": "Gio Lopez is trending on social media after leading Wake Forest to an upset victory over Miami in the ACC title game with a crucial touchdown.",
+      "topic": "#UFCSaudiArabia",
+      "description": "UFC Saudi Arabia is trending on social media following Roman Kopylov's short-notice victory over Israel Adesanya in the main event.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.6Z-WcTqr_apc9oF0ARBzRAEsCo&pid=15.1",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.HiD9hxLxAyZq8WrvJFwwQgHaEK&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-05T18:23:39Z",
-      "first_seen": "2026-12-05T18:23:39Z",
+      "started_trending": "2026-12-05T19:23:37Z",
+      "first_seen": "2026-12-05T19:23:37Z",
       "published": null,
-      "last_seen": "2026-12-05T22:23:34Z",
+      "last_seen": "2026-12-05T23:23:32Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "toney",
+      "rank": 18,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
+      "rank_history": [
+        {
+          "t": "2026-12-05T22:23:34Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 18
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Toney",
+      "description": "Malachi Toney is trending on social media after returning from injury to record 16 catches for Miami in the ACC title game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.Jf9llXP83mFPtxV2ChA40gHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T22:23:34Z",
+      "first_seen": "2026-12-05T22:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "justice",
+      "rank": 19,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-05T23:23:32Z",
+          "r": 19
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Justice",
+      "description": "Justice is trending on social media as community members and lawmakers rally following the fatal beating of a father in a Brooklyn subway.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-05T23:23:32Z",
+      "first_seen": "2026-12-05T23:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-05T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
