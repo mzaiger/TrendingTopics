@@ -1,39 +1,43 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-05T14:29:32Z",
+  "updated": "2026-12-05T15:26:27Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 18,
+  "count": 19,
   "items": [
     {
       "id": "liverpool",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-05T14:23:35Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Liverpool",
-      "description": "Liverpool is trending as fans discuss team news, starting line-ups, and live streaming details for their English Premier League match against Chelsea.",
+      "description": "Liverpool is trending after suffering a 3-0 defeat against Chelsea in their Premier League match.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.0Ugk5M/NJAQ0OJvVcVIZTw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-05T14:23:35Z",
       "first_seen": "2026-12-05T14:23:35Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -58,13 +62,17 @@
         {
           "t": "2026-12-05T14:23:35Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 2
         }
       ],
       "rank_change": -1,
       "is_new": false,
       "topic": "Good Saturday",
-      "description": "Good Saturday is trending as social media users share morning show updates, weekend schedules, and college football betting predictions.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -72,110 +80,50 @@
       "started_trending": "2026-12-05T11:23:34Z",
       "first_seen": "2026-12-05T11:23:34Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "barcola",
+      "id": "coventry",
       "rank": 3,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
       "rank_history": [
         {
           "t": "2026-12-05T14:23:35Z",
-          "r": 3
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Barcola",
-      "description": "Barcola is trending after recent performances and praise following a match against Sunderland, alongside updates regarding his suspension and status with Liverpool.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-05T14:23:35Z",
-      "first_seen": "2026-12-05T14:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "estevao",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-05T14:23:35Z",
-          "r": 4
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Estevao",
-      "description": "Estevao is trending as social media discusses manager Xabi Alonso's ongoing lineup decisions regarding the player ahead of Chelsea's match against Liverpool.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-05T14:23:35Z",
-      "first_seen": "2026-12-05T14:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "palmer",
-      "rank": 5,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-05T13:23:36Z",
-          "r": 3
+          "r": 9
         },
         {
-          "t": "2026-12-05T14:23:35Z",
-          "r": 5
+          "t": "2026-12-05T15:23:36Z",
+          "r": 3
         }
       ],
-      "rank_change": -2,
+      "rank_change": 6,
       "is_new": false,
-      "topic": "Palmer",
-      "description": "",
-      "description_source": "no_info",
+      "topic": "Coventry",
+      "description": "Coventry is trending as their match against Manchester United experienced a delayed kickoff after protesters blocked the United team bus.",
+      "description_source": "gemini",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-05T13:23:36Z",
-      "first_seen": "2026-12-05T13:23:36Z",
+      "started_trending": "2026-12-05T14:23:35Z",
+      "first_seen": "2026-12-05T14:23:35Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "caicedo",
-      "rank": 6,
+      "rank": 4,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
@@ -186,24 +134,96 @@
         {
           "t": "2026-12-05T14:23:35Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 4
         }
       ],
-      "rank_change": -4,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Caicedo",
-      "description": "",
-      "description_source": "no_info",
+      "description": "Moises Caicedo is trending after scoring a header that gave Chelsea the lead in their 3-0 victory over Liverpool.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.7HYcTLquh2Ak4ICDjHnAZA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-05T13:23:36Z",
       "first_seen": "2026-12-05T13:23:36Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "estevao",
+      "rank": 5,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-05T14:23:35Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 5
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
+      "topic": "Estevao",
+      "description": "Estevao is trending after scoring a goal for Chelsea in their 3-0 win against Liverpool.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.eJSrDL_U8-cSRewCGJ4GYgEsCo?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T14:23:35Z",
+      "first_seen": "2026-12-05T14:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "carrington",
+      "rank": 6,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-05T14:23:35Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 6,
+      "is_new": false,
+      "topic": "Carrington",
+      "description": "Carrington is trending because Manchester United protesters barricaded the team bus at the training ground before their match against Coventry.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.7wQC8ws4kWK64xIXMVmboQHaFc?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T14:23:35Z",
+      "first_seen": "2026-12-05T14:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -220,30 +240,68 @@
         {
           "t": "2026-12-05T14:23:35Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 7
         }
       ],
       "rank_change": 9,
       "is_new": false,
       "topic": "Iraola",
-      "description": "",
-      "description_source": "no_info",
+      "description": "Andoni Iraola is trending following Liverpool's loss to Chelsea, where the manager reacted to Bradley Barcola's red card.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.Z0H9cPEryOyyUo3JIwhRVg?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-05T13:23:36Z",
       "first_seen": "2026-12-05T13:23:36Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "barcola",
+      "rank": 8,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-12-05T14:23:35Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 8
+        }
+      ],
+      "rank_change": -5,
+      "is_new": false,
+      "topic": "Barcola",
+      "description": "Bradley Barcola is trending after receiving a red card during Liverpool's 3-0 loss to Chelsea.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th?id=OIF.qAxEN/YP/O54sruj9adk7Q&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T14:23:35Z",
+      "first_seen": "2026-12-05T14:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "cheliv",
-      "rank": 8,
+      "rank": 9,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -254,12 +312,16 @@
         {
           "t": "2026-12-05T14:23:35Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 9
         }
       ],
-      "rank_change": -3,
+      "rank_change": -4,
       "is_new": false,
       "topic": "#CHELIV",
-      "description": "This hashtag is trending as fans discuss predicted lineups, match streaming, and key refereeing decisions from the Premier League clash between Chelsea and Liverpool.",
+      "description": "The hashtag #CHELIV is trending following Chelsea's dominant 3-0 victory over Liverpool in the Premier League.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th?id=OIF.v9M9gt4Ev5/3Jvevbk258g&r=0&pid=Api",
@@ -268,7 +330,37 @@
       "started_trending": "2026-12-05T13:23:36Z",
       "first_seen": "2026-12-05T13:23:36Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ufcsaudiarabia",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#UFCSaudiArabia",
+      "description": "UFC Saudi Arabia is trending on social media as fight fans follow live results and play-by-play coverage, highlighted by the Adesanya vs. Kopylov matchup.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.tPASwk3KwbM5TGwQMS4T0wHaHa?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T15:23:36Z",
+      "first_seen": "2026-12-05T15:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-05T15:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -276,38 +368,46 @@
       "extra": {}
     },
     {
-      "id": "coventry",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "palmer",
+      "rank": 11,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
       "rank_history": [
         {
+          "t": "2026-12-05T13:23:36Z",
+          "r": 3
+        },
+        {
           "t": "2026-12-05T14:23:35Z",
-          "r": 9
+          "r": 5
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 11
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Coventry",
-      "description": "Coventry City is trending due to significant disruptions as Manchester United fans reportedly blocked the team bus from leaving Carrington ahead of their match.",
+      "rank_change": -8,
+      "is_new": false,
+      "topic": "Palmer",
+      "description": "Palmer is trending in local news and sports updates following high school football and basketball games involving Palmer teams.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-05T14:23:35Z",
-      "first_seen": "2026-12-05T14:23:35Z",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.lSQ3JW0jV0reLiAOI5ByKwHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T13:23:36Z",
+      "first_seen": "2026-12-05T13:23:36Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "kerkez",
-      "rank": 10,
+      "rank": 12,
       "previous_rank": 7,
       "rank_4h_ago": 7,
       "rank_history": [
@@ -318,119 +418,25 @@
         {
           "t": "2026-12-05T14:23:35Z",
           "r": 10
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Kerkez",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-05T13:23:36Z",
-      "first_seen": "2026-12-05T13:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "emegha",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
+        },
         {
-          "t": "2026-12-05T14:23:35Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Emegha",
-      "description": "Emegha is trending as social media reacts to Chelsea's team news and manager Xabi Alonso praising the player's hunger ahead of their fixture against Liverpool.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-05T14:23:35Z",
-      "first_seen": "2026-12-05T14:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "carrington",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-05T14:23:35Z",
+          "t": "2026-12-05T15:23:36Z",
           "r": 12
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Carrington",
-      "description": "Carrington is trending after Manchester United fans reportedly blocked the team coach from leaving the training ground, causing disruption ahead of their match against Coventry.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-05T14:23:35Z",
-      "first_seen": "2026-12-05T14:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "welbeck",
-      "rank": 13,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-05T12:23:32Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-05T13:23:36Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-05T14:23:35Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -9,
+      "rank_change": -5,
       "is_new": false,
-      "topic": "Welbeck",
-      "description": "Welbeck is trending as social media discusses transfer rumors linking him to Manchester United and reviews a controversial challenge involving Virgil van Dijk.",
+      "topic": "Kerkez",
+      "description": "Milos Kerkez is trending following discussion over Premier League VAR and penalty decisions during Liverpool's match against Chelsea.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-05T12:23:32Z",
-      "first_seen": "2026-12-05T12:23:32Z",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.ORK929OaPq6Or_WC7mfbAgHaFv?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T13:23:36Z",
+      "first_seen": "2026-12-05T13:23:36Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
+      "last_seen": "2026-12-05T15:23:36Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -439,19 +445,23 @@
     },
     {
       "id": "caturday",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 13,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
       "rank_history": [
         {
           "t": "2026-12-05T14:23:35Z",
           "r": 14
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 13
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "#Caturday",
-      "description": "Caturday is trending as social media users share lighthearted cat jokes and weekend content.",
+      "description": "The hashtag #Caturday is trending as social media users share cat pictures and weekend jokes.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.-7c6gFY0WSXkizCJa7UVWgHaE8&pid=15.1",
@@ -460,50 +470,50 @@
       "started_trending": "2026-12-05T14:23:35Z",
       "first_seen": "2026-12-05T14:23:35Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "macca",
-      "rank": 15,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
+      "id": "emegha",
+      "rank": 14,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
       "rank_history": [
         {
-          "t": "2026-12-05T13:23:36Z",
-          "r": 8
+          "t": "2026-12-05T14:23:35Z",
+          "r": 11
         },
         {
-          "t": "2026-12-05T14:23:35Z",
-          "r": 15
+          "t": "2026-12-05T15:23:36Z",
+          "r": 14
         }
       ],
-      "rank_change": -7,
+      "rank_change": -3,
       "is_new": false,
-      "topic": "Macca",
-      "description": "",
-      "description_source": "no_info",
+      "topic": "Emegha",
+      "description": "Emmanuel Emegha is trending after scoring a goal to double Chelsea's lead in their 3-0 win against Liverpool.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-05T13:23:36Z",
-      "first_seen": "2026-12-05T13:23:36Z",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.iEiY62Zq1Hz5Fr_oww2nnAHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T14:23:35Z",
+      "first_seen": "2026-12-05T14:23:35Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "nyoni",
-      "rank": 16,
+      "rank": 15,
       "previous_rank": 14,
       "rank_4h_ago": 14,
       "rank_history": [
@@ -514,21 +524,55 @@
         {
           "t": "2026-12-05T14:23:35Z",
           "r": 16
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 15
         }
       ],
-      "rank_change": -2,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Nyoni",
-      "description": "",
-      "description_source": "no_info",
+      "description": "Trey Nyoni is trending after signing a new long-term contract with Liverpool.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.XQ1sGj1RK5xRYssONugJ0Q?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-05T13:23:36Z",
       "first_seen": "2026-12-05T13:23:36Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "old-trafford",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Old Trafford",
+      "description": "Old Trafford is trending as fans awaiting a delayed match staged protests regarding a proposed stadium relocation.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.bWlespzeFgaiCJrMFJVLIQHaEo?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T15:23:36Z",
+      "first_seen": "2026-12-05T15:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-05T15:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -538,17 +582,9 @@
     {
       "id": "mike-waltz",
       "rank": 17,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
       "rank_history": [
-        {
-          "t": "2026-12-05T08:23:43Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-05T09:23:35Z",
-          "r": 13
-        },
         {
           "t": "2026-12-05T10:23:32Z",
           "r": 8
@@ -568,12 +604,16 @@
         {
           "t": "2026-12-05T14:23:35Z",
           "r": 17
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 17
         }
       ],
-      "rank_change": -9,
+      "rank_change": -12,
       "is_new": false,
       "topic": "Mike Waltz",
-      "description": "Mike Waltz is trending after Donald Trump reportedly named him as the next White House press secretary.",
+      "description": "Mike Waltz is trending after being named White House press secretary by Donald Trump.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIF.uhNuyrq20Hq66tTs6LXqNA?r=0&pid=Api",
@@ -582,40 +622,82 @@
       "started_trending": "2026-12-05T05:23:36Z",
       "first_seen": "2026-12-05T05:23:36Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 10,
+      "volume": "10hr trend",
+      "volume_value": 10,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "macca",
+      "rank": 18,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-12-05T13:23:36Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-05T14:23:35Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 18
+        }
+      ],
+      "rank_change": -10,
+      "is_new": false,
+      "topic": "Macca",
+      "description": "Macca is trending after an incident where a person threw a drink at a security guard, alongside retrospective Beatles and Wings news.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.cTsCGGpwX6E3iBeFn2mB-gHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-05T13:23:36Z",
+      "first_seen": "2026-12-05T13:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "wirtz",
-      "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 19,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
       "rank_history": [
         {
           "t": "2026-12-05T14:23:35Z",
           "r": 18
+        },
+        {
+          "t": "2026-12-05T15:23:36Z",
+          "r": 19
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -1,
+      "is_new": false,
       "topic": "Wirtz",
-      "description": "",
-      "description_source": "no_info",
+      "description": "Florian Wirtz is trending after winning the Premier League Player of the Matchweek award and receiving a goal controversy statement.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.PsZz8X40i8QCna5Sq-07yQHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-05T14:23:35Z",
       "first_seen": "2026-12-05T14:23:35Z",
       "published": null,
-      "last_seen": "2026-12-05T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-05T15:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     }
