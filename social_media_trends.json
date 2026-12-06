@@ -1,11 +1,11 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-06T14:26:16Z",
+  "updated": "2026-12-06T15:25:15Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 16,
+  "count": 17,
   "items": [
     {
       "id": "good-sunday",
@@ -32,42 +32,50 @@
         {
           "t": "2026-12-06T14:23:35Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 1
         }
       ],
       "rank_change": 8,
       "is_new": false,
       "topic": "Good Sunday",
-      "description": "Social media users are discussing various sports updates, weather forecasts, and television finales scheduled for Sunday.",
+      "description": "Users are sharing game day forecasts, NFL bets, and team updates as a busy Sunday slate of football approaches.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.jW79YUZspgDJL9aszJ345QHaHa?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-06T10:23:33Z",
       "first_seen": "2026-12-06T10:23:33Z",
       "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "mclaren",
       "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-06T14:23:35Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 2
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "McLaren",
-      "description": "Social media is buzzing as McLaren addresses team structure rumors and confirms a deal with Red Bull regarding Gianpiero Lambiase.",
+      "description": "McLaren is trending after securing P3 in the F1 standings and making headlines regarding Gianpiero Lambiase's future role.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.tH3TYW5NIPPgIjjPLZrz9AHaE8&pid=15.1",
@@ -76,7 +84,7 @@
       "started_trending": "2026-12-06T14:23:35Z",
       "first_seen": "2026-12-06T14:23:35Z",
       "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
+      "last_seen": "2026-12-06T15:23:33Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -84,8 +92,76 @@
       "extra": {}
     },
     {
-      "id": "bill-gates",
+      "id": "lando",
       "rank": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 3
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Lando",
+      "description": "Lando Norris is facing a post-race investigation at the Abu Dhabi Grand Prix that threatens McLaren's standing in the championship.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.UysDaYMExsLbFB7hAcouggHaHa?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-06T15:23:33Z",
+      "first_seen": "2026-12-06T15:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "abudhabigp",
+      "rank": 4,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-06T13:23:32Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-06T14:23:35Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 4
+        }
+      ],
+      "rank_change": 5,
+      "is_new": false,
+      "topic": "#AbuDhabiGP",
+      "description": "Fans are discussing the Abu Dhabi Grand Prix season finale after Max Verstappen's late charge for the win and Alex Dunne's F2 championship victory.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.YXerCpfXV5xoDi4CCxnriAHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-06T13:23:32Z",
+      "first_seen": "2026-12-06T13:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bill-gates",
+      "rank": 5,
       "previous_rank": 8,
       "rank_4h_ago": 8,
       "rank_history": [
@@ -104,12 +180,16 @@
         {
           "t": "2026-12-06T14:23:35Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 5
         }
       ],
-      "rank_change": 5,
+      "rank_change": 3,
       "is_new": false,
       "topic": "Bill Gates",
-      "description": "Bill Gates is trending after sending an open letter to Congress about AI, warning of major cyberattacks, and facing criticism from Elon Musk.",
+      "description": "Bill Gates is trending after issuing an open letter to Congress about AI, warning of risks, and facing attacks from Elon Musk.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.PzIFFtHtLqzcv7mPb3gPWw&pid=15.1",
@@ -118,57 +198,79 @@
       "started_trending": "2026-12-06T11:23:45Z",
       "first_seen": "2026-12-06T11:23:45Z",
       "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "abudhabigp",
-      "rank": 4,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
+      "id": "verstappen",
+      "rank": 6,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-06T13:23:32Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-06T14:23:35Z",
-          "r": 4
+          "t": "2026-12-06T15:23:33Z",
+          "r": 6
         }
       ],
-      "rank_change": 5,
-      "is_new": false,
-      "topic": "#AbuDhabiGP",
-      "description": "Motorsport fans on social media are discussing the Abu Dhabi Grand Prix, featuring Alex Dunne becoming Ireland's first F2 champion and Isack Hadjar taking pole.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Verstappen",
+      "description": "Max Verstappen is trending after passing Oscar Piastri on the penultimate lap to win the Abu Dhabi Grand Prix season finale.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.YXerCpfXV5xoDi4CCxnriAHaEK&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th?id=OIF.OMxoy1GEdlQtwkaA/hy1sA&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-06T13:23:32Z",
-      "first_seen": "2026-12-06T13:23:32Z",
+      "started_trending": "2026-12-06T15:23:33Z",
+      "first_seen": "2026-12-06T15:23:33Z",
       "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "dedic",
+      "rank": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 7
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Dedic",
+      "description": "Amar Dedic is trending after receiving a red card and conceding a penalty during Newcastle's match against Sunderland.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.ATnLDn9DhS7HsMGaPEVhAgHaEI?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-06T15:23:33Z",
+      "first_seen": "2026-12-06T15:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "asians",
-      "rank": 5,
+      "rank": 8,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-06T09:23:32Z",
-          "r": 3
-        },
         {
           "t": "2026-12-06T10:23:33Z",
           "r": 1
@@ -188,12 +290,16 @@
         {
           "t": "2026-12-06T14:23:35Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 8
         }
       ],
-      "rank_change": -4,
+      "rank_change": -7,
       "is_new": false,
       "topic": "Asians",
-      "description": "Social media users are discussing news involving Asians, including Olympian Tang Qianting setting a new record and protests following a fatal NYC attack.",
+      "description": "Users are discussing recent news involving Asian athletes, safety protests in San Francisco, and calls for political action following violent attacks in New York.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.uIRw_Mk4XjMeSk1WKYqPQAHaFV&pid=15.1",
@@ -202,75 +308,37 @@
       "started_trending": "2026-12-06T00:23:40Z",
       "first_seen": "2026-12-06T00:23:40Z",
       "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 13,
-      "volume": "13hr trend",
-      "volume_value": 13,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 14,
+      "volume": "14hr trend",
+      "volume_value": 14,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "t-mec",
-      "rank": 6,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-06T12:23:35Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-06T13:23:32Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-06T14:23:35Z",
-          "r": 6
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "T-MEC",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-06T12:23:35Z",
-      "first_seen": "2026-12-06T12:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "wait-for-me-only-me",
-      "rank": 7,
+      "id": "deboer",
+      "rank": 9,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-06T14:23:35Z",
-          "r": 7
+          "t": "2026-12-06T15:23:33Z",
+          "r": 9
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "WAIT FOR ME ONLY ME",
-      "description": "",
-      "description_source": "no_info",
+      "topic": "DeBoer",
+      "description": "Kalen DeBoer is trending amid rumors linking him to the open Michigan coaching job following Kyle Whittingham's firing.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-06T14:23:35Z",
-      "first_seen": "2026-12-06T14:23:35Z",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.NNtkCv7Und/JEHvls5kIKw&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-06T15:23:33Z",
+      "first_seen": "2026-12-06T15:23:33Z",
       "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
+      "last_seen": "2026-12-06T15:23:33Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -278,108 +346,88 @@
       "extra": {}
     },
     {
-      "id": "blessed-sunday",
-      "rank": 8,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-06T12:23:35Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-06T13:23:32Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-06T14:23:35Z",
-          "r": 8
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Blessed Sunday",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-06T12:23:35Z",
-      "first_seen": "2026-12-06T12:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "siloam-springs",
-      "rank": 9,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-06T09:23:32Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-06T10:23:33Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-06T11:23:45Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-06T12:23:35Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-06T13:23:32Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-06T14:23:35Z",
-          "r": 9
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Siloam Springs",
-      "description": "Social media users are sharing updates after a large tornado struck Siloam Springs, Arkansas, causing building destruction and injuries.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.WNdAbq-pi76RZjSlp4sFuAHaE7&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-06T07:23:35Z",
-      "first_seen": "2026-12-06T07:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "osasuna",
+      "id": "probowlvote",
       "rank": 10,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-06T14:23:35Z",
+          "t": "2026-12-06T15:23:33Z",
           "r": 10
         }
       ],
       "rank_change": null,
       "is_new": true,
+      "topic": "#ProBowlVote",
+      "description": "NFL fans are discussing the official opening of voting for the 2027 Pro Bowl across various teams.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.BZyK2SCbq2ZqBGef9k8iXQ?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-06T15:23:33Z",
+      "first_seen": "2026-12-06T15:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "piastri",
+      "rank": 11,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-12-06T14:23:35Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 11
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "Piastri",
+      "description": "Oscar Piastri is trending after leading much of the Abu Dhabi Grand Prix before being overtaken by Max Verstappen on the penultimate lap.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.mywOsYPbVFl45qzTvG9xaAHaHa&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-06T14:23:35Z",
+      "first_seen": "2026-12-06T14:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "osasuna",
+      "rank": 12,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-12-06T14:23:35Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 12
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
       "topic": "Osasuna",
-      "description": "Football fans are following Osasuna's recent matches and upcoming fixtures in Spanish competitions.",
+      "description": "Football fans are discussing Osasuna's match against Elche, including highlights and live scores.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.CLPlWGC5aMuxLyXe0V4AVwHaEy&pid=15.1",
@@ -388,75 +436,7 @@
       "started_trending": "2026-12-06T14:23:35Z",
       "first_seen": "2026-12-06T14:23:35Z",
       "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ferrero",
-      "rank": 11,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-06T12:23:35Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-06T13:23:32Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-06T14:23:35Z",
-          "r": 11
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Ferrero",
-      "description": "Sailing fans are discussing the Star South American Championship, where Ferrero and Siro have taken the early lead in Buenos Aires.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.x29XHGGC7i-Zo99-YFLRCQHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-06T12:23:35Z",
-      "first_seen": "2026-12-06T12:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "liga-mx",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-06T14:23:35Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Liga MX",
-      "description": "Liga MX is trending on social media as fans discuss recent match results and upcoming fixtures like Cruz Azul versus Toluca.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.j8I7QtdoUFdxEiP40uU1UQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-06T14:23:35Z",
-      "first_seen": "2026-12-06T14:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
+      "last_seen": "2026-12-06T15:23:33Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -476,126 +456,196 @@
         {
           "t": "2026-12-06T14:23:35Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 13
         }
       ],
       "rank_change": 0,
       "is_new": false,
-      "topic": "Sunday Funday",
-      "description": "Social media users are sharing weekend activities and events, including St. Nicholas Day celebrations and ski resort openings.",
+      "topic": "sunday funday",
+      "description": "People are sharing local weekend events, holiday celebrations, and weather updates for Sunday Funday.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.Q3JpiWslRBXdaHuST3mLkAHaEL?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-06T13:23:32Z",
       "first_seen": "2026-12-06T13:23:32Z",
       "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "piastri",
+      "id": "t-mec",
       "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
       "rank_history": [
-        {
-          "t": "2026-12-06T14:23:35Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Piastri",
-      "description": "Formula 1 fans are discussing Oscar Piastri and McLaren's struggles with pace during qualifying at the Abu Dhabi Grand Prix.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.mywOsYPbVFl45qzTvG9xaAHaHa&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-06T14:23:35Z",
-      "first_seen": "2026-12-06T14:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "antonelli",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-06T14:23:35Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Antonelli",
-      "description": "Motorsport fans on social media are discussing Mercedes star Kimi Antonelli's performance and championship status ahead of the Abu Dhabi finale.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.HrJfnCYkZ3eSZP/EN06Yiw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-06T14:23:35Z",
-      "first_seen": "2026-12-06T14:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mighty-god",
-      "rank": 16,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
-      "rank_history": [
-        {
-          "t": "2026-12-06T11:23:45Z",
-          "r": 12
-        },
         {
           "t": "2026-12-06T12:23:35Z",
-          "r": 9
+          "r": 5
         },
         {
           "t": "2026-12-06T13:23:32Z",
-          "r": 12
+          "r": 2
         },
         {
           "t": "2026-12-06T14:23:35Z",
-          "r": 16
+          "r": 6
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 14
         }
       ],
-      "rank_change": -4,
+      "rank_change": -9,
       "is_new": false,
-      "topic": "Mighty God",
-      "description": "Social media users are discussing new Christmas worship music releases, including the Ezra Worship Initiative's EP featuring Liz Steil.",
-      "description_source": "gemini",
+      "topic": "T-MEC",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-06T11:23:45Z",
-      "first_seen": "2026-12-06T11:23:45Z",
+      "started_trending": "2026-12-06T12:23:35Z",
+      "first_seen": "2026-12-06T12:23:35Z",
       "published": null,
-      "last_seen": "2026-12-06T14:23:35Z",
+      "last_seen": "2026-12-06T15:23:33Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "blessed-sunday",
+      "rank": 15,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-12-06T12:23:35Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-06T13:23:32Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-06T14:23:35Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 15
+        }
+      ],
+      "rank_change": -7,
+      "is_new": false,
+      "topic": "Blessed Sunday",
+      "description": "Users are marking the second Sunday of Advent with religious services, alongside discussions on extended stock trading hours.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.jSzhr-xdnsfKotkzroSqLwHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-06T12:23:35Z",
+      "first_seen": "2026-12-06T12:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "siloam-springs",
+      "rank": 16,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-06T10:23:33Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-06T11:23:45Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-06T12:23:35Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-06T13:23:32Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-06T14:23:35Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 16
+        }
+      ],
+      "rank_change": -11,
+      "is_new": false,
+      "topic": "Siloam Springs",
+      "description": "Residents are sharing updates after a large tornado struck Siloam Springs, Arkansas, causing widespread damage and injuries.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.WNdAbq-pi76RZjSlp4sFuAHaE7&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-06T07:23:35Z",
+      "first_seen": "2026-12-06T07:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "wait-for-me-only-me",
+      "rank": 17,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-12-06T14:23:35Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-06T15:23:33Z",
+          "r": 17
+        }
+      ],
+      "rank_change": -10,
+      "is_new": false,
+      "topic": "WAIT FOR ME ONLY ME",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-06T14:23:35Z",
+      "first_seen": "2026-12-06T14:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-06T15:23:33Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
