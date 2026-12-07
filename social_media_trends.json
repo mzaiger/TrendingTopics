@@ -1,25 +1,29 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-07T10:25:46Z",
+  "updated": "2026-12-07T11:25:05Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 18,
+  "count": 17,
   "items": [
     {
       "id": "good-monday",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-07T10:23:49Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Good Monday",
       "description": "",
       "description_source": "no_info",
@@ -30,7 +34,7 @@
       "started_trending": "2026-12-07T10:23:49Z",
       "first_seen": "2026-12-07T10:23:49Z",
       "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
+      "last_seen": "2026-12-07T11:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -38,8 +42,92 @@
       "extra": {}
     },
     {
-      "id": "steelers",
+      "id": "pearl-harbor",
       "rank": 2,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-12-07T09:23:40Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-07T10:23:49Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 2
+        }
+      ],
+      "rank_change": 12,
+      "is_new": false,
+      "topic": "Pearl Harbor",
+      "description": "Americans are observing the 85th anniversary of the Pearl Harbor attack, which drew the United States into World War II.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.7cgFGIW9K7Cz8rrc4r5j-wHaFi&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T09:23:40Z",
+      "first_seen": "2026-12-07T09:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "williamest-legendary",
+      "rank": 3,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
+      "rank_history": [
+        {
+          "t": "2026-12-07T07:23:38Z",
+          "r": 18
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-07T09:23:40Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-07T10:23:49Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 15,
+      "is_new": false,
+      "topic": "WILLIAMEST LEGENDARY",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T07:23:38Z",
+      "first_seen": "2026-12-07T07:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "steelers",
+      "rank": 4,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -66,12 +154,16 @@
         {
           "t": "2026-12-07T10:23:49Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 4
         }
       ],
-      "rank_change": -1,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Steelers",
-      "description": "The Pittsburgh Steelers are trending after defeating the Houston Texans 13-10 on Sunday Night Football, propelled by a dominant defense and a walk-off field goal to take first place in the AFC North.",
+      "description": "The Pittsburgh Steelers defeated the Houston Texans 13-10, impacting the AFC playoff picture.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIF.Ncf0jFk9Jl5fMLd3VxO6OQ?r=0&pid=Api",
@@ -80,83 +172,45 @@
       "started_trending": "2026-12-07T03:23:35Z",
       "first_seen": "2026-12-07T03:23:35Z",
       "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "williamest-legendary",
-      "rank": 3,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
+      "id": "beyondthespiderverse",
+      "rank": 5,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
       "rank_history": [
         {
-          "t": "2026-12-07T07:23:38Z",
-          "r": 18
-        },
-        {
-          "t": "2026-12-07T08:23:34Z",
-          "r": 9
-        },
-        {
           "t": "2026-12-07T09:23:40Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-07T10:23:49Z",
           "r": 7
         },
         {
-          "t": "2026-12-07T10:23:49Z",
-          "r": 3
+          "t": "2026-12-07T11:23:37Z",
+          "r": 5
         }
       ],
-      "rank_change": 15,
+      "rank_change": 3,
       "is_new": false,
-      "topic": "WILLIAMEST LEGENDARY",
-      "description": "",
-      "description_source": "",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-07T07:23:38Z",
-      "first_seen": "2026-12-07T07:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "pearl-harbor",
-      "rank": 4,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-12-07T09:23:40Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-07T10:23:49Z",
-          "r": 4
-        }
-      ],
-      "rank_change": 10,
-      "is_new": false,
-      "topic": "Pearl Harbor",
-      "description": "Social media users are observing Pearl Harbor Remembrance Day, with veterans, residents, and communities across the country gathering to honor World War II heroes and remember the attack.",
+      "topic": "#BeyondTheSpiderverse",
+      "description": "Social media is reacting to the first trailer for 'Spider-Man: Beyond the Spider-Verse,' which shows Miles Morales trapped in the wrong universe.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.7cgFGIW9K7Cz8rrc4r5j-wHaFi&pid=15.1",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.in4q8Qqs_enh9HkDN_Sv_gHaEG&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-07T09:23:40Z",
       "first_seen": "2026-12-07T09:23:40Z",
       "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
+      "last_seen": "2026-12-07T11:23:37Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -164,58 +218,46 @@
       "extra": {}
     },
     {
-      "id": "mason-rudolph",
-      "rank": 5,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
+      "id": "miguel",
+      "rank": 6,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
-          "t": "2026-12-07T05:23:45Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-07T06:23:34Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-07T07:23:38Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-07T08:23:34Z",
-          "r": 3
-        },
-        {
           "t": "2026-12-07T09:23:40Z",
-          "r": 2
+          "r": 10
         },
         {
           "t": "2026-12-07T10:23:49Z",
-          "r": 5
+          "r": 8
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 6
         }
       ],
-      "rank_change": -2,
+      "rank_change": 4,
       "is_new": false,
-      "topic": "Mason Rudolph",
-      "description": "Mason Rudolph is trending after leading the Pittsburgh Steelers to a 13-10 win over the Texans, earning praise from coach Mike McCarthy and capturing fan attention online.",
-      "description_source": "gemini",
+      "topic": "Miguel",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.SwdZ3UhCZHgdicRfw9zHYA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T03:23:35Z",
-      "first_seen": "2026-12-07T03:23:35Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T09:23:40Z",
+      "first_seen": "2026-12-07T09:23:40Z",
       "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "texans",
-      "rank": 6,
+      "rank": 7,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
@@ -242,12 +284,16 @@
         {
           "t": "2026-12-07T10:23:49Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 7
         }
       ],
-      "rank_change": -4,
+      "rank_change": -5,
       "is_new": false,
       "topic": "Texans",
-      "description": "The Houston Texans are trending following a 13-10 loss to the Steelers on Sunday Night Football, a crucial defeat that hurts their wild card chances and playoff picture in the AFC.",
+      "description": "The Houston Texans are trending after a 13-10 loss to the Pittsburgh Steelers, hurting their standing in the AFC playoff race.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th?id=OIF.jwF8g/mvNLb9Qf7OHzvHBg&r=0&pid=Api",
@@ -256,7 +302,103 @@
       "started_trending": "2026-12-07T02:23:33Z",
       "first_seen": "2026-12-07T02:23:33Z",
       "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 9,
+      "volume": "9hr trend",
+      "volume_value": 9,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "xena",
+      "rank": 8,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-07T09:23:40Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-07T10:23:49Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 8
+        }
+      ],
+      "rank_change": 6,
+      "is_new": false,
+      "topic": "Xena",
+      "description": "Kick streamer Xena The Witch is trending after confronting a colleague named Moxie in a viral video over alleged racist remarks.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.k3pnLJqFI2yoIF9roDZNLgHaJ4&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T08:23:34Z",
+      "first_seen": "2026-12-07T08:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mason-rudolph",
+      "rank": 9,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-12-07T05:23:45Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-07T06:23:34Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-07T07:23:38Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-07T09:23:40Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-07T10:23:49Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 9
+        }
+      ],
+      "rank_change": -6,
+      "is_new": false,
+      "topic": "Mason Rudolph",
+      "description": "Mason Rudolph led the Pittsburgh Steelers to a 13-10 victory over the Houston Texans with a strong performance.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.SwdZ3UhCZHgdicRfw9zHYA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T03:23:35Z",
+      "first_seen": "2026-12-07T03:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-07T11:23:37Z",
       "hours_trending": 8,
       "volume": "8hr trend",
       "volume_value": 8,
@@ -264,76 +406,8 @@
       "extra": {}
     },
     {
-      "id": "beyondthespiderverse",
-      "rank": 7,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-07T09:23:40Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-07T10:23:49Z",
-          "r": 7
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "#BeyondTheSpiderVerse",
-      "description": "The first trailer for \"Spider-Man: Beyond the Spider-Verse\" is trending as it shows Miles Morales landing in the wrong universe and trying to save his father in the final installment of the series.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.in4q8Qqs_enh9HkDN_Sv_gHaEG&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T09:23:40Z",
-      "first_seen": "2026-12-07T09:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "miguel",
-      "rank": 8,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-07T09:23:40Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-07T10:23:49Z",
-          "r": 8
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "Miguel",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-07T09:23:40Z",
-      "first_seen": "2026-12-07T09:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "chivas",
-      "rank": 9,
+      "rank": 10,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -360,12 +434,16 @@
         {
           "t": "2026-12-07T10:23:49Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 10
         }
       ],
-      "rank_change": -5,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Chivas",
-      "description": "Chivas is trending after eliminating Monterrey to reach the Apertura 2026 grand final, where they will face Cruz Azul in pursuit of their 13th title.",
+      "description": "Chivas booked their ticket to the Liga MX Apertura Final and are advancing to face Cruz Azul for their 13th title.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.KGQqJUCkq1jTUtp_FMxyogHaFj&pid=15.1",
@@ -374,16 +452,80 @@
       "started_trending": "2026-12-07T04:23:37Z",
       "first_seen": "2026-12-07T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "victory-monday",
+      "rank": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 11
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Victory Monday",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T11:23:37Z",
+      "first_seen": "2026-12-07T11:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "miles",
+      "rank": 12,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-07T10:23:49Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Miles",
+      "description": "Miles Morales is trending following the release of the first trailer for the animated film 'Spider-Man: Beyond the Spider-Verse.'",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.41OZOIHlgVl1a1ZvAQZ8nwHaEq&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T10:23:49Z",
+      "first_seen": "2026-12-07T10:23:49Z",
+      "published": null,
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "demeco",
-      "rank": 10,
+      "rank": 13,
       "previous_rank": 7,
       "rank_4h_ago": 7,
       "rank_history": [
@@ -410,12 +552,16 @@
         {
           "t": "2026-12-07T10:23:49Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 13
         }
       ],
-      "rank_change": -3,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Demeco",
-      "description": "Houston Texans coach DeMeco Ryans is facing heavy criticism on social media as the team's sloppy season and recent struggles put his playoff hopes and coaching decisions on notice.",
+      "description": "Houston Texans coach DeMeco Ryans is facing heavy criticism on social media following his team's sloppy season and fading playoff hopes.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.PWNBZN_BvP-vf93fbjYrFAHaEK?r=0&pid=Api",
@@ -424,125 +570,7 @@
       "started_trending": "2026-12-07T04:23:37Z",
       "first_seen": "2026-12-07T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "xena",
-      "rank": 11,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-12-07T08:23:34Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-07T09:23:40Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-07T10:23:49Z",
-          "r": 11
-        }
-      ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Xena",
-      "description": "Kick streamer XenaTheWitch is trending after a viral video showed a heated street encounter where she confronted Moxie over alleged racist remarks and slapped her.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.k3pnLJqFI2yoIF9roDZNLgHaJ4&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T08:23:34Z",
-      "first_seen": "2026-12-07T08:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "miles",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-07T10:23:49Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Miles",
-      "description": "Miles Morales is trending following the release of the first trailer for \"Spider-Man: Beyond the Spider-Verse,\" which features the hero trapped in the wrong universe.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.41OZOIHlgVl1a1ZvAQZ8nwHaEq&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T10:23:49Z",
-      "first_seen": "2026-12-07T10:23:49Z",
-      "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "thegildedage",
-      "rank": 13,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-07T05:23:45Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-07T06:23:34Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-07T07:23:38Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-07T08:23:34Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-07T09:23:40Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-07T10:23:49Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "#TheGildedAge",
-      "description": "\"The Gilded Age\" is generating online buzz following the dramatic events and character arcs of Season 4, Episode 6.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.sau2_uu0MkWV6FcBcMjnQAHaLH?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T03:23:35Z",
-      "first_seen": "2026-12-07T03:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
+      "last_seen": "2026-12-07T11:23:37Z",
       "hours_trending": 7,
       "volume": "7hr trend",
       "volume_value": 7,
@@ -550,8 +578,42 @@
       "extra": {}
     },
     {
-      "id": "rhop",
+      "id": "stroud",
       "rank": 14,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
+      "rank_history": [
+        {
+          "t": "2026-12-07T10:23:49Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 14
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "Stroud",
+      "description": "C.J. Stroud and the Houston Texans offense struggled during their Sunday night matchup and 13-10 loss against the Pittsburgh Steelers.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.3kPiuOa2xB0JGPG8AB3PxQHaFj?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T10:23:49Z",
+      "first_seen": "2026-12-07T10:23:49Z",
+      "published": null,
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "rhop",
+      "rank": 15,
       "previous_rank": 10,
       "rank_4h_ago": 10,
       "rank_history": [
@@ -578,12 +640,16 @@
         {
           "t": "2026-12-07T10:23:49Z",
           "r": 14
+        },
+        {
+          "t": "2026-12-07T11:23:37Z",
+          "r": 15
         }
       ],
-      "rank_change": -4,
+      "rank_change": -5,
       "is_new": false,
       "topic": "#RHOP",
-      "description": "\"The Real Housewives of Potomac\" cast members are trending after recent show recaps and emotional real-life announcements from cast members regarding pregnancies and personal conflicts.",
+      "description": "Fans of 'The Real Housewives of Potomac' are reacting to recent cast updates, including Courtney Ajinça announcing the loss of her third child.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th?id=OIF.6afH/BECabDqdbCrI3ZMJw&r=0&pid=Api",
@@ -592,87 +658,37 @@
       "started_trending": "2026-12-07T02:23:33Z",
       "first_seen": "2026-12-07T02:23:33Z",
       "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
+      "last_seen": "2026-12-07T11:23:37Z",
+      "hours_trending": 9,
+      "volume": "9hr trend",
+      "volume_value": 9,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "will-anderson",
-      "rank": 15,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
-      "rank_history": [
-        {
-          "t": "2026-12-07T05:23:45Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-07T06:23:34Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-07T07:23:38Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-07T08:23:34Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-07T09:23:40Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-07T10:23:49Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "Will Anderson",
-      "description": "Texans defensive end Will Anderson Jr. is trending following his return from an eye injury and widespread discussion over a controversial defensive play where he was dropped into coverage against the Steelers.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.vUGEC4VtKuOnKPeGrhEDLQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T04:23:37Z",
-      "first_seen": "2026-12-07T04:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "stroud",
+      "id": "moxie",
       "rank": 16,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-07T10:23:49Z",
+          "t": "2026-12-07T11:23:37Z",
           "r": 16
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Stroud",
-      "description": "C.J. Stroud is trending after struggling to move the Houston Texans' offense and getting pummeled by T.J. Watt during a Sunday night loss to the Steelers.",
+      "topic": "Moxie",
+      "description": "Kick streamer Moxie is trending after being confronted by Xena The Witch in a viral street encounter over alleged racist remarks.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.3kPiuOa2xB0JGPG8AB3PxQHaFj?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T10:23:49Z",
-      "first_seen": "2026-12-07T10:23:49Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T11:23:37Z",
+      "first_seen": "2026-12-07T11:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
+      "last_seen": "2026-12-07T11:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -680,79 +696,29 @@
       "extra": {}
     },
     {
-      "id": "marian",
+      "id": "lil-pump",
       "rank": 17,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-12-07T05:23:45Z",
-          "r": 19
-        },
-        {
-          "t": "2026-12-07T06:23:34Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-07T07:23:38Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-07T08:23:34Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-07T09:23:40Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-07T10:23:49Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Marian",
-      "description": "Marian from \"The Gilded Age\" is sparking online discussions as viewers react to her secret coming out and her major decisions regarding her future in Season 4, Episode 6.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.Sg2jknkX_XGrsy1MS-EyygHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T05:23:45Z",
-      "first_seen": "2026-12-07T05:23:45Z",
-      "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "stacey",
-      "rank": 18,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-07T10:23:49Z",
-          "r": 18
+          "t": "2026-12-07T11:23:37Z",
+          "r": 17
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Stacey",
-      "description": "",
-      "description_source": "no_info",
+      "topic": "Lil Pump",
+      "description": "Rapper Lil Pump stunned the crypto community by posting detailed commentary on Bitcoin migration timelines and quantum cryptography.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-07T10:23:49Z",
-      "first_seen": "2026-12-07T10:23:49Z",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.kS3UCELxFjh8O0Z_gauQOAHaHa&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T11:23:37Z",
+      "first_seen": "2026-12-07T11:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T10:23:49Z",
+      "last_seen": "2026-12-07T11:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
