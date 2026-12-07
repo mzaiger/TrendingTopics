@@ -337,6 +337,9 @@ const SOURCES = [
   { key: 'reddit',       label: 'Reddit',       file: 'reddit_trends.json',       openLabel: 'Open on Reddit ↗', iconDomain: 'reddit.com', sourceNote: 'Reddit RSS feed' },
 ];
 const SOURCE_BY_KEY = Object.fromEntries(SOURCES.map(s => [s.key, s]));
+// Local default picture for a tile with no image (none in the JSON, it fails to load, or it is a tiny
+// placeholder under 100px). Google tiles have no default and keep the "No Image" box.
+const DEFAULT_IMAGES = { social_media: 'SocialMedia.png', reddit: 'Reddit.png' };
 
 function loadPref(key, fallback) {
   try { const v = localStorage.getItem(key); return v === null ? fallback : v; } catch { return fallback; }
@@ -455,7 +458,7 @@ function changeHtml(it) {
 }
 function thumbHtml(it) {
   const url = safeUrl(it.image_url);
-  const fallback = it.source === 'social_media' ? 'SocialMedia.png' : '';
+  const fallback = DEFAULT_IMAGES[it.source] || '';
   const image = url || fallback;
   return image
     ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth&lt;100&amp;&amp;this.naturalHeight&lt;100)this.onerror()" onerror="${fallback && url ? `this.onerror=null;this.src='${fallback}'` : `this.outerHTML='<div class=&quot;thumb-fallback&quot;>No Image</div>'`}">`
@@ -463,7 +466,7 @@ function thumbHtml(it) {
 }
 function rowThumbHtml(it) {
   const url = safeUrl(it.image_url);
-  const fallback = it.source === 'social_media' ? 'SocialMedia.png' : '';
+  const fallback = DEFAULT_IMAGES[it.source] || '';
   const image = url || fallback;
   return image
     ? `<img src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth&lt;100&amp;&amp;this.naturalHeight&lt;100)this.onerror()" onerror="${fallback && url ? `this.onerror=null;this.src='${fallback}'` : `this.parentElement.innerHTML='<div class=&quot;row-thumb-fallback&quot;>No Img</div>'`}">`
