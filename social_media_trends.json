@@ -1,7 +1,7 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-07T22:26:36Z",
+  "updated": "2026-12-07T23:25:17Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
@@ -20,12 +20,16 @@
         {
           "t": "2026-12-07T22:23:37Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 1
         }
       ],
       "rank_change": 0,
       "is_new": false,
       "topic": "Dolan",
-      "description": "New York Knicks owner James Dolan is trending on social media after visiting the White House to present President Donald Trump with a custom jersey and the team's first NBA championship ring.",
+      "description": "Knicks owner James Dolan visited President Donald Trump at the White House to present him with a custom team jersey and a championship ring.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.LLTGm_uhNgA33IU6eRr80AHaFb&pid=15.1",
@@ -34,28 +38,32 @@
       "started_trending": "2026-12-07T21:23:42Z",
       "first_seen": "2026-12-07T21:23:42Z",
       "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "austin-simmons",
       "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-07T22:23:37Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 2
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Austin Simmons",
-      "description": "Missouri quarterback Austin Simmons is trending after reports surfaced that he will leave the team and declare for the 2027 NFL Draft.",
+      "description": "Missouri star quarterback Austin Simmons is reportedly leaving the team and entering the 2027 NFL Draft as a potential first-round pick.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.ddISIzSUF/r2iCJL26vHFw&pid=15.1",
@@ -64,7 +72,7 @@
       "started_trending": "2026-12-07T22:23:37Z",
       "first_seen": "2026-12-07T22:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
+      "last_seen": "2026-12-07T23:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -72,15 +80,49 @@
       "extra": {}
     },
     {
-      "id": "pearl-harbor",
+      "id": "andy-garcia",
       "rank": 3,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-12-07T21:23:42Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-07T22:23:37Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 5,
+      "is_new": false,
+      "topic": "Andy Garcia",
+      "description": "Actor Andy Garcia received a Kennedy Center Honors medallion from President Donald Trump during a ceremony at the White House, reflecting on escaping Cuba as a child.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.ZMruQ4fAFtIM3ItKnWz-qgHaJ4&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T21:23:42Z",
+      "first_seen": "2026-12-07T21:23:42Z",
+      "published": null,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "pearl-harbor",
+      "rank": 4,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-07T16:23:39Z",
-          "r": 1
-        },
         {
           "t": "2026-12-07T17:23:40Z",
           "r": 1
@@ -100,12 +142,16 @@
         {
           "t": "2026-12-07T22:23:37Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 4
         }
       ],
-      "rank_change": -2,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Pearl Harbor",
-      "description": "Americans are observing the 85th anniversary of the Pearl Harbor attack, honoring those who served and remembering the lives lost on December 7, 1941.",
+      "description": "Americans are marking the 85th anniversary of the Pearl Harbor attack, which resulted in significant casualties and pushed the United States into World War II.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.7cgFGIW9K7Cz8rrc4r5j-wHaFi&pid=15.1",
@@ -114,16 +160,16 @@
       "started_trending": "2026-12-07T09:23:40Z",
       "first_seen": "2026-12-07T09:23:40Z",
       "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 12,
-      "volume": "12hr trend",
-      "volume_value": 12,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 13,
+      "volume": "13hr trend",
+      "volume_value": 13,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "vlad",
-      "rank": 4,
+      "rank": 5,
       "previous_rank": 6,
       "rank_4h_ago": 6,
       "rank_history": [
@@ -138,12 +184,16 @@
         {
           "t": "2026-12-07T22:23:37Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 5
         }
       ],
-      "rank_change": 2,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Vlad",
-      "description": "Vlad is trending on social media amid discussions surrounding his ongoing feud with KevOnStage and remarks about being blackballed.",
+      "description": "DJ Vlad is trending on social media following a public feud and exchange of remarks with internet personality KevOnStage.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.vuwPy7JeqZ7mNuFOb2B0iAHaE8&pid=15.1",
@@ -152,41 +202,67 @@
       "started_trending": "2026-12-07T20:23:39Z",
       "first_seen": "2026-12-07T20:23:39Z",
       "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "andy-garcia",
-      "rank": 5,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
+      "id": "daniel-penny",
+      "rank": 6,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-07T21:23:42Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-07T22:23:37Z",
-          "r": 5
+          "t": "2026-12-07T23:23:32Z",
+          "r": 6
         }
       ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Andy Garcia",
-      "description": "Andy Garcia is trending after accepting a Kennedy Center Honor and sharing a personal story about escaping Castro's Cuba as a child.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Daniel Penny",
+      "description": "Daniel Penny is making waves on social media after criticizing lawmakers like AOC and calling for a modern-day Boston Tea Party.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.ZMruQ4fAFtIM3ItKnWz-qgHaJ4&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.ppKV7FhVhtmehGQkifZBOw&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-07T21:23:42Z",
-      "first_seen": "2026-12-07T21:23:42Z",
+      "started_trending": "2026-12-07T23:23:32Z",
+      "first_seen": "2026-12-07T23:23:32Z",
       "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "amit-mehta",
+      "rank": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 7
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Amit Mehta",
+      "description": "Federal Judge Amit Mehta reportedly blocked the Trump administration from further releasing unredacted USAID files due to potential privacy rule violations.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.65VG5kZid9bw3Ks9OepJ8wHaKX?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T23:23:32Z",
+      "first_seen": "2026-12-07T23:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-07T23:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -195,7 +271,7 @@
     },
     {
       "id": "jimmy-wong",
-      "rank": 6,
+      "rank": 8,
       "previous_rank": 11,
       "rank_4h_ago": 11,
       "rank_history": [
@@ -210,155 +286,15 @@
         {
           "t": "2026-12-07T22:23:37Z",
           "r": 6
-        }
-      ],
-      "rank_change": 5,
-      "is_new": false,
-      "topic": "Jimmy Wong",
-      "description": "Jimmy Wong is trending on social media following the announcement that he will no longer have any involvement with Command Zone effective immediately.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.Db6cgJbeqM7OFEm1egvAagHaK-?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T20:23:39Z",
-      "first_seen": "2026-12-07T20:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nabokov",
-      "rank": 7,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-07T21:23:42Z",
-          "r": 4
         },
         {
-          "t": "2026-12-07T22:23:37Z",
-          "r": 7
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Nabokov",
-      "description": "Ilya Nabokov is trending after stopping 27 shots in his stellar NHL debut to lead the Colorado Avalanche past the New York Islanders in a shootout.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.S506GHmjdxtvofwFp0BHxA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T21:23:42Z",
-      "first_seen": "2026-12-07T21:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mcdaniel",
-      "rank": 8,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-07T22:23:37Z",
+          "t": "2026-12-07T23:23:32Z",
           "r": 8
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "McDaniel",
-      "description": "Mike McDaniel is trending after being fired as the offensive coordinator of the Los Angeles Chargers following a 1-11 start to the season.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.giJQ8el6ZGN7aMSqeKc2vg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T22:23:37Z",
-      "first_seen": "2026-12-07T22:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "emmanuel-clase",
-      "rank": 9,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-07T18:23:37Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-07T20:23:39Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-07T21:23:42Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-07T22:23:37Z",
-          "r": 9
-        }
-      ],
-      "rank_change": -5,
+      "rank_change": 3,
       "is_new": false,
-      "topic": "Emmanuel Clase",
-      "description": "Pitcher Emmanuel Clase is trending after a jury found him guilty on all charges in an MLB pitch-rigging and betting scheme trial.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.DquGDZgvPVHskJWUEId77g&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T18:23:37Z",
-      "first_seen": "2026-12-07T18:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "shut-it-down",
-      "rank": 10,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
-      "rank_history": [
-        {
-          "t": "2026-12-07T20:23:39Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-07T21:23:42Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-07T22:23:37Z",
-          "r": 10
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "SHUT IT DOWN",
+      "topic": "Jimmy Wong",
       "description": "",
       "description_source": "no_info",
       "url": "",
@@ -368,10 +304,70 @@
       "started_trending": "2026-12-07T20:23:39Z",
       "first_seen": "2026-12-07T20:23:39Z",
       "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "pryce-tracy",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 9
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Pryce Tracy",
+      "description": "Nebraska is hiring Colorado State's Pryce Tracy as its new offensive coordinator.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th?id=OIF.OzaeAy/uGDUtoZLT75/aKw&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T23:23:32Z",
+      "first_seen": "2026-12-07T23:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mike-mcdaniel",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Mike McDaniel",
+      "description": "The Los Angeles Chargers fired offensive coordinator Mike McDaniel after the team fell to a 1-11 record and dropped out of playoff contention.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th?id=OIF.8sju6udvbe/M/0QqHfO9Ig&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T23:23:32Z",
+      "first_seen": "2026-12-07T23:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -392,42 +388,50 @@
         {
           "t": "2026-12-07T22:23:37Z",
           "r": 11
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 11
         }
       ],
       "rank_change": -3,
       "is_new": false,
       "topic": "Mickernst Louissaint",
-      "description": "A man identified as Mickernst Louissaint was arrested after being caught on camera punching a 1-year-old girl at a Brooklyn shopping mall.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.2ufeKYBKiTFJW9HqGpQPigHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-07T20:23:39Z",
       "first_seen": "2026-12-07T20:23:39Z",
       "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "paul-anka",
       "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
       "rank_history": [
         {
           "t": "2026-12-07T22:23:37Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 12
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Paul Anka",
-      "description": "Paul Anka is trending after correcting Donald Trump regarding the name of his iconic song during a Kennedy Center medallion ceremony.",
+      "description": "Musician Paul Anka is trending after correcting President Donald Trump on the name of his iconic song during a Kennedy Center Honors event.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.5W3OdMvS_D7P4ayriwK4hAHaE8?r=0&pid=Api",
@@ -436,7 +440,215 @@
       "started_trending": "2026-12-07T22:23:37Z",
       "first_seen": "2026-12-07T22:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "austin-mack",
+      "rank": 13,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
+      "rank_history": [
+        {
+          "t": "2026-12-07T21:23:42Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-07T22:23:37Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 13
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Austin Mack",
+      "description": "Alabama backup quarterback Austin Mack has entered the NCAA transfer portal.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF./Tuz1jldhO0KTY/8MPvm6A&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T21:23:42Z",
+      "first_seen": "2026-12-07T21:23:42Z",
+      "published": null,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "shut-it-down",
+      "rank": 14,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-07T20:23:39Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-07T21:23:42Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-07T22:23:37Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 14
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "SHUT IT DOWN",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T20:23:39Z",
+      "first_seen": "2026-12-07T20:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "norm-eisen",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Norm Eisen",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T23:23:32Z",
+      "first_seen": "2026-12-07T23:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kirk-cignetti",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Kirk Cignetti",
+      "description": "Indiana head coach Curt Cignetti is facing criticism from analysts like Kirk Herbstreit and Paul Finebaum after calling the College Football Playoff committee's process rigged.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.QOS-kxynywzDmMuQBuEB2gHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T23:23:32Z",
+      "first_seen": "2026-12-07T23:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "david-foster",
+      "rank": 17,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
+      "rank_history": [
+        {
+          "t": "2026-12-07T21:23:42Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-07T22:23:37Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 17
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "David Foster",
+      "description": "Grammy winner David Foster received a Kennedy Center Honors medallion, prompting President Donald Trump to praise him and remark on not winning a Nobel Prize.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.c66hr0DZSe1kkLcIt3a5RQHaFF?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T21:23:42Z",
+      "first_seen": "2026-12-07T21:23:42Z",
+      "published": null,
+      "last_seen": "2026-12-07T23:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "monday-night-football",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Monday Night Football",
+      "description": "Football fans are discussing tonight's matchup between the Seattle Seahawks and the Dallas Cowboys on Monday Night Football.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.EJu28m0aJ-IAQZufYmNntgHaIN?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T23:23:32Z",
+      "first_seen": "2026-12-07T23:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-07T23:23:32Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -445,7 +657,7 @@
     },
     {
       "id": "herbert",
-      "rank": 13,
+      "rank": 19,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -468,260 +680,28 @@
         {
           "t": "2026-12-07T22:23:37Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-07T23:23:32Z",
+          "r": 19
         }
       ],
-      "rank_change": -10,
+      "rank_change": -16,
       "is_new": false,
       "topic": "Herbert",
-      "description": "Justin Herbert is trending as analysts discuss his fantasy outlook and examine his performance amid the Chargers' disastrous season and the firing of offensive coordinator Mike McDaniel.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.u4vAd/T/3kMfCRSpKNnuMg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-07T17:23:40Z",
       "first_seen": "2026-12-07T17:23:40Z",
       "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "austin-mack",
-      "rank": 14,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-12-07T21:23:42Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-07T22:23:37Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Austin Mack",
-      "description": "Alabama backup quarterback Austin Mack is trending after reports emerged that he plans to enter the NCAA transfer portal.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF./Tuz1jldhO0KTY/8MPvm6A&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T21:23:42Z",
-      "first_seen": "2026-12-07T21:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mellanox",
-      "rank": 15,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-12-07T18:23:37Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-07T20:23:39Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-07T21:23:42Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-07T22:23:37Z",
-          "r": 15
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Mellanox",
-      "description": "Mellanox is trending following reports about a confidential acquisition agreement by Nvidia that involved a secret pledge to China regarding Israeli technology.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.OWobVMrQ5dPygCw5Umq6zAHaFd?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T18:23:37Z",
-      "first_seen": "2026-12-07T18:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "david-foster",
-      "rank": 16,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-12-07T21:23:42Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-07T22:23:37Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "David Foster",
-      "description": "David Foster is trending as social media users discuss the recent Kennedy Center Honors events and honorees.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.c66hr0DZSe1kkLcIt3a5RQHaFF?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T21:23:42Z",
-      "first_seen": "2026-12-07T21:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tax-the-rich",
-      "rank": 17,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
-      "rank_history": [
-        {
-          "t": "2026-12-07T16:23:39Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-07T17:23:40Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-07T18:23:37Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-07T20:23:39Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-07T21:23:42Z",
-          "r": 19
-        },
-        {
-          "t": "2026-12-07T22:23:37Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -8,
-      "is_new": false,
-      "topic": "Tax the Rich",
-      "description": "New York Governor Kathy Hochul is trending after proposing tax hikes on wealthy residents and major corporations to fund an expansion of child care.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.M1rPsd9fV0EwDXRzjeWt7A&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T16:23:39Z",
-      "first_seen": "2026-12-07T16:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
+      "last_seen": "2026-12-07T23:23:32Z",
       "hours_trending": 5,
       "volume": "5hr trend",
       "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "extradite",
-      "rank": 18,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-12-07T20:23:39Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-07T21:23:42Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-07T22:23:37Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Extradite",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-07T20:23:39Z",
-      "first_seen": "2026-12-07T20:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "command-zone",
-      "rank": 19,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
-      "rank_history": [
-        {
-          "t": "2026-12-07T20:23:39Z",
-          "r": 18
-        },
-        {
-          "t": "2026-12-07T21:23:42Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-07T22:23:37Z",
-          "r": 19
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Command Zone",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-07T20:23:39Z",
-      "first_seen": "2026-12-07T20:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-07T22:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     }
