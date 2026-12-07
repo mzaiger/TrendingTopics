@@ -1,22 +1,18 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-07T15:25:30Z",
+  "updated": "2026-12-07T16:26:04Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 16,
+  "count": 17,
   "items": [
     {
       "id": "pearl-harbor",
       "rank": 1,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
-        {
-          "t": "2026-12-07T09:23:40Z",
-          "r": 14
-        },
         {
           "t": "2026-12-07T10:23:49Z",
           "r": 4
@@ -40,9 +36,13 @@
         {
           "t": "2026-12-07T15:23:35Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 1
         }
       ],
-      "rank_change": 3,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Pearl Harbor",
       "description": "Americans are observing the 85th anniversary of the Pearl Harbor attack on December 7, 1941, honoring the lives lost and remembering the event that thrust the US into World War II.",
@@ -54,16 +54,96 @@
       "started_trending": "2026-12-07T09:23:40Z",
       "first_seen": "2026-12-07T09:23:40Z",
       "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "tsla",
+      "rank": 2,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-12-07T14:23:37Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-07T15:23:35Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 2
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "$TSLA",
+      "description": "Tesla stock tumbled after Tesla and SpaceX officially ended merger talks due to a valuation disagreement.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.VzBD1ZsftQLQtf3wsH/qlA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T14:23:37Z",
+      "first_seen": "2026-12-07T14:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "goldenglobes",
+      "rank": 3,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-07T13:23:37Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-07T14:23:37Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-07T15:23:35Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 8,
+      "is_new": false,
+      "topic": "#GoldenGlobes",
+      "description": "Social media is buzzing as the full list of nominees for the 2027 Golden Globes across film, television, and podcasts is officially released.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.mwQhfoq1x6xJvocxNFtWnQHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T13:23:37Z",
+      "first_seen": "2026-12-07T13:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "good-monday",
-      "rank": 2,
+      "rank": 4,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -90,9 +170,13 @@
         {
           "t": "2026-12-07T15:23:35Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 4
         }
       ],
-      "rank_change": -1,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Good Monday",
       "description": "",
@@ -104,50 +188,16 @@
       "started_trending": "2026-12-07T10:23:49Z",
       "first_seen": "2026-12-07T10:23:49Z",
       "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tsla",
-      "rank": 3,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-07T14:23:37Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-07T15:23:35Z",
-          "r": 3
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "$TSLA",
-      "description": "Tesla stock tumbled after Tesla and SpaceX officially ended merger talks due to a valuation disagreement.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.VzBD1ZsftQLQtf3wsH/qlA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T14:23:37Z",
-      "first_seen": "2026-12-07T14:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "tesla-and-spacex",
-      "rank": 4,
+      "rank": 5,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -162,9 +212,13 @@
         {
           "t": "2026-12-07T15:23:35Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 5
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Tesla and SpaceX",
       "description": "Tesla and SpaceX suddenly ended talks to execute what would have been the largest mega-merger in history due to a valuation deadlock.",
@@ -176,56 +230,18 @@
       "started_trending": "2026-12-07T13:23:37Z",
       "first_seen": "2026-12-07T13:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "goldenglobes",
-      "rank": 5,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-07T13:23:37Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-07T14:23:37Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-07T15:23:35Z",
-          "r": 5
-        }
-      ],
-      "rank_change": 6,
-      "is_new": false,
-      "topic": "#GoldenGlobes",
-      "description": "Social media is buzzing as the full list of nominees for the 2027 Golden Globes across film, television, and podcasts is officially released.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.mwQhfoq1x6xJvocxNFtWnQHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T13:23:37Z",
-      "first_seen": "2026-12-07T13:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "victory-monday",
       "rank": 6,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
       "rank_history": [
         {
           "t": "2026-12-07T11:23:37Z",
@@ -246,9 +262,13 @@
         {
           "t": "2026-12-07T15:23:35Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 6
         }
       ],
-      "rank_change": 5,
+      "rank_change": 3,
       "is_new": false,
       "topic": "Victory Monday",
       "description": "Sports fans on social media are celebrating 'Victory Monday' following recent football wins by teams like the Cleveland Browns, San Francisco 49ers, Green Bay Packers, and Pittsburgh Steelers.",
@@ -260,10 +280,10 @@
       "started_trending": "2026-12-07T11:23:37Z",
       "first_seen": "2026-12-07T11:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -288,6 +308,10 @@
         {
           "t": "2026-12-07T15:23:35Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 7
         }
       ],
       "rank_change": -4,
@@ -302,58 +326,16 @@
       "started_trending": "2026-12-07T12:23:34Z",
       "first_seen": "2026-12-07T12:23:34Z",
       "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "monterrey",
-      "rank": 8,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-07T12:23:34Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-07T13:23:37Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-07T14:23:37Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-07T15:23:35Z",
-          "r": 8
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Monterrey",
-      "description": "Monterey is trending after drawing 1-1 against Chivas, ending their Apertura 2026 campaign and booking Chivas's ticket to the final.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.8Iud8xMXzv0fEssDtEu6TgEsCu?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T12:23:34Z",
-      "first_seen": "2026-12-07T12:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "uss-arizona",
-      "rank": 9,
+      "rank": 8,
       "previous_rank": 13,
       "rank_4h_ago": 13,
       "rank_history": [
@@ -372,9 +354,13 @@
         {
           "t": "2026-12-07T15:23:35Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 8
         }
       ],
-      "rank_change": 4,
+      "rank_change": 5,
       "is_new": false,
       "topic": "USS Arizona",
       "description": "On Pearl Harbor Day, people are remembering the USS Arizona, one of the battleships permanently destroyed during the 1941 attack, as efforts continue to honor victims and identify unknowns.",
@@ -386,75 +372,249 @@
       "started_trending": "2026-12-07T12:23:34Z",
       "first_seen": "2026-12-07T12:23:34Z",
       "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "delia-casanova",
-      "rank": 10,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "id": "italia",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-07T13:23:37Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-07T14:23:37Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-07T15:23:35Z",
-          "r": 10
+          "t": "2026-12-07T16:23:39Z",
+          "r": 9
         }
       ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Delia Casanova",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Italia",
       "description": "",
       "description_source": "",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-07T13:23:37Z",
-      "first_seen": "2026-12-07T13:23:37Z",
+      "started_trending": "2026-12-07T16:23:39Z",
+      "first_seen": "2026-12-07T16:23:39Z",
       "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "net-rankings",
+      "id": "tuten",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Tuten",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T16:23:39Z",
+      "first_seen": "2026-12-07T16:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "tax-the-rich",
       "rank": 11,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-07T15:23:35Z",
+          "t": "2026-12-07T16:23:39Z",
           "r": 11
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "NET Rankings",
-      "description": "College basketball fans are discussing the NCAA's initial release of the NET rankings, which feature Illinois debuting at No. 1 ahead of Houston and Vanderbilt.",
+      "topic": "Tax the Rich",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T16:23:39Z",
+      "first_seen": "2026-12-07T16:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "coffee",
+      "rank": 12,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
+      "rank_history": [
+        {
+          "t": "2026-12-07T14:23:37Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-07T15:23:35Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "Coffee",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T14:23:37Z",
+      "first_seen": "2026-12-07T14:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "monterrey",
+      "rank": 13,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-12-07T12:23:34Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-07T13:23:37Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-07T14:23:37Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-07T15:23:35Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 13
+        }
+      ],
+      "rank_change": -5,
+      "is_new": false,
+      "topic": "Monterrey",
+      "description": "Monterey is trending after drawing 1-1 against Chivas, ending their Apertura 2026 campaign and booking Chivas's ticket to the final.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.v1u9kp/qaXkxp8LGj/wLFg&r=0&pid=Api",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.8Iud8xMXzv0fEssDtEu6TgEsCu?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-07T15:23:35Z",
-      "first_seen": "2026-12-07T15:23:35Z",
+      "started_trending": "2026-12-07T12:23:34Z",
+      "first_seen": "2026-12-07T12:23:34Z",
       "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "letterboxd",
+      "rank": 14,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-12-07T14:23:37Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-07T15:23:35Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 14
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Letterboxd",
+      "description": "Film fans are reacting to the major news that The New York Times is acquiring the popular social film review platform Letterboxd for $330 million.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.C-F3bQi17LLVfa0WM3DHLQHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T14:23:37Z",
+      "first_seen": "2026-12-07T14:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "persona-6",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Persona 6",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T16:23:39Z",
+      "first_seen": "2026-12-07T16:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-07T16:23:39Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -463,7 +623,7 @@
     },
     {
       "id": "chapultepec",
-      "rank": 12,
+      "rank": 16,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -482,9 +642,13 @@
         {
           "t": "2026-12-07T15:23:35Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-07T16:23:39Z",
+          "r": 16
         }
       ],
-      "rank_change": -7,
+      "rank_change": -11,
       "is_new": false,
       "topic": "Chapultepec",
       "description": "Mexico City's OMR gallery is making news by relocating to the Atlantis Development in San Miguel Chapultepec.",
@@ -496,147 +660,37 @@
       "started_trending": "2026-12-07T12:23:34Z",
       "first_seen": "2026-12-07T12:23:34Z",
       "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-07T16:23:39Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "coffee",
-      "rank": 13,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-12-07T14:23:37Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-07T15:23:35Z",
-          "r": 13
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "Coffee",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-07T14:23:37Z",
-      "first_seen": "2026-12-07T14:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "williamest-legendary",
-      "rank": 14,
+      "id": "world-war-ii",
+      "rank": 17,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-07T15:23:35Z",
-          "r": 14
+          "t": "2026-12-07T16:23:39Z",
+          "r": 17
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "WILLIAMEST LEGENDARY",
+      "topic": "World War II",
       "description": "",
       "description_source": "",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-07T15:23:35Z",
-      "first_seen": "2026-12-07T15:23:35Z",
+      "started_trending": "2026-12-07T16:23:39Z",
+      "first_seen": "2026-12-07T16:23:39Z",
       "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "megan-fox",
-      "rank": 15,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-07T12:23:34Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-07T13:23:37Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-07T14:23:37Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-07T15:23:35Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -8,
-      "is_new": false,
-      "topic": "Megan Fox",
-      "description": "Megan Fox is trending following reports of her split from Machine Gun Kelly, who was recently seen attending a Chiefs game with Taylor Swift.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.OZ-sHWwTu1Y3S1soPfYZJgHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T12:23:34Z",
-      "first_seen": "2026-12-07T12:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "letterboxd",
-      "rank": 16,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-12-07T14:23:37Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-07T15:23:35Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Letterboxd",
-      "description": "Film fans are reacting to the major news that The New York Times is acquiring the popular social film review platform Letterboxd for $330 million.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.C-F3bQi17LLVfa0WM3DHLQHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T14:23:37Z",
-      "first_seen": "2026-12-07T14:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-07T15:23:35Z",
+      "last_seen": "2026-12-07T16:23:39Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
