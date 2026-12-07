@@ -1,11 +1,11 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-07T07:25:10Z",
+  "updated": "2026-12-07T08:24:53Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 18,
   "items": [
     {
       "id": "steelers",
@@ -32,12 +32,16 @@
         {
           "t": "2026-12-07T07:23:38Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 1
         }
       ],
       "rank_change": 6,
       "is_new": false,
       "topic": "Steelers",
-      "description": "The Steelers are trending after beating the Texans 13-10 to take over first place in the AFC North.",
+      "description": "The Steelers are trending on social media after defeating the Texans 13-10 to take over first place in the AFC North.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIF.Ncf0jFk9Jl5fMLd3VxO6OQ?r=0&pid=Api",
@@ -46,7 +50,7 @@
       "started_trending": "2026-12-07T03:23:35Z",
       "first_seen": "2026-12-07T03:23:35Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
+      "last_seen": "2026-12-07T08:23:34Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -54,8 +58,58 @@
       "extra": {}
     },
     {
-      "id": "mason-rudolph",
+      "id": "texans",
       "rank": 2,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-07T03:23:35Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-07T04:23:37Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-07T05:23:45Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-07T06:23:34Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-07T07:23:38Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 2
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "Texans",
+      "description": "The Texans are trending after a 13-10 loss to the Steelers that hurts their position in the AFC playoff picture.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th?id=OIF.jwF8g/mvNLb9Qf7OHzvHBg&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T02:23:33Z",
+      "first_seen": "2026-12-07T02:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mason-rudolph",
+      "rank": 3,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -78,12 +132,16 @@
         {
           "t": "2026-12-07T07:23:38Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 3
         }
       ],
-      "rank_change": 2,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Mason Rudolph",
-      "description": "Mason Rudolph is trending after leading the Steelers to a 13-10 victory over the Texans, continuing their winning streak.",
+      "description": "Mason Rudolph is trending after leading the Steelers to a 13-10 win over the Texans.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.SwdZ3UhCZHgdicRfw9zHYA&pid=15.1",
@@ -92,7 +150,7 @@
       "started_trending": "2026-12-07T03:23:35Z",
       "first_seen": "2026-12-07T03:23:35Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
+      "last_seen": "2026-12-07T08:23:34Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -100,88 +158,8 @@
       "extra": {}
     },
     {
-      "id": "texans",
-      "rank": 3,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-07T02:23:33Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-07T03:23:35Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-07T04:23:37Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-07T05:23:45Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-07T06:23:34Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-07T07:23:38Z",
-          "r": 3
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "Texans",
-      "description": "The Texans are trending after suffering a crucial 13-10 loss to the Steelers, hurting their position in the AFC playoff picture.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th?id=OIF.jwF8g/mvNLb9Qf7OHzvHBg&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T02:23:33Z",
-      "first_seen": "2026-12-07T02:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "herewego",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-07T07:23:38Z",
-          "r": 4
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#HereWeGo",
-      "description": "The hashtag is trending as fans and media share updates and predictions for the Steelers and their matchup against the Texans.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.LDZIf9gRwaKaLJvA5Fzujg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T07:23:38Z",
-      "first_seen": "2026-12-07T07:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "chivas",
-      "rank": 5,
+      "rank": 4,
       "previous_rank": 6,
       "rank_4h_ago": 6,
       "rank_history": [
@@ -200,12 +178,16 @@
         {
           "t": "2026-12-07T07:23:38Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 4
         }
       ],
-      "rank_change": 1,
+      "rank_change": 2,
       "is_new": false,
       "topic": "Chivas",
-      "description": "Chivas is trending on social media after defeating Rayados to reach the Apertura 2026 grand final, where they will face Cruz Azul for their 13th title.",
+      "description": "Chivas is trending after eliminating Rayados to reach the Apertura 2026 grand final, where they will face Cruz Azul for their 13th title.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.KGQqJUCkq1jTUtp_FMxyogHaFj&pid=15.1",
@@ -214,10 +196,60 @@
       "started_trending": "2026-12-07T04:23:37Z",
       "first_seen": "2026-12-07T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
+      "last_seen": "2026-12-07T08:23:34Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bills",
+      "rank": 5,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
+      "rank_history": [
+        {
+          "t": "2026-12-07T03:23:35Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-07T04:23:37Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-07T05:23:45Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-07T06:23:34Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-07T07:23:38Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 5
+        }
+      ],
+      "rank_change": -4,
+      "is_new": false,
+      "topic": "Bills",
+      "description": "The Bills are trending on social media following their loss to the Patriots, which completed a season sweep by New England.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th?id=OIF.x8Lob3j8k2rr3/Uk47yHzw&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-06T23:23:34Z",
+      "first_seen": "2026-12-06T23:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 9,
+      "volume": "9hr trend",
+      "volume_value": 9,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -242,12 +274,16 @@
         {
           "t": "2026-12-07T07:23:38Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 6
         }
       ],
       "rank_change": 5,
       "is_new": false,
       "topic": "Demeco",
-      "description": "Texans coach DeMeco Ryans is facing heavy criticism on social media following decisions made during their loss to the Steelers that ended playoff hopes.",
+      "description": "DeMeco Ryans is trending after the Texans' loss to the Steelers further sank their playoff hopes, drawing criticism for his coaching decisions.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.PWNBZN_BvP-vf93fbjYrFAHaEK?r=0&pid=Api",
@@ -256,7 +292,7 @@
       "started_trending": "2026-12-07T04:23:37Z",
       "first_seen": "2026-12-07T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
+      "last_seen": "2026-12-07T08:23:34Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
@@ -264,52 +300,52 @@
       "extra": {}
     },
     {
-      "id": "bills",
+      "id": "thegildedage",
       "rank": 7,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
       "rank_history": [
         {
-          "t": "2026-12-07T02:23:33Z",
-          "r": 1
-        },
-        {
           "t": "2026-12-07T03:23:35Z",
-          "r": 1
+          "r": 13
         },
         {
           "t": "2026-12-07T04:23:37Z",
-          "r": 4
+          "r": 10
         },
         {
           "t": "2026-12-07T05:23:45Z",
-          "r": 6
+          "r": 10
         },
         {
           "t": "2026-12-07T06:23:34Z",
-          "r": 5
+          "r": 8
         },
         {
           "t": "2026-12-07T07:23:38Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
           "r": 7
         }
       ],
-      "rank_change": -6,
+      "rank_change": 6,
       "is_new": false,
-      "topic": "Bills",
-      "description": "The Buffalo Bills are trending after suffering an upset loss to the Patriots, capped off by a goal-line stop.",
+      "topic": "#TheGildedAge",
+      "description": "The Gilded Age is trending on social media following the release and review of Season 4, Episode 6.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th?id=OIF.x8Lob3j8k2rr3/Uk47yHzw&r=0&pid=Api",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.sau2_uu0MkWV6FcBcMjnQAHaLH?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-06T23:23:34Z",
-      "first_seen": "2026-12-06T23:23:34Z",
+      "started_trending": "2026-12-07T03:23:35Z",
+      "first_seen": "2026-12-07T03:23:35Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -334,12 +370,16 @@
         {
           "t": "2026-12-07T07:23:38Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 8
         }
       ],
       "rank_change": -3,
       "is_new": false,
       "topic": "Will Anderson",
-      "description": "Will Anderson Jr. is trending after drawing heavy debate on social media for dropping into coverage on a pivotal play during the Texans' loss to the Steelers.",
+      "description": "Will Anderson Jr. is trending after Texans coach DeMeco Ryans defended dropping the star player into coverage on a pivotal play during their loss to the Steelers.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.vUGEC4VtKuOnKPeGrhEDLQ&pid=15.1",
@@ -348,7 +388,7 @@
       "started_trending": "2026-12-07T04:23:37Z",
       "first_seen": "2026-12-07T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
+      "last_seen": "2026-12-07T08:23:34Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
@@ -356,48 +396,36 @@
       "extra": {}
     },
     {
-      "id": "thegildedage",
+      "id": "williamest-legendary",
       "rank": 9,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
       "rank_history": [
         {
-          "t": "2026-12-07T03:23:35Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-07T04:23:37Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-07T05:23:45Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-07T06:23:34Z",
-          "r": 8
-        },
-        {
           "t": "2026-12-07T07:23:38Z",
+          "r": 18
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
           "r": 9
         }
       ],
-      "rank_change": 4,
+      "rank_change": 9,
       "is_new": false,
-      "topic": "#TheGildedAge",
-      "description": "The Gilded Age is trending as fans discuss the latest developments, character arcs, and recaps from season 4 episode 6.",
-      "description_source": "gemini",
+      "topic": "WILLIAMEST LEGENDARY",
+      "description": "",
+      "description_source": "",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.sau2_uu0MkWV6FcBcMjnQAHaLH?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T03:23:35Z",
-      "first_seen": "2026-12-07T03:23:35Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T07:23:38Z",
+      "first_seen": "2026-12-07T07:23:38Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -422,12 +450,16 @@
         {
           "t": "2026-12-07T07:23:38Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 10
         }
       ],
       "rank_change": -3,
       "is_new": false,
       "topic": "Stroud",
-      "description": "C.J. Stroud is trending after struggling to move the Texans' offense and getting pummeled by T.J. Watt in a loss to the Steelers.",
+      "description": "C.J. Stroud is trending after struggling to move the offense and getting sacked by T.J. Watt during the Texans' game against the Steelers.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.ndqRJPn_pF_yUNigc3vlDQHaFR?r=0&pid=Api",
@@ -436,7 +468,7 @@
       "started_trending": "2026-12-07T04:23:37Z",
       "first_seen": "2026-12-07T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
+      "last_seen": "2026-12-07T08:23:34Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
@@ -444,65 +476,11 @@
       "extra": {}
     },
     {
-      "id": "rhop",
-      "rank": 11,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
-      "rank_history": [
-        {
-          "t": "2026-12-07T02:23:33Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-07T03:23:35Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-07T04:23:37Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-07T05:23:45Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-07T06:23:34Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-07T07:23:38Z",
-          "r": 11
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "#RHOP",
-      "description": "The Real Housewives of Potomac is trending after cast member Courtney Ajinça shared the heartbreaking loss of her baby and son following heart attacks during pregnancy.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th?id=OIF.6afH/BECabDqdbCrI3ZMJw&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T02:23:33Z",
-      "first_seen": "2026-12-07T02:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "josh-allen",
-      "rank": 12,
+      "rank": 11,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
-        {
-          "t": "2026-12-07T02:23:33Z",
-          "r": 2
-        },
         {
           "t": "2026-12-07T03:23:35Z",
           "r": 2
@@ -522,12 +500,16 @@
         {
           "t": "2026-12-07T07:23:38Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 11
         }
       ],
-      "rank_change": -10,
+      "rank_change": -9,
       "is_new": false,
       "topic": "Josh Allen",
-      "description": "Josh Allen is trending after his turnover streak continued and the Patriots stopped him twice at the goal line in a Bills loss.",
+      "description": "Josh Allen is trending after a slow start, a failed goal-line sneak, and a continuing turnover streak in the Bills' loss to the Patriots.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th?id=OIF.MhqTVitKL0OEL/1idPPwkA&r=0&pid=Api",
@@ -536,10 +518,60 @@
       "started_trending": "2026-12-06T23:23:34Z",
       "first_seen": "2026-12-06T23:23:34Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 9,
+      "volume": "9hr trend",
+      "volume_value": 9,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "rhop",
+      "rank": 12,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-07T03:23:35Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-07T04:23:37Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-07T05:23:45Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-07T06:23:34Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-07T07:23:38Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "#RHOP",
+      "description": "The Real Housewives of Potomac is trending on social media following recent episode recaps and cast announcements regarding personal tragedies and show returns.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th?id=OIF.6afH/BECabDqdbCrI3ZMJw&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T02:23:33Z",
+      "first_seen": "2026-12-07T02:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -560,12 +592,16 @@
         {
           "t": "2026-12-07T07:23:38Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 13
         }
       ],
       "rank_change": 6,
       "is_new": false,
       "topic": "Marian",
-      "description": "Marian is trending as viewers discuss her secret coming out and the decisions she makes about her future in the latest episode of The Gilded Age.",
+      "description": "Marian is trending following the release of Season 4, Episode 6 of The Gilded Age as her secret and future are revealed.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.Sg2jknkX_XGrsy1MS-EyygHaEK?r=0&pid=Api",
@@ -574,104 +610,46 @@
       "started_trending": "2026-12-07T05:23:45Z",
       "first_seen": "2026-12-07T05:23:45Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "houvspit",
+      "id": "xena",
       "rank": 14,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-07T05:23:45Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-07T06:23:34Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-07T07:23:38Z",
+          "t": "2026-12-07T08:23:34Z",
           "r": 14
         }
       ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "#HOUvsPIT",
-      "description": "The matchup is trending on social media as the Steelers defeated the Texans 13-10 on Sunday Night Football.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Xena",
+      "description": "Xena is trending on social media following a heated street encounter and physical altercation involving a Kick streamer.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.ib7Ut88pj0iKgAUrnNEjkQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T05:23:45Z",
-      "first_seen": "2026-12-07T05:23:45Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-07T08:23:34Z",
+      "first_seen": "2026-12-07T08:23:34Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "patriots",
-      "rank": 15,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
-      "rank_history": [
-        {
-          "t": "2026-12-07T02:23:33Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-07T03:23:35Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-07T04:23:37Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-07T05:23:45Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-07T06:23:34Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-07T07:23:38Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "Patriots",
-      "description": "The Patriots are trending after pulling off an upset win over the Buffalo Bills.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.yOy42mqUTRyAT_J87NuxCAHaDt?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-07T00:23:33Z",
-      "first_seen": "2026-12-07T00:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "tj-watt",
-      "rank": 16,
+      "rank": 15,
       "previous_rank": 12,
       "rank_4h_ago": 12,
       "rank_history": [
@@ -690,12 +668,16 @@
         {
           "t": "2026-12-07T07:23:38Z",
           "r": 16
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 15
         }
       ],
-      "rank_change": -4,
+      "rank_change": -3,
       "is_new": false,
       "topic": "TJ Watt",
-      "description": "T.J. Watt is trending after recording a sack against C.J. Stroud to bring his season total to 8.5 in a win over the Texans.",
+      "description": "T.J. Watt is trending after boosting his sack total to 8.5 by taking down C.J. Watt during the Steelers' win over the Texans.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.JMU_sze3p0zft86yY0eZ8AHaEL?r=0&pid=Api",
@@ -704,7 +686,7 @@
       "started_trending": "2026-12-07T04:23:37Z",
       "first_seen": "2026-12-07T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
+      "last_seen": "2026-12-07T08:23:34Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
@@ -712,95 +694,53 @@
       "extra": {}
     },
     {
-      "id": "caruso",
-      "rank": 17,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
+      "id": "houvspit",
+      "rank": 16,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
       "rank_history": [
         {
-          "t": "2026-12-07T02:23:33Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-07T03:23:35Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-07T04:23:37Z",
-          "r": 9
-        },
-        {
           "t": "2026-12-07T05:23:45Z",
-          "r": 12
+          "r": 14
         },
         {
           "t": "2026-12-07T06:23:34Z",
-          "r": 11
+          "r": 12
         },
         {
           "t": "2026-12-07T07:23:38Z",
-          "r": 17
+          "r": 14
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 16
         }
       ],
-      "rank_change": -14,
+      "rank_change": -2,
       "is_new": false,
-      "topic": "Caruso",
-      "description": "Alex Caruso is trending after a costly late-game fumble helped secure a narrow win for the Lakers against OKC.",
+      "topic": "#HOUvsPIT",
+      "description": "The matchup between the Steelers and Texans is trending on social media after Pittsburgh's 13-10 win on Sunday Night Football.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.Kg5_cE69yzy5pgNzYi8vGgHaFq&pid=15.1",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIF.ib7Ut88pj0iKgAUrnNEjkQ?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-07T02:23:33Z",
-      "first_seen": "2026-12-07T02:23:33Z",
+      "started_trending": "2026-12-07T05:23:45Z",
+      "first_seen": "2026-12-07T05:23:45Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "williamest-legendary",
-      "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-07T07:23:38Z",
-          "r": 18
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "WILLIAMEST LEGENDARY",
-      "description": "",
-      "description_source": "",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-07T07:23:38Z",
-      "first_seen": "2026-12-07T07:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "pats",
-      "rank": 19,
+      "rank": 17,
       "previous_rank": 10,
       "rank_4h_ago": 10,
       "rank_history": [
-        {
-          "t": "2026-12-07T02:23:33Z",
-          "r": 6
-        },
         {
           "t": "2026-12-07T03:23:35Z",
           "r": 10
@@ -820,12 +760,16 @@
         {
           "t": "2026-12-07T07:23:38Z",
           "r": 19
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 17
         }
       ],
-      "rank_change": -9,
+      "rank_change": -7,
       "is_new": false,
       "topic": "Pats",
-      "description": "The Pats are trending following a thrilling win over the Bills that keeps them in the AFC playoff hunt.",
+      "description": "The Patriots are trending after defeating the Bills to sweep the series and keep their playoff hopes alive.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIF.20XtZ7vmRBzDeonoofrZwg?r=0&pid=Api",
@@ -834,10 +778,60 @@
       "started_trending": "2026-12-06T23:23:34Z",
       "first_seen": "2026-12-06T23:23:34Z",
       "published": null,
-      "last_seen": "2026-12-07T07:23:38Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 9,
+      "volume": "9hr trend",
+      "volume_value": 9,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "caruso",
+      "rank": 18,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-12-07T03:23:35Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-07T04:23:37Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-07T05:23:45Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-07T06:23:34Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-07T07:23:38Z",
+          "r": 17
+        },
+        {
+          "t": "2026-12-07T08:23:34Z",
+          "r": 18
+        }
+      ],
+      "rank_change": -15,
+      "is_new": false,
+      "topic": "Caruso",
+      "description": "Alex Caruso is trending after committing a costly late turnover that helped his former team, the Lakers, secure a narrow win.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.Kg5_cE69yzy5pgNzYi8vGgHaFq&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-07T02:23:33Z",
+      "first_seen": "2026-12-07T02:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-07T08:23:34Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     }
