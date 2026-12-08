@@ -1,77 +1,31 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-08T09:25:38Z",
+  "updated": "2026-12-08T10:26:25Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 17,
+  "count": 18,
   "items": [
     {
-      "id": "cowboys",
-      "rank": 1,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-12-08T04:23:32Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-08T05:23:32Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-08T06:23:31Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-08T07:23:37Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-08T08:23:33Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-08T09:23:43Z",
-          "r": 1
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Cowboys",
-      "description": "The Dallas Cowboys are trending after a 36-10 loss to the Seattle Seahawks on Monday night that effectively ended their season.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.lXXlS49kqfDmRjeP9jo4mAHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "jun-maeda",
-      "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 1,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "Jun Maeda",
-      "description": "Anime creator and writer Jun Maeda has passed away at age 51 following a battle with cancer.",
+      "description": "Acclaimed visual novel writer and composer Jun Maeda, known for his work on Clannad and Angel Beats!, has passed away at age 52.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.RwHr2ehTpWl8SuclXQB6Mw&pid=15.1",
@@ -80,78 +34,82 @@
       "started_trending": "2026-12-08T09:23:43Z",
       "first_seen": "2026-12-08T09:23:43Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "jerry",
-      "rank": 3,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
+      "id": "cowboys",
+      "rank": 2,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
-          "t": "2026-12-08T04:23:32Z",
-          "r": 2
-        },
-        {
           "t": "2026-12-08T05:23:32Z",
-          "r": 2
+          "r": 1
         },
         {
           "t": "2026-12-08T06:23:31Z",
-          "r": 2
+          "r": 1
         },
         {
           "t": "2026-12-08T07:23:37Z",
-          "r": 2
+          "r": 1
         },
         {
           "t": "2026-12-08T08:23:33Z",
-          "r": 2
+          "r": 1
         },
         {
           "t": "2026-12-08T09:23:43Z",
-          "r": 3
+          "r": 1
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 2
         }
       ],
       "rank_change": -1,
       "is_new": false,
-      "topic": "Jerry",
-      "description": "Dallas Cowboys owner Jerry Jones is facing discussion after confirming he will not make any coaching changes following a blowout loss to the Seahawks.",
+      "topic": "Cowboys",
+      "description": "The Dallas Cowboys are facing criticism and internal frustration following a 36-10 loss to the Seattle Seahawks that effectively ended their season.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.TVo37_IDLph-nJ3ief82FAHaE8&pid=15.1",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.lXXlS49kqfDmRjeP9jo4mAHaEK&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-08T04:23:32Z",
-      "first_seen": "2026-12-08T04:23:32Z",
+      "started_trending": "2026-12-08T02:23:37Z",
+      "first_seen": "2026-12-08T02:23:37Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "angel-beats",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 3,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
       "rank_history": [
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 3
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "Angel Beats",
-      "description": "The anime and game creation community is mourning Jun Maeda, creator of Angel Beats and Clannad, following his passing at age 51.",
+      "description": "The anime series Angel Beats! is trending following the death of its creator, Jun Maeda, at age 52.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.dnnceC04A3NACcyybSnsvQHaHa&pid=15.1",
@@ -160,28 +118,32 @@
       "started_trending": "2026-12-08T09:23:43Z",
       "first_seen": "2026-12-08T09:23:43Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "clannad",
-      "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 4,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
       "rank_history": [
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 4
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "CLANNAD",
-      "description": "Fans are remembering visual novel writer Jun Maeda following his passing at the age of 51.",
+      "description": "The visual novel Clannad is trending following the passing of its creator, Jun Maeda, at age 52.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.7Mc5iiF00t1tTcQlX6QOoAHaJV?r=0&pid=Api",
@@ -190,7 +152,87 @@
       "started_trending": "2026-12-08T09:23:43Z",
       "first_seen": "2026-12-08T09:23:43Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jerry",
+      "rank": 5,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
+      "rank_history": [
+        {
+          "t": "2026-12-08T05:23:32Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-08T06:23:31Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-08T07:23:37Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-08T08:23:33Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-08T09:23:43Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 5
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Jerry",
+      "description": "Dallas Cowboys owner Jerry Jones is facing scrutiny after confirming he will not make coaching changes despite the team's recent blowout loss to the Seahawks.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.TVo37_IDLph-nJ3ief82FAHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-08T04:23:32Z",
+      "first_seen": "2026-12-08T04:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "good-tuesday",
+      "rank": 6,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 6
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Good Tuesday",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-08T10:23:48Z",
+      "first_seen": "2026-12-08T10:23:48Z",
+      "published": null,
+      "last_seen": "2026-12-08T10:23:48Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -199,19 +241,23 @@
     },
     {
       "id": "steph",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 7,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 7
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -1,
+      "is_new": false,
       "topic": "Steph",
-      "description": "Golden State Warriors guard Steph Curry is trending after scoring 47 points in his return from a nine-game absence due to an oblique injury.",
+      "description": "Golden State Warriors star Steph Curry scored 47 points in his return to the court after missing nine games due to an oblique injury.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.SGIaA7xMaaCZ7o1PO2mSiwHaHZ?r=0&pid=Api",
@@ -220,60 +266,10 @@
       "started_trending": "2026-12-08T09:23:43Z",
       "first_seen": "2026-12-08T09:23:43Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "seahawks",
-      "rank": 7,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-08T04:23:32Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-08T05:23:32Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-08T06:23:31Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-08T07:23:37Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-08T08:23:33Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-08T09:23:43Z",
-          "r": 7
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Seahawks",
-      "description": "The Seattle Seahawks are drawing attention after routing the Dallas Cowboys 36-10 in a dominant Monday night performance.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.JubjbfJOWA8x5lRHeIafag&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T01:23:33Z",
-      "first_seen": "2026-12-08T01:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -298,12 +294,16 @@
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 8
         }
       ],
       "rank_change": 1,
       "is_new": false,
       "topic": "Minji",
-      "description": "NewJeans member Minji is trending as ADOR announces she is transitioning to an acting career while the group returns as a duo.",
+      "description": "NewJeans member Minji is trending as her group prepares to return as a duo, with reports indicating she will transition into an acting career.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.Nh_PW279BkB5GGXhBR12FQHaJQ&pid=15.1",
@@ -312,16 +312,66 @@
       "started_trending": "2026-12-08T06:23:31Z",
       "first_seen": "2026-12-08T06:23:31Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "seahawks",
+      "rank": 9,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-12-08T05:23:32Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-08T06:23:31Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-08T07:23:37Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-08T08:23:33Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-08T09:23:43Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 9
+        }
+      ],
+      "rank_change": -6,
+      "is_new": false,
+      "topic": "Seahawks",
+      "description": "The Seattle Seahawks are trending after securing a dominant 36-10 victory over the Dallas Cowboys, significantly impacting their playoff outlook.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.JubjbfJOWA8x5lRHeIafag&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-08T01:23:33Z",
+      "first_seen": "2026-12-08T01:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 9,
+      "volume": "9hr trend",
+      "volume_value": 9,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "newjeans",
-      "rank": 9,
+      "rank": 10,
       "previous_rank": 12,
       "rank_4h_ago": 12,
       "rank_history": [
@@ -336,12 +386,16 @@
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 10
         }
       ],
-      "rank_change": 3,
+      "rank_change": 2,
       "is_new": false,
       "topic": "NewJeans",
-      "description": "K-pop group NewJeans is trending following announcements that they will return in the future as a duo of Haerin and Hyein, with Minji and Hanni pursuing solo paths.",
+      "description": "K-pop group NewJeans is trending following an announcement that they will return as a duo featuring members Haerin and Hyein, while others pursue solo paths.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.4jm3KgJ9f4E9kfmnmEHwZgHaFe?r=0&pid=Api",
@@ -350,18 +404,18 @@
       "started_trending": "2026-12-08T07:23:37Z",
       "first_seen": "2026-12-08T07:23:37Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "at-world-s-end",
-      "rank": 10,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
+      "rank": 11,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
           "t": "2026-12-08T05:23:32Z",
@@ -382,30 +436,34 @@
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 11
         }
       ],
-      "rank_change": 5,
+      "rank_change": -1,
       "is_new": false,
       "topic": "At World's End",
-      "description": "",
-      "description_source": "no_info",
+      "description": "The event AEW Worlds End 2026 is trending as fans look for information on the upcoming match card, date, and viewing details.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.DuM-25qNL-7pL4Lws3fPggHaFC&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-08T05:23:32Z",
       "first_seen": "2026-12-08T05:23:32Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "hanni",
-      "rank": 11,
+      "rank": 12,
       "previous_rank": 11,
       "rank_4h_ago": 11,
       "rank_history": [
@@ -424,12 +482,16 @@
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 11
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 12
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Hanni",
-      "description": "NewJeans member Hanni is trending as ADOR announces she will pursue solo paths while the group returns as a duo.",
+      "description": "NewJeans member Hanni is trending as the group prepares to return as a duo, with reports stating she will pursue a solo career path.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP._dag6gyExWoZlTws-9RlUwHaJS&pid=15.1",
@@ -438,16 +500,16 @@
       "started_trending": "2026-12-08T06:23:31Z",
       "first_seen": "2026-12-08T06:23:31Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "ador",
-      "rank": 12,
+      "rank": 13,
       "previous_rank": 17,
       "rank_4h_ago": 17,
       "rank_history": [
@@ -466,12 +528,16 @@
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 13
         }
       ],
-      "rank_change": 5,
+      "rank_change": 4,
       "is_new": false,
       "topic": "ADOR",
-      "description": "ADOR is trending after releasing updates on the future plans of NewJeans, including member transitions to solo paths and acting.",
+      "description": "The agency ADOR is trending after releasing an official update regarding the future career paths of the members of the K-pop group NewJeans.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.RyWPNuLn7Ni-a1pDqaoT6AHaHa&pid=15.1",
@@ -480,73 +546,83 @@
       "started_trending": "2026-12-08T06:23:31Z",
       "first_seen": "2026-12-08T06:23:31Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "scottie-barnes",
-      "rank": 13,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "id": "age-of-ultron",
+      "rank": 14,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
       "rank_history": [
         {
-          "t": "2026-12-08T04:23:32Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-08T05:23:32Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-08T06:23:31Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-08T07:23:37Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-08T08:23:33Z",
-          "r": 10
-        },
-        {
           "t": "2026-12-08T09:23:43Z",
-          "r": 13
+          "r": 17
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 14
         }
       ],
-      "rank_change": -6,
+      "rank_change": 3,
       "is_new": false,
-      "topic": "Scottie Barnes",
-      "description": "Toronto Raptors player Scottie Barnes is trending after tying a franchise record with a career-high 54 points in a win against the Hornets.",
+      "topic": "Age of Ultron",
+      "description": "The Marvel film Avengers: Age of Ultron is being discussed as fans anticipate the upcoming release of Avengers: Doomsday.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.HVhhx1mEuLCuBvEXCsyEIg?r=0&pid=Api",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.iKzY8463IRRusjETn2dPfAHaLH&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
+      "started_trending": "2026-12-08T09:23:43Z",
+      "first_seen": "2026-12-08T09:23:43Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "dragula",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#Dragula",
+      "description": "The festival Dragula is trending as part of the announced lineup for the returning Ozzfest in the UK.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.3Gwqmub1A2T2bd8POBFeRgHaJG&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-08T10:23:48Z",
+      "first_seen": "2026-12-08T10:23:48Z",
+      "published": null,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "wweraw",
-      "rank": 14,
+      "rank": 16,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
-        {
-          "t": "2026-12-08T04:23:32Z",
-          "r": 4
-        },
         {
           "t": "2026-12-08T05:23:32Z",
           "r": 4
@@ -566,12 +642,16 @@
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 14
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 16
         }
       ],
-      "rank_change": -10,
+      "rank_change": -12,
       "is_new": false,
       "topic": "#WWERaw",
-      "description": "WWE Raw is trending as fans discuss recent promos from Roman Reigns and matches ahead of the Wrestlepalooza event.",
+      "description": "WWE Raw is trending following recent matches and fan reactions to a botch involving a member of the 946 stable.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.h4jm9KanDv1LiT3iJmGITwHaEK?r=0&pid=Api",
@@ -580,23 +660,69 @@
       "started_trending": "2026-12-08T02:23:37Z",
       "first_seen": "2026-12-08T02:23:37Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "scottie-barnes",
+      "rank": 17,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-12-08T05:23:32Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-08T06:23:31Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-08T07:23:37Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-08T08:23:33Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-08T09:23:43Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 17
+        }
+      ],
+      "rank_change": -10,
+      "is_new": false,
+      "topic": "Scottie Barnes",
+      "description": "Toronto Raptors player Scottie Barnes is trending after scoring a career-high 54 points, tying the franchise record in a recent win.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIF.HVhhx1mEuLCuBvEXCsyEIg?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-08T02:23:37Z",
+      "first_seen": "2026-12-08T02:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "dak-prescott",
-      "rank": 15,
+      "rank": 18,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
-        {
-          "t": "2026-12-08T04:23:32Z",
-          "r": 5
-        },
         {
           "t": "2026-12-08T05:23:32Z",
           "r": 5
@@ -616,12 +742,16 @@
         {
           "t": "2026-12-08T09:23:43Z",
           "r": 15
+        },
+        {
+          "t": "2026-12-08T10:23:48Z",
+          "r": 18
         }
       ],
-      "rank_change": -10,
+      "rank_change": -13,
       "is_new": false,
       "topic": "Dak Prescott",
-      "description": "Dallas Cowboys quarterback Dak Prescott is drawing attention and expressing frustration following a difficult 2026 season and a tough loss to Seattle.",
+      "description": "Dallas Cowboys quarterback Dak Prescott is facing criticism and expressing frustration following the team's recent loss to the Seattle Seahawks.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.TnGmElThlZJG_Cc1gAjFAwHaFw&pid=15.1",
@@ -630,90 +760,10 @@
       "started_trending": "2026-12-08T03:23:34Z",
       "first_seen": "2026-12-08T03:23:34Z",
       "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "schotty",
-      "rank": 16,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
-      "rank_history": [
-        {
-          "t": "2026-12-08T04:23:32Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-08T05:23:32Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-08T06:23:31Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-08T07:23:37Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-08T08:23:33Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-08T09:23:43Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -10,
-      "is_new": false,
-      "topic": "Schotty",
-      "description": "Dallas Cowboys coach Brian Schottenheimer is trending after owner Jerry Jones confirmed he will not be fired following the latest team loss.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.oUruiWRqIz7Bcg9mh1R6Yg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T03:23:34Z",
-      "first_seen": "2026-12-08T03:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "age-of-ultron",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-08T09:23:43Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Age of Ultron",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-08T09:23:43Z",
-      "first_seen": "2026-12-08T09:23:43Z",
-      "published": null,
-      "last_seen": "2026-12-08T09:23:43Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-08T10:23:48Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     }
