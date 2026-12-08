@@ -1,25 +1,29 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-08T02:26:13Z",
+  "updated": "2026-12-08T03:25:32Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 20,
   "items": [
     {
       "id": "cowboys",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-08T02:23:37Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Cowboys",
       "description": "The Dallas Cowboys are trending as they prepare for their Monday Night Football matchup against the Seattle Seahawks, releasing their Week 13 inactives.",
       "description_source": "gemini",
@@ -30,7 +34,7 @@
       "started_trending": "2026-12-08T02:23:37Z",
       "first_seen": "2026-12-08T02:23:37Z",
       "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
+      "last_seen": "2026-12-08T03:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -40,16 +44,20 @@
     {
       "id": "wweraw",
       "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-08T02:23:37Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 2
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "#WWERaw",
       "description": "WWE Raw is trending as social media discusses the latest episode featuring Roman Reigns, Stephanie Vaquer, Bayley, and final match announcements before Wrestlepalooza.",
       "description_source": "gemini",
@@ -60,7 +68,7 @@
       "started_trending": "2026-12-08T02:23:37Z",
       "first_seen": "2026-12-08T02:23:37Z",
       "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
+      "last_seen": "2026-12-08T03:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -80,6 +88,10 @@
         {
           "t": "2026-12-08T02:23:37Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 3
         }
       ],
       "rank_change": 3,
@@ -94,16 +106,80 @@
       "started_trending": "2026-12-08T01:23:33Z",
       "first_seen": "2026-12-08T01:23:33Z",
       "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "scottie-barnes",
+      "rank": 4,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
+      "rank_history": [
+        {
+          "t": "2026-12-08T02:23:37Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 4
+        }
+      ],
+      "rank_change": 9,
+      "is_new": false,
+      "topic": "Scottie Barnes",
+      "description": "Toronto Raptors player Scottie Barnes is trending after putting up 31 points in the first half of a game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIF.HVhhx1mEuLCuBvEXCsyEIg?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-08T02:23:37Z",
+      "first_seen": "2026-12-08T02:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jerry-jones",
+      "rank": 5,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 5
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Jerry Jones",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-08T03:23:34Z",
+      "first_seen": "2026-12-08T03:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "dalvssea",
-      "rank": 4,
+      "rank": 6,
       "previous_rank": 10,
       "rank_4h_ago": 10,
       "rank_history": [
@@ -114,9 +190,13 @@
         {
           "t": "2026-12-08T02:23:37Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 6
         }
       ],
-      "rank_change": 6,
+      "rank_change": 4,
       "is_new": false,
       "topic": "#DALvsSEA",
       "description": "The matchup between the Dallas Cowboys and Seattle Seahawks is trending on social media as fans watch live scoring, quick touchdowns, and highlights on Monday Night Football.",
@@ -128,16 +208,76 @@
       "started_trending": "2026-12-08T01:23:33Z",
       "first_seen": "2026-12-08T01:23:33Z",
       "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "steph",
+      "rank": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 7
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Steph",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-08T03:23:34Z",
+      "first_seen": "2026-12-08T03:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "schotty",
+      "rank": 8,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 8
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Schotty",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-08T03:23:34Z",
+      "first_seen": "2026-12-08T03:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "grubb",
-      "rank": 5,
+      "rank": 9,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -152,9 +292,13 @@
         {
           "t": "2026-12-08T02:23:37Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 9
         }
       ],
-      "rank_change": -4,
+      "rank_change": -8,
       "is_new": false,
       "topic": "Grubb",
       "description": "Ryan Grubb is trending after reports surface that the University of Alabama has fired its offensive coordinator following two seasons with the program.",
@@ -166,7 +310,7 @@
       "started_trending": "2026-12-08T00:23:37Z",
       "first_seen": "2026-12-08T00:23:37Z",
       "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
+      "last_seen": "2026-12-08T03:23:34Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -174,18 +318,120 @@
       "extra": {}
     },
     {
-      "id": "hali",
-      "rank": 6,
+      "id": "aj-barner",
+      "rank": 10,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-08T02:23:37Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 10
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
+      "topic": "AJ Barner",
+      "description": "Seattle Seahawks tight end AJ Barner is trending after scoring a rushing touchdown under center during the Monday Night Football game against the Cowboys.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.ccyybahdCu8u7mqBx1KDNwHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-08T02:23:37Z",
+      "first_seen": "2026-12-08T02:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ceedee",
+      "rank": 11,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 6
+          "t": "2026-12-08T03:23:34Z",
+          "r": 11
         }
       ],
       "rank_change": null,
       "is_new": true,
+      "topic": "Ceedee",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-08T03:23:34Z",
+      "first_seen": "2026-12-08T03:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "seattle",
+      "rank": 12,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
+      "rank_history": [
+        {
+          "t": "2026-12-08T02:23:37Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "Seattle",
+      "description": "Seattle is trending as sports fans discuss the Monday Night Football matchup between the Cowboys and Seahawks and its impact on playoff chances.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.B2nBa0ImybOLhF9PcV1egAHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-08T02:23:37Z",
+      "first_seen": "2026-12-08T02:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "hali",
+      "rank": 13,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-08T02:23:37Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 13
+        }
+      ],
+      "rank_change": -7,
+      "is_new": false,
       "topic": "Hali",
       "description": "Tyrese Haliburton is trending on social media as news reports confirm his return to the starting lineup for the Indiana Pacers.",
       "description_source": "gemini",
@@ -196,7 +442,7 @@
       "started_trending": "2026-12-08T02:23:37Z",
       "first_seen": "2026-12-08T02:23:37Z",
       "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
+      "last_seen": "2026-12-08T03:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -204,42 +450,166 @@
       "extra": {}
     },
     {
-      "id": "ceedee-lamb",
-      "rank": 7,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
+      "id": "brian-schottenheimer",
+      "rank": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-08T01:23:33Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 7
+          "t": "2026-12-08T03:23:34Z",
+          "r": 14
         }
       ],
-      "rank_change": -4,
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Brian Schottenheimer",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-08T03:23:34Z",
+      "first_seen": "2026-12-08T03:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "dak-prescott",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Dak Prescott",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-08T03:23:34Z",
+      "first_seen": "2026-12-08T03:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "njdevils",
+      "rank": 16,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
+      "rank_history": [
+        {
+          "t": "2026-12-08T02:23:37Z",
+          "r": 17
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 16
+        }
+      ],
+      "rank_change": 1,
       "is_new": false,
-      "topic": "CeeDee Lamb",
-      "description": "Dallas Cowboys wide receiver CeeDee Lamb is trending after scoring an early touchdown against the Seattle Seahawks on Monday Night Football.",
+      "topic": "#NJDevils",
+      "description": "The New Jersey Devils are trending following a Metropolitan Division matchup against the New York Rangers marked by injuries and line combinations.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.alhvmTYZghTTl6v26PgM0Q&pid=15.1",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.KCKU58eMUriaW3otTXERBAHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-08T01:23:33Z",
-      "first_seen": "2026-12-08T01:23:33Z",
+      "started_trending": "2026-12-08T02:23:37Z",
+      "first_seen": "2026-12-08T02:23:37Z",
       "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "pacers",
+      "rank": 17,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-08T02:23:37Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 17
+        }
+      ],
+      "rank_change": -5,
+      "is_new": false,
+      "topic": "Pacers",
+      "description": "The Indiana Pacers are trending after securing a dominant 132-106 victory over the Miami Heat.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.arelX6Q8IdgCPhSgpRP9TQHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-08T02:23:37Z",
+      "first_seen": "2026-12-08T02:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "christian-parker",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Christian Parker",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-08T03:23:34Z",
+      "first_seen": "2026-12-08T03:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-08T03:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "iubb",
-      "rank": 8,
+      "rank": 19,
       "previous_rank": 8,
       "rank_4h_ago": 8,
       "rank_history": [
@@ -250,9 +620,13 @@
         {
           "t": "2026-12-08T02:23:37Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-08T03:23:34Z",
+          "r": 19
         }
       ],
-      "rank_change": 0,
+      "rank_change": -11,
       "is_new": false,
       "topic": "#iubb",
       "description": "The Indiana University men's basketball team is trending after landing at No. 15 in the initial NCAA NET rankings.",
@@ -264,255 +638,7 @@
       "started_trending": "2026-12-08T01:23:33Z",
       "first_seen": "2026-12-08T01:23:33Z",
       "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "aj-barner",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 9
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "AJ Barner",
-      "description": "Seattle Seahawks tight end AJ Barner is trending after scoring a rushing touchdown under center during the Monday Night Football game against the Cowboys.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.ccyybahdCu8u7mqBx1KDNwHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "rashan-gary",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Rashan Gary",
-      "description": "Rashan Gary and the Green Bay Packers are trending following their season-saving road win over the New Orleans Saints.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.xOFwkb3whQXDclzrFzpTzg?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "jobe",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Jobe",
-      "description": "Jobe Bellingham is trending on social media amid transfer speculation linking the young English football star to clubs like Manchester United, Liverpool, and Borussia Dortmund.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.wy-qddrmusdiPpM-IBYslQHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "pacers",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Pacers",
-      "description": "The Indiana Pacers are trending after securing a dominant 132-106 victory over the Miami Heat.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.arelX6Q8IdgCPhSgpRP9TQHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "scottie-barnes",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Scottie Barnes",
-      "description": "Toronto Raptors player Scottie Barnes is trending after putting up 31 points in the first half of a game.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.HVhhx1mEuLCuBvEXCsyEIg?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ethan-page",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Ethan Page",
-      "description": "Ethan Page is trending following a title contract signing segment with Chad Gable on WWE Raw ahead of Wrestlepalooza.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.vrf0UVEO2NoOQGQzX64m1gHaFc?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "seattle",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Seattle",
-      "description": "Seattle is trending as sports fans discuss the Monday Night Football matchup between the Cowboys and Seahawks and its impact on playoff chances.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.B2nBa0ImybOLhF9PcV1egAHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "rempe",
-      "rank": 16,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-08T00:23:37Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-08T01:23:33Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "Rempe",
-      "description": "Matt Rempe is trending on social media after a collision resulted in an injury to New Jersey Devils center Cody Glass.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.1zotxLLZlrLEruO82q_55AHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T00:23:37Z",
-      "first_seen": "2026-12-08T00:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
+      "last_seen": "2026-12-08T03:23:34Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -520,89 +646,29 @@
       "extra": {}
     },
     {
-      "id": "njdevils",
-      "rank": 17,
+      "id": "charbonnet",
+      "rank": 20,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 17
+          "t": "2026-12-08T03:23:34Z",
+          "r": 20
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "#NJDevils",
-      "description": "The New Jersey Devils are trending following a Metropolitan Division matchup against the New York Rangers marked by injuries and line combinations.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.KCKU58eMUriaW3otTXERBAHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "lyra",
-      "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 18
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Lyra",
-      "description": "Lyra Valkyria is trending following her match against Sol Ruca on the latest episode of WWE Raw.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.SF0_8MVRFc3kExbSYPA4XQHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "dragon-lee",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-08T02:23:37Z",
-          "r": 19
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Dragon Lee",
+      "topic": "Charbonnet",
       "description": "",
-      "description_source": "no_info",
+      "description_source": "",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-08T02:23:37Z",
-      "first_seen": "2026-12-08T02:23:37Z",
+      "started_trending": "2026-12-08T03:23:34Z",
+      "first_seen": "2026-12-08T03:23:34Z",
       "published": null,
-      "last_seen": "2026-12-08T02:23:37Z",
+      "last_seen": "2026-12-08T03:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
