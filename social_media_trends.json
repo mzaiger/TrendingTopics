@@ -1,51 +1,47 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-09T15:26:29Z",
+  "updated": "2026-12-09T16:25:39Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 17,
   "items": [
     {
-      "id": "sonicmovie4",
+      "id": "sonic-4",
       "rank": 1,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-09T15:23:37Z",
+          "t": "2026-12-09T16:23:36Z",
           "r": 1
         }
       ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "#SonicMovie4",
-      "description": "Social media is buzzing as the first trailer for Sonic the Hedgehog 4 drops, teasing time-travel adventures and a Robotnik poster.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Sonic 4",
+      "description": "The first official trailer for 'Sonic the Hedgehog 4' is trending after revealing time-travel elements, Metal Sonic, and Amy Rose voiced by Kristen Bell.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.u3-J7hcaHsu6fO17KPvukgHaLH&pid=15.1",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.6x0Q1GXWDiwVYH1uLKuEQQHaJR&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
+      "started_trending": "2026-12-09T16:23:36Z",
+      "first_seen": "2026-12-09T16:23:36Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "good-wednesday",
       "rank": 2,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-09T11:23:49Z",
@@ -66,9 +62,13 @@
         {
           "t": "2026-12-09T15:23:37Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-09T16:23:36Z",
+          "r": 2
         }
       ],
-      "rank_change": 1,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Good Wednesday",
       "description": "",
@@ -80,37 +80,41 @@
       "started_trending": "2026-12-09T11:23:49Z",
       "first_seen": "2026-12-09T11:23:49Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "sir-lancelot",
+      "id": "fomc",
       "rank": 3,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
       "rank_history": [
         {
           "t": "2026-12-09T15:23:37Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-09T16:23:36Z",
           "r": 3
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "SIR LANCELOT",
-      "description": "",
-      "description_source": "no_info",
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "FOMC",
+      "description": "Stock markets and investors are closely tracking the Federal Reserve's FOMC decision on interest rates, causing shifts in futures and gold prices.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.6GWUKBmKsACTyvpvUJU0wAHaD3&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-09T15:23:37Z",
       "first_seen": "2026-12-09T15:23:37Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
+      "last_seen": "2026-12-09T16:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -118,10 +122,48 @@
       "extra": {}
     },
     {
-      "id": "hump-day",
+      "id": "tax-the-rich",
       "rank": 4,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-12-09T14:23:36Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-09T16:23:36Z",
+          "r": 4
+        }
+      ],
+      "rank_change": 6,
+      "is_new": false,
+      "topic": "Tax the Rich",
+      "description": "Mayor Zohran Mamdani's 'Tax the Rich' rally and legislative proposal are drawing heavy media attention and public debate over cutting costs in New York.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.GzjnAFmUgyXN7oSF1v2QtAHaHa&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T14:23:36Z",
+      "first_seen": "2026-12-09T14:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "hump-day",
+      "rank": 5,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-09T11:23:49Z",
@@ -142,9 +184,13 @@
         {
           "t": "2026-12-09T15:23:37Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-09T16:23:36Z",
+          "r": 5
         }
       ],
-      "rank_change": 10,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Hump Day",
       "description": "",
@@ -156,37 +202,37 @@
       "started_trending": "2026-12-09T11:23:49Z",
       "first_seen": "2026-12-09T11:23:49Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "metal-overlord",
-      "rank": 5,
+      "id": "shadow",
+      "rank": 6,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-09T15:23:37Z",
-          "r": 5
+          "t": "2026-12-09T16:23:36Z",
+          "r": 6
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Metal Overlord",
-      "description": "Social media is reacting to the first trailer for Sonic the Hedgehog 4, featuring a Metal Sonic army, Jim Carrey's return, and Kristen Bell as Amy Rose.",
-      "description_source": "gemini",
+      "topic": "Shadow",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.6nVJccBGB1d8GiuGat5vzQHaHa&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T15:23:37Z",
-      "first_seen": "2026-12-09T15:23:37Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-09T16:23:36Z",
+      "first_seen": "2026-12-09T16:23:36Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
+      "last_seen": "2026-12-09T16:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -194,63 +240,33 @@
       "extra": {}
     },
     {
-      "id": "tax-the-rich",
-      "rank": 6,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
+      "id": "sir-lancelot",
+      "rank": 7,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
       "rank_history": [
         {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 10
+          "t": "2026-12-09T15:23:37Z",
+          "r": 3
         },
         {
-          "t": "2026-12-09T15:23:37Z",
-          "r": 6
-        }
-      ],
-      "rank_change": 4,
-      "is_new": false,
-      "topic": "Tax the Rich",
-      "description": "Social media is discussing Mayor Zohran Mamdani's 'Tax the Rich' proposal and rally in New York City to cut costs.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.GzjnAFmUgyXN7oSF1v2QtAHaHa&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "fomc",
-      "rank": 7,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T15:23:37Z",
+          "t": "2026-12-09T16:23:36Z",
           "r": 7
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "FOMC",
-      "description": "Social media users are discussing the upcoming FOMC interest rate decision and its impact on the stock market and gold prices.",
-      "description_source": "gemini",
+      "rank_change": -4,
+      "is_new": false,
+      "topic": "Sir Lancelot",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.6GWUKBmKsACTyvpvUJU0wAHaD3&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-09T15:23:37Z",
       "first_seen": "2026-12-09T15:23:37Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
+      "last_seen": "2026-12-09T16:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -278,6 +294,10 @@
         {
           "t": "2026-12-09T15:23:37Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-09T16:23:36Z",
+          "r": 8
         }
       ],
       "rank_change": -5,
@@ -292,71 +312,37 @@
       "started_trending": "2026-12-09T12:23:34Z",
       "first_seen": "2026-12-09T12:23:34Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "extreme-gear",
+      "id": "silver",
       "rank": 9,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
-      "rank_history": [
-        {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-09T15:23:37Z",
-          "r": 9
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "EXTREME GEAR",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "la-mansi-n-vip-2",
-      "rank": 10,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-09T15:23:37Z",
-          "r": 10
+          "t": "2026-12-09T16:23:36Z",
+          "r": 9
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "La Mansión VIP 2",
-      "description": "",
-      "description_source": "no_info",
+      "topic": "Silver",
+      "description": "Silver prices are trending downward on social media as investors await guidance and interest rate decisions from the Federal Reserve.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-09T15:23:37Z",
-      "first_seen": "2026-12-09T15:23:37Z",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.U0n8_xVncSwE0s64nLILugHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T16:23:36Z",
+      "first_seen": "2026-12-09T16:23:36Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
+      "last_seen": "2026-12-09T16:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -365,7 +351,7 @@
     },
     {
       "id": "ndaa",
-      "rank": 11,
+      "rank": 10,
       "previous_rank": 18,
       "rank_4h_ago": 18,
       "rank_history": [
@@ -384,12 +370,16 @@
         {
           "t": "2026-12-09T15:23:37Z",
           "r": 11
+        },
+        {
+          "t": "2026-12-09T16:23:36Z",
+          "r": 10
         }
       ],
-      "rank_change": 7,
+      "rank_change": 8,
       "is_new": false,
       "topic": "NDAA",
-      "description": "Social media is following the House and Senate releases of rival defense policy bills under the NDAA as a government shutdown deadline approaches.",
+      "description": "Lawmakers are discussing the National Defense Authorization Act (NDAA) as the House and Senate release dueling defense policy bills with a looming government shutdown deadline.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.qfEgVU91HV2ipUnjg5A1RQHaHa&pid=15.1",
@@ -398,37 +388,139 @@
       "started_trending": "2026-12-09T12:23:34Z",
       "first_seen": "2026-12-09T12:23:34Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "amy-rose",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "la-mansi-n-vip-2",
+      "rank": 11,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
           "t": "2026-12-09T15:23:37Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-09T16:23:36Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
+      "topic": "La Mansión VIP 2",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-09T15:23:37Z",
+      "first_seen": "2026-12-09T15:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "metal-overlord",
+      "rank": 12,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-09T16:23:36Z",
           "r": 12
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "amy rose",
-      "description": "Social media is reacting to the new Sonic the Hedgehog 4 trailer, which introduces Amy Rose and time-traveling elements.",
+      "rank_change": -7,
+      "is_new": false,
+      "topic": "Metal Overlord",
+      "description": "Fans are buzzing on social media following the release of the first 'Sonic the Hedgehog 4' trailer, which features a Metal Sonic army and Jim Carrey's return.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.P3iQ0DIlcYFinTwUcClSYQ&pid=15.1",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.6nVJccBGB1d8GiuGat5vzQHaHa&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-09T15:23:37Z",
       "first_seen": "2026-12-09T15:23:37Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "the-fed",
+      "rank": 13,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
+      "rank_history": [
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-09T16:23:36Z",
+          "r": 13
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "The Fed",
+      "description": "The Federal Reserve is trending as it prepares to announce an interest rate decision amid intense political pressure from President Trump and his aides pushing for cuts.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.sNu2Ntzrug6JOW7VHWwbvwHaEo&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T15:23:37Z",
+      "first_seen": "2026-12-09T15:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "el-palacio-de-hierro",
+      "rank": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T16:23:36Z",
+          "r": 14
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "El Palacio de Hierro",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-09T16:23:36Z",
+      "first_seen": "2026-12-09T16:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-09T16:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -437,7 +529,7 @@
     },
     {
       "id": "rip-tyler",
-      "rank": 13,
+      "rank": 15,
       "previous_rank": 15,
       "rank_4h_ago": 15,
       "rank_history": [
@@ -448,9 +540,13 @@
         {
           "t": "2026-12-09T15:23:37Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-09T16:23:36Z",
+          "r": 15
         }
       ],
-      "rank_change": 2,
+      "rank_change": 0,
       "is_new": false,
       "topic": "RIP Tyler",
       "description": "",
@@ -462,101 +558,37 @@
       "started_trending": "2026-12-09T14:23:36Z",
       "first_seen": "2026-12-09T14:23:36Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "sugaxloopswitch",
-      "rank": 14,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-09T15:23:37Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "#SUGAxLoopSwitch",
-      "description": "Fans on social media are talking about the limited-edition SUGA x Loop Switch earplugs released by BTS member Suga ahead of his world tour.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.lg60pAna4diX8B8eqc/DeA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "kristen-bell",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T15:23:37Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Kristen Bell",
-      "description": "Social media users are buzzing about Kristen Bell joining the cast of Sonic the Hedgehog 4 as Amy Rose in a new time-traveling adventure.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.f8hlEpqx9wtS4ZHq4B46YwHaLH&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T15:23:37Z",
-      "first_seen": "2026-12-09T15:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "the-fed",
+      "id": "post-malone",
       "rank": 16,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-09T15:23:37Z",
+          "t": "2026-12-09T16:23:36Z",
           "r": 16
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "The Fed",
-      "description": "Social media is discussing the Federal Reserve's expected interest rate decision as political pressure mounts from Washington.",
+      "topic": "Post Malone",
+      "description": "Post Malone is trending on social media following the official announcement of his collaboration and upcoming skins in Fortnite, alongside tour updates.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.sNu2Ntzrug6JOW7VHWwbvwHaEo&pid=15.1",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.qzpfsJjA3vxAxMb8W28eJAHaE8&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-09T15:23:37Z",
-      "first_seen": "2026-12-09T15:23:37Z",
+      "started_trending": "2026-12-09T16:23:36Z",
+      "first_seen": "2026-12-09T16:23:36Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
+      "last_seen": "2026-12-09T16:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -564,40 +596,32 @@
       "extra": {}
     },
     {
-      "id": "love-of-siam-premiere-night",
+      "id": "shadamy",
       "rank": 17,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-09T13:23:37Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-09T15:23:37Z",
+          "t": "2026-12-09T16:23:36Z",
           "r": 17
         }
       ],
-      "rank_change": -11,
-      "is_new": false,
-      "topic": "LOVE OF SIAM PREMIERE NIGHT",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Shadamy",
       "description": "",
       "description_source": "",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-09T13:23:37Z",
-      "first_seen": "2026-12-09T13:23:37Z",
+      "started_trending": "2026-12-09T16:23:36Z",
+      "first_seen": "2026-12-09T16:23:36Z",
       "published": null,
-      "last_seen": "2026-12-09T15:23:37Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-09T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
