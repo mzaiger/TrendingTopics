@@ -1,15 +1,49 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-09T14:28:26Z",
+  "updated": "2026-12-09T15:26:29Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 16,
+  "count": 17,
   "items": [
     {
-      "id": "good-wednesday",
+      "id": "sonicmovie4",
       "rank": 1,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-12-09T14:23:36Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "#SonicMovie4",
+      "description": "Social media is buzzing as the first trailer for Sonic the Hedgehog 4 drops, teasing time-travel adventures and a Robotnik poster.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.u3-J7hcaHsu6fO17KPvukgHaLH&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T14:23:36Z",
+      "first_seen": "2026-12-09T14:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "good-wednesday",
+      "rank": 2,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -28,30 +62,64 @@
         {
           "t": "2026-12-09T14:23:36Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 2
         }
       ],
-      "rank_change": 2,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Good Wednesday",
-      "description": "Social media users are discussing the weather forecast for Wednesday, which varies significantly across the United States from sunny and dry to cool and cloudy conditions.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.30cXYflUSUNrMjmuPtjBMg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-09T11:23:49Z",
       "first_seen": "2026-12-09T11:23:49Z",
       "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "sir-lancelot",
+      "rank": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 3
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "SIR LANCELOT",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-09T15:23:37Z",
+      "first_seen": "2026-12-09T15:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "hump-day",
-      "rank": 2,
+      "rank": 4,
       "previous_rank": 14,
       "rank_4h_ago": 14,
       "rank_history": [
@@ -70,13 +138,17 @@
         {
           "t": "2026-12-09T14:23:36Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 4
         }
       ],
-      "rank_change": 12,
+      "rank_change": 10,
       "is_new": false,
       "topic": "Hump Day",
-      "description": "Social media users are referencing Hump Day as a common term for Wednesday, often in the context of local weather reports and daily activity guides.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -84,37 +156,37 @@
       "started_trending": "2026-12-09T11:23:49Z",
       "first_seen": "2026-12-09T11:23:49Z",
       "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "sonicmovie4",
-      "rank": 3,
+      "id": "metal-overlord",
+      "rank": 5,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 3
+          "t": "2026-12-09T15:23:37Z",
+          "r": 5
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "#SonicMovie4",
-      "description": "The first trailer for the upcoming film Sonic the Hedgehog 4 is trending on social media ahead of its scheduled release.",
+      "topic": "Metal Overlord",
+      "description": "Social media is reacting to the first trailer for Sonic the Hedgehog 4, featuring a Metal Sonic army, Jim Carrey's return, and Kristen Bell as Amy Rose.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.u3-J7hcaHsu6fO17KPvukgHaLH&pid=15.1",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.6nVJccBGB1d8GiuGat5vzQHaHa&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
+      "started_trending": "2026-12-09T15:23:37Z",
+      "first_seen": "2026-12-09T15:23:37Z",
       "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
+      "last_seen": "2026-12-09T15:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -122,29 +194,63 @@
       "extra": {}
     },
     {
-      "id": "metal-sonic-kai",
-      "rank": 4,
+      "id": "tax-the-rich",
+      "rank": 6,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-12-09T14:23:36Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "Tax the Rich",
+      "description": "Social media is discussing Mayor Zohran Mamdani's 'Tax the Rich' proposal and rally in New York City to cut costs.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.GzjnAFmUgyXN7oSF1v2QtAHaHa&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T14:23:36Z",
+      "first_seen": "2026-12-09T14:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "fomc",
+      "rank": 7,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 4
+          "t": "2026-12-09T15:23:37Z",
+          "r": 7
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Metal Sonic Kai",
-      "description": "",
-      "description_source": "",
+      "topic": "FOMC",
+      "description": "Social media users are discussing the upcoming FOMC interest rate decision and its impact on the stock market and gold prices.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.6GWUKBmKsACTyvpvUJU0wAHaD3&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T15:23:37Z",
+      "first_seen": "2026-12-09T15:23:37Z",
       "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
+      "last_seen": "2026-12-09T15:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -153,7 +259,7 @@
     },
     {
       "id": "happy-hump",
-      "rank": 5,
+      "rank": 8,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -168,13 +274,17 @@
         {
           "t": "2026-12-09T14:23:36Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 8
         }
       ],
-      "rank_change": -2,
+      "rank_change": -5,
       "is_new": false,
       "topic": "Happy Hump",
-      "description": "The phrase is trending on social media as users share Wednesday-related content, including local event guides, weather updates, and new video game releases.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -182,29 +292,33 @@
       "started_trending": "2026-12-09T12:23:34Z",
       "first_seen": "2026-12-09T12:23:34Z",
       "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "extreme-gear",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 9,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
           "t": "2026-12-09T14:23:36Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 9
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -3,
+      "is_new": false,
       "topic": "EXTREME GEAR",
-      "description": "The term is trending as social media users discuss various industry updates, including concerns over US chip curbs and trends in outdoor apparel.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -212,229 +326,37 @@
       "started_trending": "2026-12-09T14:23:36Z",
       "first_seen": "2026-12-09T14:23:36Z",
       "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "sonic-riders",
-      "rank": 7,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 7
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "SONIC RIDERS",
-      "description": "The topic is trending on social media following the release of the first trailer for the new film Sonic the Hedgehog 4.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.6x0Q1GXWDiwVYH1uLKuEQQHaJR&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "google-quantum-ai",
-      "rank": 8,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 8
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Google Quantum AI",
-      "description": "Google Quantum AI is trending after reportedly announcing a deal to place a quantum computer at MIT's new Quantum Systems Laboratory for shared research.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.e-xEQZk3JUJN7gY_fZaTxQHaJy&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "sonic-4",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 9
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Sonic 4",
-      "description": "The release of the first trailer for Sonic the Hedgehog 4, featuring Amy Rose and a new threat, has generated significant buzz on social media.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.6oLCw97bHCvqA3kuNXvfQQHaLH&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tax-the-rich",
+      "id": "la-mansi-n-vip-2",
       "rank": 10,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-09T14:23:36Z",
+          "t": "2026-12-09T15:23:37Z",
           "r": 10
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Tax the Rich",
-      "description": "New York City Mayor Zohran Mamdani is trending on social media after unveiling a new proposal to tax the rich to help cut costs for residents.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.GzjnAFmUgyXN7oSF1v2QtAHaHa&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "sugaxloopswitch",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#SUGAxLoopSwitch",
-      "description": "BTS member SUGA is trending on social media following the announcement of a limited-edition collaboration with Loop Earplugs.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.lg60pAna4diX8B8eqc/DeA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "injustice-3",
-      "rank": 12,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
-      "rank_history": [
-        {
-          "t": "2026-12-09T12:23:34Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-09T13:23:37Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 12
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Injustice 3",
-      "description": "The video game Injustice 3 is trending on social media after screenshots and key art reportedly leaked ahead of The Game Awards.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.H0Ul17BbJ4XLUcEGoXfWSQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T12:23:34Z",
-      "first_seen": "2026-12-09T12:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "love-of-siam-premiere-night",
-      "rank": 13,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
-      "rank_history": [
-        {
-          "t": "2026-12-09T13:23:37Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-09T14:23:36Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "LOVE OF SIAM PREMIERE NIGHT",
+      "topic": "La Mansión VIP 2",
       "description": "",
-      "description_source": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-09T13:23:37Z",
-      "first_seen": "2026-12-09T13:23:37Z",
+      "started_trending": "2026-12-09T15:23:37Z",
+      "first_seen": "2026-12-09T15:23:37Z",
       "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
+      "last_seen": "2026-12-09T15:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -443,7 +365,7 @@
     },
     {
       "id": "ndaa",
-      "rank": 14,
+      "rank": 11,
       "previous_rank": 18,
       "rank_4h_ago": 18,
       "rank_history": [
@@ -458,12 +380,16 @@
         {
           "t": "2026-12-09T14:23:36Z",
           "r": 14
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 11
         }
       ],
-      "rank_change": 4,
+      "rank_change": 7,
       "is_new": false,
       "topic": "NDAA",
-      "description": "The House Armed Services Committee has released the text for the fiscal year 2027 National Defense Authorization Act, a $1.1 trillion defense policy bill.",
+      "description": "Social media is following the House and Senate releases of rival defense policy bills under the NDAA as a government shutdown deadline approaches.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.qfEgVU91HV2ipUnjg5A1RQHaHa&pid=15.1",
@@ -472,37 +398,135 @@
       "started_trending": "2026-12-09T12:23:34Z",
       "first_seen": "2026-12-09T12:23:34Z",
       "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "amy-rose",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "amy rose",
+      "description": "Social media is reacting to the new Sonic the Hedgehog 4 trailer, which introduces Amy Rose and time-traveling elements.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.P3iQ0DIlcYFinTwUcClSYQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T15:23:37Z",
+      "first_seen": "2026-12-09T15:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "rip-tyler",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 13,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
       "rank_history": [
         {
           "t": "2026-12-09T14:23:36Z",
           "r": 15
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 13
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 2,
+      "is_new": false,
       "topic": "RIP Tyler",
-      "description": "The topic is trending on social media as fans praise hockey player Tyler Toffoli for his performance in a recent game against the Kraken.",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-09T14:23:36Z",
+      "first_seen": "2026-12-09T14:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "sugaxloopswitch",
+      "rank": 14,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-09T14:23:36Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 14
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "#SUGAxLoopSwitch",
+      "description": "Fans on social media are talking about the limited-edition SUGA x Loop Switch earplugs released by BTS member Suga ahead of his world tour.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.VKYaaw5gN_znVf67WdTC8AHaJQ&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.lg60pAna4diX8B8eqc/DeA&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-09T14:23:36Z",
       "first_seen": "2026-12-09T14:23:36Z",
       "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kristen-bell",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Kristen Bell",
+      "description": "Social media users are buzzing about Kristen Bell joining the cast of Sonic the Hedgehog 4 as Amy Rose in a new time-traveling adventure.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.f8hlEpqx9wtS4ZHq4B46YwHaLH&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T15:23:37Z",
+      "first_seen": "2026-12-09T15:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T15:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -510,32 +534,70 @@
       "extra": {}
     },
     {
-      "id": "black-knight",
+      "id": "the-fed",
       "rank": 16,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-09T14:23:36Z",
+          "t": "2026-12-09T15:23:37Z",
           "r": 16
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Black Knight",
-      "description": "Social media is mourning the death of comic book legend Frank Miller, known for his influential work on The Dark Knight Returns.",
+      "topic": "The Fed",
+      "description": "Social media is discussing the Federal Reserve's expected interest rate decision as political pressure mounts from Washington.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.3Wj3DyUEKiE0DRBGk/HILQ&pid=15.1",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.sNu2Ntzrug6JOW7VHWwbvwHaEo&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-09T14:23:36Z",
-      "first_seen": "2026-12-09T14:23:36Z",
+      "started_trending": "2026-12-09T15:23:37Z",
+      "first_seen": "2026-12-09T15:23:37Z",
       "published": null,
-      "last_seen": "2026-12-09T14:23:36Z",
+      "last_seen": "2026-12-09T15:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "love-of-siam-premiere-night",
+      "rank": 17,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-09T13:23:37Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-09T14:23:36Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-09T15:23:37Z",
+          "r": 17
+        }
+      ],
+      "rank_change": -11,
+      "is_new": false,
+      "topic": "LOVE OF SIAM PREMIERE NIGHT",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-09T13:23:37Z",
+      "first_seen": "2026-12-09T13:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T15:23:37Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     }
