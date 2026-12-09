@@ -1,27 +1,31 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-09T20:25:30Z",
+  "updated": "2026-12-09T21:26:05Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 20,
   "items": [
     {
       "id": "arsenal",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-09T20:23:43Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Arsenal",
-      "description": "Arsenal is trending as they prepare to face Real Madrid in a challenging away match in the Champions League.",
+      "description": "Arsenal is trending as they face Real Madrid in a challenging away match in the Champions League.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.m8NI_h8FAOPdCJ167F1GtAHaFc?r=0&pid=Api",
@@ -30,37 +34,7 @@
       "started_trending": "2026-12-09T20:23:43Z",
       "first_seen": "2026-12-09T20:23:43Z",
       "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mbappe",
-      "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T20:23:43Z",
-          "r": 2
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Mbappe",
-      "description": "Kylian Mbappe is trending amid discussion over whether he will be fit and start for Real Madrid in their Champions League match against Arsenal.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.svuoXRBJhKWMUrIrIMWIUQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T20:23:43Z",
-      "first_seen": "2026-12-09T20:23:43Z",
-      "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
+      "last_seen": "2026-12-09T21:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -69,19 +43,23 @@
     },
     {
       "id": "konsa",
-      "rank": 3,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 2,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
       "rank_history": [
         {
           "t": "2026-12-09T20:23:43Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 2
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "Konsa",
-      "description": "Ezri Konsa is trending amid discussions regarding his battle with William Saliba for a starting place at Arsenal and past referee decisions.",
+      "description": "Ezri Konsa is trending following an Arsenal vs Real Madrid match where Kylian Mbappe scored against him.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIF.exup613QmOmL3k2kAicTNQ?r=0&pid=Api",
@@ -90,7 +68,41 @@
       "started_trending": "2026-12-09T20:23:43Z",
       "first_seen": "2026-12-09T20:23:43Z",
       "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mbappe",
+      "rank": 3,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
+      "rank_history": [
+        {
+          "t": "2026-12-09T20:23:43Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 3
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
+      "topic": "Mbappe",
+      "description": "Kylian Mbappe is trending after a hot start for Real Madrid against Arsenal in the Champions League.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.svuoXRBJhKWMUrIrIMWIUQ?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T20:23:43Z",
+      "first_seen": "2026-12-09T20:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -103,10 +115,6 @@
       "previous_rank": 13,
       "rank_4h_ago": 13,
       "rank_history": [
-        {
-          "t": "2026-12-09T15:23:37Z",
-          "r": 16
-        },
         {
           "t": "2026-12-09T16:23:36Z",
           "r": 13
@@ -126,12 +134,16 @@
         {
           "t": "2026-12-09T20:23:43Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 4
         }
       ],
       "rank_change": 9,
       "is_new": false,
       "topic": "The Fed",
-      "description": "The Federal Reserve is trending after raising key interest rates by a quarter point despite pressure from Donald Trump to cut rates.",
+      "description": "The Federal Reserve is trending after raising interest rates despite pressure from Trump for cuts.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.sNu2Ntzrug6JOW7VHWwbvwHaEo&pid=15.1",
@@ -140,16 +152,80 @@
       "started_trending": "2026-12-09T15:23:37Z",
       "first_seen": "2026-12-09T15:23:37Z",
       "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "saliba",
+      "rank": 5,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-12-09T20:23:43Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 5
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "Saliba",
+      "description": "William Saliba is trending amid discussions about his fitness, potential competition with Ezri Konsa, and an upcoming Arsenal match against Real Madrid.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.8FAXbQtBOfiAPjEY7ACYpQHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T20:23:43Z",
+      "first_seen": "2026-12-09T20:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "real-madrid",
+      "rank": 6,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 6
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Real Madrid",
+      "description": "Real Madrid is trending as they prepare for a Champions League match against Arsenal.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.iuVMsTaZW9xq6FcpHykAWQHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T21:23:37Z",
+      "first_seen": "2026-12-09T21:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "warsh",
-      "rank": 5,
+      "rank": 7,
       "previous_rank": 15,
       "rank_4h_ago": 15,
       "rank_history": [
@@ -160,12 +236,16 @@
         {
           "t": "2026-12-09T20:23:43Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 7
         }
       ],
-      "rank_change": 10,
+      "rank_change": 8,
       "is_new": false,
       "topic": "Warsh",
-      "description": "Federal Reserve officials, including Warsh, are trending after defying pressure from Donald Trump by implementing a rate hike and signaling more to come.",
+      "description": "Fed Chair Warsh is trending after holding a news conference to announce an interest rate hike and discussing future Fed communications.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.sDW7tisokPUyE9spSI2PNwHaE8&pid=15.1",
@@ -174,105 +254,7 @@
       "started_trending": "2026-12-09T19:23:35Z",
       "first_seen": "2026-12-09T19:23:35Z",
       "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "diomande",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T20:23:43Z",
-          "r": 6
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Diomande",
-      "description": "Yan Diomande is trending on social media after being named to the Pac-12 all-conference team and receiving high praise as a promising talent.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.nwuVObAMm3zrsY6MSTPzLA?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T20:23:43Z",
-      "first_seen": "2026-12-09T20:23:43Z",
-      "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "saliba",
-      "rank": 7,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T20:23:43Z",
-          "r": 7
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Saliba",
-      "description": "William Saliba is trending as Arsenal makes selection decisions and manages his fitness ahead of their Champions League clash against Real Madrid.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.8FAXbQtBOfiAPjEY7ACYpQHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T20:23:43Z",
-      "first_seen": "2026-12-09T20:23:43Z",
-      "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "spaceballs",
-      "rank": 8,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-09T18:23:34Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-09T19:23:35Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-09T20:23:43Z",
-          "r": 8
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "Spaceballs",
-      "description": "Spaceballs is trending following the release of the first trailer for 'Spaceballs: The New One,' which parodies popular sci-fi franchises like Dune and Star Wars.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.peK4924wj3M1ZHwo4Roezg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T18:23:34Z",
-      "first_seen": "2026-12-09T18:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
+      "last_seen": "2026-12-09T21:23:37Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -281,19 +263,23 @@
     },
     {
       "id": "arsrma",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 8,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
       "rank_history": [
         {
           "t": "2026-12-09T20:23:43Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 8
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "#ARSRMA",
-      "description": "Social media is buzzing with the hashtag #ARSRMA as news spreads that the Real Madrid team bus crashed into a wall ahead of their match against Arsenal.",
+      "description": "Hashtag ARSRMA is trending following reports that the Real Madrid team bus crashed into a wall ahead of their match against Arsenal.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.oF0S_x_eQCe_OU52ecBQrAHaEK?r=0&pid=Api",
@@ -302,7 +288,71 @@
       "started_trending": "2026-12-09T20:23:43Z",
       "first_seen": "2026-12-09T20:23:43Z",
       "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "diomande",
+      "rank": 9,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-09T20:23:43Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 9
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Diomande",
+      "description": "Diomande is trending after making Champions League history alongside Kylian Mbappe for Real Madrid against Arsenal.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIF.nwuVObAMm3zrsY6MSTPzLA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T20:23:43Z",
+      "first_seen": "2026-12-09T20:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "arteta",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Arteta",
+      "description": "Mikel Arteta is trending as he addresses questions ahead of Arsenal's Champions League clash against Real Madrid and discusses his future prospects.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.dA0CvoVs0iyXqLj6CsKNDwHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T21:23:37Z",
+      "first_seen": "2026-12-09T21:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -311,7 +361,7 @@
     },
     {
       "id": "rivian",
-      "rank": 10,
+      "rank": 11,
       "previous_rank": 9,
       "rank_4h_ago": 9,
       "rank_history": [
@@ -326,12 +376,16 @@
         {
           "t": "2026-12-09T20:23:43Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 11
         }
       ],
-      "rank_change": -1,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Rivian",
-      "description": "Rivian is trending after announcing a limited rollout of its new Point-to-Point hands-free driving technology to compete with Tesla.",
+      "description": "Rivian is trending after announcing the rollout of a new Point-to-Point assisted driving technology and Claude AI integration.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.Ouk-IcimyvepIqDi46P0rAHaEK&pid=15.1",
@@ -340,7 +394,75 @@
       "started_trending": "2026-12-09T18:23:34Z",
       "first_seen": "2026-12-09T18:23:34Z",
       "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "tzolis",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Tzolis",
+      "description": "Christos Tzolis is trending on social media as reports compare his situation at Arsenal to Leandro Trossard's playbook ahead of a clash with Real Madrid.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.RLR0Mnp41aCbNCb4WRU9VAHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T21:23:37Z",
+      "first_seen": "2026-12-09T21:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mel-brooks",
+      "rank": 13,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-09T19:23:35Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-09T20:23:43Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 13
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Mel Brooks",
+      "description": "Mel Brooks is trending following the release of the 'Spaceballs 2' trailer, which features his return alongside a parody of recent sci-fi movies.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.OoNnurbYkGGbaFVBkFnzWAHaHa&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T19:23:35Z",
+      "first_seen": "2026-12-09T19:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -348,8 +470,152 @@
       "extra": {}
     },
     {
+      "id": "spaceballs",
+      "rank": 14,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-12-09T18:23:34Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-09T19:23:35Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-09T20:23:43Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 14
+        }
+      ],
+      "rank_change": -11,
+      "is_new": false,
+      "topic": "Spaceballs",
+      "description": "Spaceballs is trending after the release of the first official trailer for 'Spaceballs 2,' which parodies films like Dune 3 and Avatar.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.peK4924wj3M1ZHwo4Roezg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T18:23:34Z",
+      "first_seen": "2026-12-09T18:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "rick-moranis",
+      "rank": 15,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-09T18:23:34Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-09T19:23:35Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-09T20:23:43Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 15
+        }
+      ],
+      "rank_change": -11,
+      "is_new": false,
+      "topic": "Rick Moranis",
+      "description": "Rick Moranis is trending following the release of the 'Spaceballs 2' trailer, marking his return to the screen as Dark Helmet.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.EEy-c6xjWb5kLFKCpoJXjQHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T18:23:34Z",
+      "first_seen": "2026-12-09T18:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "vini",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Vini",
+      "description": "Vinicius Jr is trending amid ongoing discussions regarding his contract status, transfer links, and a legal battle involving Valencia.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.9f64z1mECwYMW6EgMT9yUwHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T21:23:37Z",
+      "first_seen": "2026-12-09T21:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mourinho",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Mourinho",
+      "description": "Jose Mourinho is trending after making playful comments about Manchester City's charges and piling pressure on Arsenal ahead of a Champions League clash.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.G32wMANO0ncdWHXngrWErQHaE7?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T21:23:37Z",
+      "first_seen": "2026-12-09T21:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
       "id": "sonic-4",
-      "rank": 11,
+      "rank": 18,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -372,12 +638,16 @@
         {
           "t": "2026-12-09T20:23:43Z",
           "r": 11
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 18
         }
       ],
-      "rank_change": -10,
+      "rank_change": -17,
       "is_new": false,
       "topic": "Sonic 4",
-      "description": "Sonic 4 is trending following the release of its first official trailer, which features a time-travel twist, Amy Rose, and Metal Sonic.",
+      "description": "Sonic 4 is trending following the release of its first official trailer, which reveals a time-travel plot, Amy Rose, and a battle against Metal Sonic.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.6x0Q1GXWDiwVYH1uLKuEQQHaJR&pid=15.1",
@@ -386,91 +656,7 @@
       "started_trending": "2026-12-09T16:23:36Z",
       "first_seen": "2026-12-09T16:23:36Z",
       "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mel-brooks",
-      "rank": 12,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-09T19:23:35Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-09T20:23:43Z",
-          "r": 12
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Mel Brooks",
-      "description": "Mel Brooks is trending after the release of the 'Spaceballs: The New One' trailer revealed his return as Yogurt at age 100.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.OoNnurbYkGGbaFVBkFnzWAHaHa&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T19:23:35Z",
-      "first_seen": "2026-12-09T19:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "fomc",
-      "rank": 13,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-09T15:23:37Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-09T16:23:36Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-09T17:23:39Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-09T18:23:34Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-09T19:23:35Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-09T20:23:43Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -10,
-      "is_new": false,
-      "topic": "FOMC",
-      "description": "The FOMC is trending as markets react to the latest Federal Reserve interest rate decision and ongoing efforts to manage inflation.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.6GWUKBmKsACTyvpvUJU0wAHaD3&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T15:23:37Z",
-      "first_seen": "2026-12-09T15:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
+      "last_seen": "2026-12-09T21:23:37Z",
       "hours_trending": 5,
       "volume": "5hr trend",
       "volume_value": 5,
@@ -478,148 +664,8 @@
       "extra": {}
     },
     {
-      "id": "rick-moranis",
-      "rank": 14,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-09T18:23:34Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-09T19:23:35Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-09T20:23:43Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -10,
-      "is_new": false,
-      "topic": "Rick Moranis",
-      "description": "Rick Moranis is trending after the release of the new Spaceballs trailer confirmed his return to the role of Dark Helmet.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.EEy-c6xjWb5kLFKCpoJXjQHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T18:23:34Z",
-      "first_seen": "2026-12-09T18:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "camavinga",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T20:23:43Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Camavinga",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-09T20:23:43Z",
-      "first_seen": "2026-12-09T20:23:43Z",
-      "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "the-new-one",
-      "rank": 16,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-09T18:23:34Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-09T19:23:35Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-09T20:23:43Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "The New One",
-      "description": "The newly released teaser trailer for 'Spaceballs: The New One' is trending on social media for its hilarious parodies of recent sci-fi hits.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.rr5USBXhl0EugBQwMxMa1A&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T18:23:34Z",
-      "first_seen": "2026-12-09T18:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mitch-mcconnell",
-      "rank": 17,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-09T19:23:35Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-09T20:23:43Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Mitch McConnell",
-      "description": "Mitch McConnell is trending after delivering his farewell remarks on the Senate floor, marking his first appearance there since his hospitalization.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.ncPySKtFdni-viHspqYZNAHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T19:23:35Z",
-      "first_seen": "2026-12-09T19:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "twin-peaks",
-      "rank": 18,
+      "rank": 19,
       "previous_rank": 15,
       "rank_4h_ago": 15,
       "rank_history": [
@@ -634,12 +680,16 @@
         {
           "t": "2026-12-09T20:23:43Z",
           "r": 18
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 19
         }
       ],
-      "rank_change": -3,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Twin Peaks",
-      "description": "Twin Peaks is trending following the announcement that an official video game is in development in partnership with David Lynch's estate.",
+      "description": "Twin Peaks is trending following the announcement of an official video game in development in partnership with the David Lynch estate.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.TvGRdWg5Xy852IcR9zmGsQHaHk&pid=15.1",
@@ -648,40 +698,48 @@
       "started_trending": "2026-12-09T18:23:34Z",
       "first_seen": "2026-12-09T18:23:34Z",
       "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "powell",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "mitch-mcconnell",
+      "rank": 20,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
+          "t": "2026-12-09T19:23:35Z",
+          "r": 10
+        },
+        {
           "t": "2026-12-09T20:23:43Z",
-          "r": 19
+          "r": 17
+        },
+        {
+          "t": "2026-12-09T21:23:37Z",
+          "r": 20
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Powell",
-      "description": "Lake Powell is trending as social media discusses recent water level boosts from fall rains alongside ongoing news about the lake.",
+      "rank_change": -10,
+      "is_new": false,
+      "topic": "Mitch McConnell",
+      "description": "Mitch McConnell is trending after speaking on the Senate floor in rare remarks and delivering farewell remarks following his hospitalization.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.B2EHYoXdMSv9paHnsEPqpA?r=0&pid=Api",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.ncPySKtFdni-viHspqYZNAHaEK&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-09T20:23:43Z",
-      "first_seen": "2026-12-09T20:23:43Z",
+      "started_trending": "2026-12-09T19:23:35Z",
+      "first_seen": "2026-12-09T19:23:35Z",
       "published": null,
-      "last_seen": "2026-12-09T20:23:43Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-09T21:23:37Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     }
