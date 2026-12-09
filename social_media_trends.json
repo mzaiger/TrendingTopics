@@ -1,64 +1,116 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-09T04:26:51Z",
+  "updated": "2026-12-09T05:25:33Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 18,
   "items": [
     {
-      "id": "jalen-johnson",
+      "id": "tony-brothers",
       "rank": 1,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-09T01:23:36Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-09T02:23:46Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-09T03:23:35Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-09T04:23:37Z",
+          "t": "2026-12-09T05:23:32Z",
           "r": 1
         }
       ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Jalen Johnson",
-      "description": "Atlanta Hawks star Jalen Johnson suffered an ankle injury and briefly exited to the locker room during the NBA Cup Semifinals against the Boston Celtics.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Tony Brothers",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-09T05:23:32Z",
+      "first_seen": "2026-12-09T05:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "isaiah-stewart",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Isaiah Stewart",
+      "description": "Isaiah Stewart is trending on social media after being ejected late in the game during the matchup against the San Antonio Spurs.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.IJLk7H8GDZQW2ponR1a0UQHaLH&pid=15.1",
+      "image_url": "https://tse4.mm.bing.net/th?id=OIF.ylc3hK/aUe2CgBFzy4HP1w&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-09T01:23:36Z",
-      "first_seen": "2026-12-09T01:23:36Z",
+      "started_trending": "2026-12-09T05:23:32Z",
+      "first_seen": "2026-12-09T05:23:32Z",
       "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "grizzlies",
+      "rank": 3,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
+      "rank_history": [
+        {
+          "t": "2026-12-09T03:23:35Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-09T04:23:37Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 10,
+      "is_new": false,
+      "topic": "Grizzlies",
+      "description": "The Memphis Grizzlies are trending after their NBA Cup semifinal game against the San Antonio Spurs was temporarily delayed due to a medical emergency in the stands.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th?id=OIF.xQS8D/LEjAbfLiewx0Rn1g&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T03:23:35Z",
+      "first_seen": "2026-12-09T03:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "cloudflare",
-      "rank": 2,
+      "rank": 4,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-08T22:24:18Z",
-          "r": 11
-        },
         {
           "t": "2026-12-08T23:23:39Z",
           "r": 1
@@ -82,12 +134,16 @@
         {
           "t": "2026-12-09T04:23:37Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 4
         }
       ],
-      "rank_change": -1,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Cloudflare",
-      "description": "Cloudflare is trending on social media after experiencing outages reported by Downdetector, alongside discussions about its new AI deployment access and unverified claims of a breach.",
+      "description": "Cloudflare is trending on social media as users report service outages and discussions grow regarding enterprise AI deployment access.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.So_jy1huvJTeYw1Ee_UPdwHaD4&pid=15.1",
@@ -96,84 +152,50 @@
       "started_trending": "2026-12-08T22:24:18Z",
       "first_seen": "2026-12-08T22:24:18Z",
       "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "grizzlies",
-      "rank": 3,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
+      "id": "edey",
+      "rank": 5,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
       "rank_history": [
         {
-          "t": "2026-12-09T03:23:35Z",
-          "r": 13
+          "t": "2026-12-09T04:23:37Z",
+          "r": 14
         },
         {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 3
+          "t": "2026-12-09T05:23:32Z",
+          "r": 5
         }
       ],
-      "rank_change": 10,
+      "rank_change": 9,
       "is_new": false,
-      "topic": "Grizzlies",
-      "description": "The Memphis Grizzlies are trending as they face the San Antonio Spurs in the NBA Cup semifinals while managing player injuries.",
+      "topic": "Edey",
+      "description": "Zach Edey is trending as he starts for the Memphis Grizzlies in their NBA Cup semifinal matchup against the San Antonio Spurs.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th?id=OIF.xQS8D/LEjAbfLiewx0Rn1g&r=0&pid=Api",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.sCqHZ/dOI3UJ37BiANhYTA&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-09T03:23:35Z",
-      "first_seen": "2026-12-09T03:23:35Z",
+      "started_trending": "2026-12-09T04:23:37Z",
+      "first_seen": "2026-12-09T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tatum",
-      "rank": 4,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-09T03:23:35Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 4
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Tatum",
-      "description": "Jayson Tatum led the Boston Celtics to the NBA Cup final with a win over the Atlanta Hawks, scoring a season-high seven 3-pointers and hitting a buzzer-beater from the logo.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.dSFzOtH7BUIYoWUB4Yvdnw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T03:23:35Z",
-      "first_seen": "2026-12-09T03:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "rhony",
-      "rank": 5,
+      "rank": 6,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -184,12 +206,16 @@
         {
           "t": "2026-12-09T04:23:37Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 6
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "#RHONY",
-      "description": "Fans are discussing the latest episode of The Real Housewives of New York City following a wild clash where Erika threw a drink at Daisy, plus newly revealed unaired details.",
+      "description": "The hashtag #RHONY is trending following the latest drama and unaired fight details from cast members on The Real Housewives of New York City.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.JYcosXMXEvwlAn-MoBbLqwHaD0&pid=15.1",
@@ -198,7 +224,7 @@
       "started_trending": "2026-12-09T03:23:35Z",
       "first_seen": "2026-12-09T03:23:35Z",
       "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
+      "last_seen": "2026-12-09T05:23:32Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -206,8 +232,54 @@
       "extra": {}
     },
     {
+      "id": "jalen-johnson",
+      "rank": 7,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-09T01:23:36Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-09T02:23:46Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-09T03:23:35Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-09T04:23:37Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 7
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Jalen Johnson",
+      "description": "Jalen Johnson is trending after suffering an ankle injury scare and briefly exiting to the locker room during the Hawks' NBA Cup semifinal game against the Celtics.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.IJLk7H8GDZQW2ponR1a0UQHaLH&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T01:23:36Z",
+      "first_seen": "2026-12-09T01:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
       "id": "celtics",
-      "rank": 6,
+      "rank": 8,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -218,12 +290,16 @@
         {
           "t": "2026-12-09T04:23:37Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 8
         }
       ],
-      "rank_change": -2,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Celtics",
-      "description": "The Boston Celtics defeated the Atlanta Hawks to advance to the NBA Cup final for the first time, led by standout performances from Jayson Tatum.",
+      "description": "The Boston Celtics are trending after defeating the Atlanta Hawks to advance to the NBA Cup final for the first time.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.CIlEDDNNeeE03ajkr88qzg&pid=15.1",
@@ -232,7 +308,7 @@
       "started_trending": "2026-12-09T03:23:35Z",
       "first_seen": "2026-12-09T03:23:35Z",
       "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
+      "last_seen": "2026-12-09T05:23:32Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -240,50 +316,140 @@
       "extra": {}
     },
     {
-      "id": "wwenxt",
-      "rank": 7,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
+      "id": "tatum",
+      "rank": 9,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
-          "t": "2026-12-09T01:23:36Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-09T02:23:46Z",
-          "r": 3
-        },
-        {
           "t": "2026-12-09T03:23:35Z",
-          "r": 6
+          "r": 2
         },
         {
           "t": "2026-12-09T04:23:37Z",
-          "r": 7
+          "r": 4
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 9
+        }
+      ],
+      "rank_change": -7,
+      "is_new": false,
+      "topic": "Tatum",
+      "description": "Jayson Tatum is trending after scoring a season-high seven 3-pointers to lead the Boston Celtics past the Atlanta Hawks into the NBA Cup final.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.dSFzOtH7BUIYoWUB4Yvdnw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T03:23:35Z",
+      "first_seen": "2026-12-09T03:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "keldon-johnson",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Keldon Johnson",
+      "description": "Keldon Johnson is trending after exiting to the locker room and being ruled out for the rest of the game due to a hamstring injury against Memphis.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.HiHLkYj5p6AmYCn4QBv8CA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T05:23:32Z",
+      "first_seen": "2026-12-09T05:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "beef-stew",
+      "rank": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 11
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Beef Stew",
+      "description": "Beef Stew is trending on social media alongside basketball discussions after Isaiah Stewart, whose nickname shares the term, was ejected late in a game against San Antonio.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.NdVRMLyo1_xzqjAkZt8DewHaLH?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T05:23:32Z",
+      "first_seen": "2026-12-09T05:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "dylan-harper",
+      "rank": 12,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-09T04:23:37Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 12
         }
       ],
       "rank_change": -1,
       "is_new": false,
-      "topic": "#WWENXT",
-      "description": "WWE NXT is trending following the latest match results, highlights, and the return of Dorian Van Dux, who announced he is medically cleared ahead of TLC 2026.",
+      "topic": "Dylan Harper",
+      "description": "Dylan Harper is trending after exiting the NBA Cup semifinal game against Memphis with an ankle injury, though his X-rays reportedly came back negative.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.P6Ck0j_aMcB6c95vm9BE1QHaEY?r=0&pid=Api",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.xRkP43U1OzD6LCSoWXNC0g?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-09T01:23:36Z",
-      "first_seen": "2026-12-09T01:23:36Z",
+      "started_trending": "2026-12-09T04:23:37Z",
+      "first_seen": "2026-12-09T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "gunn",
-      "rank": 8,
+      "rank": 13,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -306,12 +472,16 @@
         {
           "t": "2026-12-09T04:23:37Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 13
         }
       ],
-      "rank_change": -4,
+      "rank_change": -9,
       "is_new": false,
       "topic": "Gunn",
-      "description": "James Gunn is trending on social media amid discussions surrounding DC projects, including reports of tensions with director Matt Reeves and questions about future Superman films.",
+      "description": "James Gunn is trending following reports and online discussions regarding alleged tensions with director Matt Reeves over Robert Pattinson's Batman and the DCU.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.TwHNtcBq2wOXL8R6Fpjc4AHaD3&pid=15.1",
@@ -320,7 +490,7 @@
       "started_trending": "2026-12-09T00:23:33Z",
       "first_seen": "2026-12-09T00:23:33Z",
       "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
+      "last_seen": "2026-12-09T05:23:32Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -328,8 +498,126 @@
       "extra": {}
     },
     {
+      "id": "wwenxt",
+      "rank": 14,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-09T01:23:36Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-09T02:23:46Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-09T03:23:35Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-09T04:23:37Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 14
+        }
+      ],
+      "rank_change": -8,
+      "is_new": false,
+      "topic": "#WWENXT",
+      "description": "The hashtag #WWENXT is trending as fans discuss the latest match results, highlights, and live grades leading up to TLC 2026.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.P6Ck0j_aMcB6c95vm9BE1QHaEY?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T01:23:36Z",
+      "first_seen": "2026-12-09T01:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "devyn",
+      "rank": 15,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-09T02:23:46Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-09T03:23:35Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-09T04:23:37Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 15
+        }
+      ],
+      "rank_change": -4,
+      "is_new": false,
+      "topic": "Devyn",
+      "description": "Devyn Simone is trending after giving relationship advice to her RHONY castmates amidst recent show drama.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.uW4UXIUnzQFWXVSbESyoPA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T02:23:46Z",
+      "first_seen": "2026-12-09T02:23:46Z",
+      "published": null,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "cam-spencer",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Cam Spencer",
+      "description": "Cam Spencer is trending on social media after stepping into the starting lineup for the Memphis Grizzlies in their matchup against the Spurs.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.iSLIfEeb/KzIVGNDv6LKAw&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-09T05:23:32Z",
+      "first_seen": "2026-12-09T05:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-09T05:23:32Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
       "id": "reeves",
-      "rank": 9,
+      "rank": 17,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -352,12 +640,16 @@
         {
           "t": "2026-12-09T04:23:37Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 17
         }
       ],
-      "rank_change": -6,
+      "rank_change": -14,
       "is_new": false,
       "topic": "Reeves",
-      "description": "Filmmaker Matt Reeves has signed a multiyear first-look film deal with Warner Bros. Pictures under his 6th & Idaho banner.",
+      "description": "Matt Reeves is trending after signing a new multiyear first-look film deal with Warner Bros. Pictures alongside discussions about his Batman projects.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.i6LvTYSylSXXUNaFHp27Vw&pid=15.1",
@@ -366,7 +658,7 @@
       "started_trending": "2026-12-09T00:23:33Z",
       "first_seen": "2026-12-09T00:23:33Z",
       "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
+      "last_seen": "2026-12-09T05:23:32Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -374,76 +666,8 @@
       "extra": {}
     },
     {
-      "id": "devyn",
-      "rank": 10,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-09T02:23:46Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-09T03:23:35Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 10
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Devyn",
-      "description": "Devyn Simone is generating buzz on social media after offering relationship advice to her Real Housewives of New York City castmates.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-09T02:23:46Z",
-      "first_seen": "2026-12-09T02:23:46Z",
-      "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "dylan-harper",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Dylan Harper",
-      "description": "San Antonio Spurs guard Dylan Harper was ruled out for the remainder of the NBA Cup semifinal game against the Memphis Grizzlies due to an ankle injury.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-09T04:23:37Z",
-      "first_seen": "2026-12-09T04:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "bryson-howard",
-      "rank": 12,
+      "rank": 18,
       "previous_rank": 8,
       "rank_4h_ago": 8,
       "rank_history": [
@@ -454,12 +678,16 @@
         {
           "t": "2026-12-09T04:23:37Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-09T05:23:32Z",
+          "r": 18
         }
       ],
-      "rank_change": -4,
+      "rank_change": -10,
       "is_new": false,
       "topic": "Bryson Howard",
-      "description": "Bryson Howard is trending after throwing down a powerful slam dunk during Duke men's basketball's matchup against the Georgia Bulldogs.",
+      "description": "Bryson Howard is trending after delivering a powerful slam dunk and scoring an and-1 for Duke during their game against Georgia in the Jimmy V Classic.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.opAlh35WtQFBqf1JRwN1BwHaE7&pid=15.1",
@@ -468,252 +696,10 @@
       "started_trending": "2026-12-09T03:23:35Z",
       "first_seen": "2026-12-09T03:23:35Z",
       "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
+      "last_seen": "2026-12-09T05:23:32Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "paul-george",
-      "rank": 13,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-09T02:23:46Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-09T03:23:35Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Paul George",
-      "description": "Paul George is trending following his powerful dunks and plays as the Celtics prepare to return to Indianapolis for the NBA Cup Final.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th?id=OIF.k2s/uLOIIe2Y3dvMtfF50g&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T02:23:46Z",
-      "first_seen": "2026-12-09T02:23:46Z",
-      "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "edey",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Edey",
-      "description": "Zach Edey and the Memphis Grizzlies are trending as they face the San Antonio Spurs in the NBA Cup.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.sCqHZ/dOI3UJ37BiANhYTA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T04:23:37Z",
-      "first_seen": "2026-12-09T04:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "pritchard",
-      "rank": 15,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-09T02:23:46Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-09T03:23:35Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -10,
-      "is_new": false,
-      "topic": "Pritchard",
-      "description": "Payton Pritchard is trending after scoring crucial points from behind the arc to help the Celtics advance to the NBA Cup final.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.Or2SROtqV6FQkJxHM2wQEQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T02:23:46Z",
-      "first_seen": "2026-12-09T02:23:46Z",
-      "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "alan-jackson",
-      "rank": 16,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-12-09T02:23:46Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-09T03:23:35Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Alan Jackson",
-      "description": "Alan Jackson is trending as fans tune in to watch his final concert, titled 'Alan Jackson: The Last Show', airing on NBC.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.tK31sbN5nhrmvjmClNFJHg?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T02:23:46Z",
-      "first_seen": "2026-12-09T02:23:46Z",
-      "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nancy-pelosi",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Nancy Pelosi",
-      "description": "Speaker Emerita Nancy Pelosi delivered her farewell speech on the House floor, ending a historic nearly four-decade tenure in Congress.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.BRNFgID3HMGIdxP5ka1nJw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T04:23:37Z",
-      "first_seen": "2026-12-09T04:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mitchell-robinson",
-      "rank": 18,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-09T02:23:46Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-09T03:23:35Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -8,
-      "is_new": false,
-      "topic": "Mitchell Robinson",
-      "description": "Mitchell Robinson is trending after grabbing 14 rebounds off the bench and discussing how studying his game while sick with COVID helped improve his play.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th?id=OIF.KfILgd0oZQaaCv80lVd/uQ&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T02:23:46Z",
-      "first_seen": "2026-12-09T02:23:46Z",
-      "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "stlblues",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-09T04:23:37Z",
-          "r": 19
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#stlblues",
-      "description": "The St. Louis Blues are trending on social media surrounding their NHL matchup against the Colorado Avalanche and team line combinations.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.OmdEIxMdRC8hoaz5MZwx4A&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-09T04:23:37Z",
-      "first_seen": "2026-12-09T04:23:37Z",
-      "published": null,
-      "last_seen": "2026-12-09T04:23:37Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
