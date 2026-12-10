@@ -1,57 +1,31 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-10T22:25:10Z",
+  "updated": "2026-12-10T23:25:20Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 19,
   "items": [
     {
-      "id": "don-mclean",
-      "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-10T22:23:35Z",
-          "r": 1
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Don McLean",
-      "description": "Singer-songwriter Don McLean, famous for his iconic folk-rock epic 'American Pie,' has died at the age of 81.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.QsRlBGaVMRWiIHRxEiD7ew?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-10T22:23:35Z",
-      "first_seen": "2026-12-10T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "american-pie",
-      "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 1,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-10T22:23:35Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "American Pie",
-      "description": "Social media is discussing the classic song 'American Pie' following the death of its singer-songwriter, Don McLean, at age 81.",
+      "description": "Singer-songwriter Don McLean, famous for writing and performing the folk-rock epic 'American Pie,' has died at age 81.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.O3P9rN2DiJoxNjPdR3t87wHaEK?r=0&pid=Api",
@@ -60,7 +34,37 @@
       "started_trending": "2026-12-10T22:23:35Z",
       "first_seen": "2026-12-10T22:23:35Z",
       "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "wake-forest",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Wake Forest",
+      "description": "Michigan is finalizing a deal to hire Wake Forest's Jake Dickert as its new football coach, with Dickert reportedly planning to coach Wake Forest in the CFP first.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.Q7ITPbRpKI8F/CsCSGOy0Q&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-10T23:23:34Z",
+      "first_seen": "2026-12-10T23:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-10T23:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -70,18 +74,22 @@
     {
       "id": "dickert",
       "rank": 3,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
       "rank_history": [
         {
           "t": "2026-12-10T22:23:35Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 3
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Dickert",
-      "description": "Michigan has reportedly finalized a deal to hire Wake Forest coach Jake Dickert to lead its football program.",
+      "description": "Michigan is hiring Wake Forest coach Jake Dickert, raising questions about his plans to lead the Demon Deacons through the College Football Playoff.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIF.oMYMRGI6qk0yBEb5y4KEGw?r=0&pid=Api",
@@ -90,7 +98,7 @@
       "started_trending": "2026-12-10T22:23:35Z",
       "first_seen": "2026-12-10T22:23:35Z",
       "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
+      "last_seen": "2026-12-10T23:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -122,12 +130,16 @@
         {
           "t": "2026-12-10T22:23:35Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 4
         }
       ],
       "rank_change": 15,
       "is_new": false,
       "topic": "Netanyahu",
-      "description": "Israeli lawmakers voted to oust Benjamin Netanyahu from power, with Gadi Eisenkot winning the Knesset vote to become the new prime minister.",
+      "description": "Israeli lawmakers voted to oust Benjamin Netanyahu from power, with Gadi Eisenkot taking over as prime minister.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th?id=OIF.L7vPcZULxrmRKhVyfSvN/Q&r=0&pid=Api",
@@ -136,10 +148,10 @@
       "started_trending": "2026-12-10T18:23:36Z",
       "first_seen": "2026-12-10T18:23:36Z",
       "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -160,12 +172,16 @@
         {
           "t": "2026-12-10T22:23:35Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 5
         }
       ],
       "rank_change": 6,
       "is_new": false,
       "topic": "Gadi Eisenkot",
-      "description": "Gadi Eisenkot has been sworn in as Israel's new prime minister after winning a key Knesset vote that ousted Benjamin Netanyahu.",
+      "description": "Gadi Eisenkot has become Israel's new prime minister after winning a key Knesset vote to replace Benjamin Netanyahu.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.7a2mZDVa9d2V3HzzHmijwg&pid=15.1",
@@ -174,60 +190,44 @@
       "started_trending": "2026-12-10T20:23:33Z",
       "first_seen": "2026-12-10T20:23:33Z",
       "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "rubio",
+      "id": "vincent",
       "rank": 6,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
       "rank_history": [
         {
-          "t": "2026-12-10T17:23:30Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-10T18:23:36Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-10T19:23:36Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-10T20:23:33Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-10T21:23:34Z",
-          "r": 4
-        },
-        {
           "t": "2026-12-10T22:23:35Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
           "r": 6
         }
       ],
-      "rank_change": -5,
+      "rank_change": 5,
       "is_new": false,
-      "topic": "Rubio",
-      "description": "Secretary Marco Rubio is making headlines for comments addressing Ukraine, Iran, and China, as well as his upcoming attendance at the G20 Summit.",
-      "description_source": "gemini",
+      "topic": "Vincent",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.JZWdgOYsZmIyMoplkFIaqQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-10T15:23:35Z",
-      "first_seen": "2026-12-10T15:23:35Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-10T22:23:35Z",
+      "first_seen": "2026-12-10T22:23:35Z",
       "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -248,12 +248,16 @@
         {
           "t": "2026-12-10T22:23:35Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 7
         }
       ],
       "rank_change": 8,
       "is_new": false,
       "topic": "Bibi",
-      "description": "Social media is reacting to Benjamin Netanyahu losing power in Israel after Gadi Eisenkot won a confidence vote in the Knesset.",
+      "description": "Israeli Prime Minister Benjamin Netanyahu has lost power and been ousted from office after Gadi Eisenkot assembled a new coalition.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th?id=OIF.L7vPcZULxrmRKhVyfSvN/Q&r=0&pid=Api",
@@ -262,16 +266,130 @@
       "started_trending": "2026-12-10T20:23:33Z",
       "first_seen": "2026-12-10T20:23:33Z",
       "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "rubio",
+      "rank": 8,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
+      "rank_history": [
+        {
+          "t": "2026-12-10T18:23:36Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-10T19:23:36Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-10T20:23:33Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-10T21:23:34Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-10T22:23:35Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 8
+        }
+      ],
+      "rank_change": -7,
+      "is_new": false,
+      "topic": "Rubio",
+      "description": "Secretary Rubio is attending the G20 Leaders' Summit in Miami while facing discussions on foreign policy, Venezuela oil deals, and the Russia-Ukraine war.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.JZWdgOYsZmIyMoplkFIaqQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-10T15:23:35Z",
+      "first_seen": "2026-12-10T15:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "thegameawards",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 9
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#TheGameAwards",
+      "description": "Gamers are tuning into the 2026 presentation for The Game Awards, where 'GTA 6' leads nominations and new game trailers are featured.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.yGMJSdU2PFnJu897QhwX4Q?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-10T23:23:34Z",
+      "first_seen": "2026-12-10T23:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "dario",
+      "rank": 10,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
+      "rank_history": [
+        {
+          "t": "2026-12-10T22:23:35Z",
+          "r": 18
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 10
+        }
+      ],
+      "rank_change": 8,
+      "is_new": false,
+      "topic": "Dario",
+      "description": "Anthropic CEO Dario Amodei has been named Time's 'Person of the Year' for 2026.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.hWis4gE7AQOka6iB6sjlpQ?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-10T22:23:35Z",
+      "first_seen": "2026-12-10T22:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "lane-kiffin",
-      "rank": 8,
+      "rank": 11,
       "previous_rank": 12,
       "rank_4h_ago": 12,
       "rank_history": [
@@ -286,12 +404,16 @@
         {
           "t": "2026-12-10T22:23:35Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 11
         }
       ],
-      "rank_change": 4,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Lane Kiffin",
-      "description": "Lane Kiffin is drawing attention as he prepares for his second year at LSU, facing key roster and coaching staff decisions.",
+      "description": "Lane Kiffin is facing a defining moment in his LSU tenure as he works on staff retention and brings in a new portal class.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIF.nc8UXnEtwvY6GvKaVN9yTQ?r=0&pid=Api",
@@ -300,92 +422,32 @@
       "started_trending": "2026-12-10T20:23:33Z",
       "first_seen": "2026-12-10T20:23:33Z",
       "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "goblue",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "the-day-the-music-died",
+      "rank": 12,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
       "rank_history": [
         {
           "t": "2026-12-10T22:23:35Z",
-          "r": 9
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#GoBlue",
-      "description": "Fans are using the hashtag as Michigan football hires Wake Forest coach Jake Dickert and Michigan basketball plays its latest games.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.ih4B702xNOwhhLd2pYwB4A?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-10T22:23:35Z",
-      "first_seen": "2026-12-10T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ezell",
-      "rank": 10,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-10T21:23:34Z",
-          "r": 10
+          "r": 17
         },
         {
-          "t": "2026-12-10T22:23:35Z",
-          "r": 10
+          "t": "2026-12-10T23:23:34Z",
+          "r": 12
         }
       ],
-      "rank_change": 0,
+      "rank_change": 5,
       "is_new": false,
-      "topic": "Ezell",
-      "description": "Rob Ezell is trending amid discussions of a potential package deal with Jake Dickert following his move to the Michigan coaching job.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.A8IQokSiXs9rkz8L0sik1g?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-10T21:23:34Z",
-      "first_seen": "2026-12-10T21:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "vincent",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-10T22:23:35Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Vincent",
-      "description": "Don McLean's song 'Vincent' is trending on social media following the singer-songwriter's death at the age of 81.",
+      "topic": "The Day the Music Died",
+      "description": "Following the death of singer Don McLean at 81, social media users are remembering 'The Day the Music Died,' the historic event immortalized in his song 'American Pie.'",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIF.QsRlBGaVMRWiIHRxEiD7ew?r=0&pid=Api",
@@ -394,7 +456,37 @@
       "started_trending": "2026-12-10T22:23:35Z",
       "first_seen": "2026-12-10T22:23:35Z",
       "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "shingles",
+      "rank": 13,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 13
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Shingles",
+      "description": "Modern Mill's ACRE Perfection Shingle Siding won a 2026 Golden Hammer Award, drawing industry attention on social media.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.mhH6GuYNXw-V9cgmOr2HHQHaJ5?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-10T23:23:34Z",
+      "first_seen": "2026-12-10T23:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-10T23:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -403,14 +495,10 @@
     },
     {
       "id": "kelsey-grammer",
-      "rank": 12,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
+      "rank": 14,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
-        {
-          "t": "2026-12-10T17:23:30Z",
-          "r": 15
-        },
         {
           "t": "2026-12-10T18:23:36Z",
           "r": 6
@@ -430,12 +518,16 @@
         {
           "t": "2026-12-10T22:23:35Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 14
         }
       ],
-      "rank_change": 3,
+      "rank_change": -8,
       "is_new": false,
       "topic": "Kelsey Grammer",
-      "description": "Kelsey Grammer is facing backlash on social media after advising Americans struggling financially to 'get a second job' or 'move.'",
+      "description": "Actor Kelsey Grammer sparked discussion on social media after advising financially struggling Americans to 'move' or 'get a second job' during a Fox News interview.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.ytixKGKMSEcltNOXBQoEkQHaKo&pid=15.1",
@@ -444,16 +536,148 @@
       "started_trending": "2026-12-10T17:23:30Z",
       "first_seen": "2026-12-10T17:23:30Z",
       "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ezell",
+      "rank": 15,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-12-10T21:23:34Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-10T22:23:35Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 15
+        }
+      ],
+      "rank_change": -5,
+      "is_new": false,
+      "topic": "Ezell",
+      "description": "Rob Ezell is drawing attention as a Broyles Award finalist, while his potential involvement in a package deal with Jake Dickert to Michigan is discussed.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIF.A8IQokSiXs9rkz8L0sik1g?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-10T21:23:34Z",
+      "first_seen": "2026-12-10T21:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "goblue",
+      "rank": 16,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-10T22:23:35Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 16
+        }
+      ],
+      "rank_change": -7,
+      "is_new": false,
+      "topic": "#GoBlue",
+      "description": "Michigan fans are discussing recent sports updates on social media, including the hiring of football coach Jake Dickert and a basketball game against Rutgers.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.ih4B702xNOwhhLd2pYwB4A?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-10T22:23:35Z",
+      "first_seen": "2026-12-10T22:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "go-pats",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Go Pats",
+      "description": "Sports fans are discussing predictions and odds for the upcoming Thursday Night Football matchup between the New England Patriots and the Minnesota Vikings.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.zwzOzuUjIvxAoQX3pJDAYw?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-10T23:23:34Z",
+      "first_seen": "2026-12-10T23:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "buddy-holly",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Buddy Holly",
+      "description": "Social media users are remembering Buddy Holly and the history behind 'American Pie' following the death of singer-songwriter Don McLean at 81.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.Cpmg5WClSanFAJGl-f9_GAHaHa?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-10T23:23:34Z",
+      "first_seen": "2026-12-10T23:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-10T23:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "james-wade",
-      "rank": 13,
+      "rank": 19,
       "previous_rank": 8,
       "rank_4h_ago": 8,
       "rank_history": [
@@ -464,12 +688,16 @@
         {
           "t": "2026-12-10T22:23:35Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-10T23:23:34Z",
+          "r": 19
         }
       ],
-      "rank_change": -5,
+      "rank_change": -11,
       "is_new": false,
       "topic": "James Wade",
-      "description": "James Wade has been hired as the new head coach of the WNBA's New York Liberty in a coaching stunner.",
+      "description": "The New York Liberty have hired former Chicago Sky coach and WNBA champion James Wade as their new head coach.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.7rVA0uZVpVbutmr1O0h8iAHaE5&pid=15.1",
@@ -478,238 +706,10 @@
       "started_trending": "2026-12-10T21:23:34Z",
       "first_seen": "2026-12-10T21:23:34Z",
       "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "knesset",
-      "rank": 14,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-12-10T20:23:33Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-10T21:23:34Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-10T22:23:35Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Knesset",
-      "description": "The Israeli Knesset voted to approve Gadi Eisenkot's new government, ousting longtime leader Benjamin Netanyahu.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.QCUqmtxoQwAOWPdvhWL9sQHaE_?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-10T20:23:33Z",
-      "first_seen": "2026-12-10T20:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
+      "last_seen": "2026-12-10T23:23:34Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "venmo",
-      "rank": 15,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
-      "rank_history": [
-        {
-          "t": "2026-12-10T21:23:34Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-10T22:23:35Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Venmo",
-      "description": "Taco Bell is trending on social media after offering customers an incentive to pay using Venmo.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.t4ncUI8xFdSPMkOaomo_9wHaGH?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-10T21:23:34Z",
-      "first_seen": "2026-12-10T21:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "the-game-awards",
-      "rank": 16,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-10T18:23:36Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-10T19:23:36Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-10T20:23:33Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-10T21:23:34Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-10T22:23:35Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -13,
-      "is_new": false,
-      "topic": "The Game Awards",
-      "description": "Gamers are following live updates, announcements, and odds for Game of the Year as The Game Awards 2026 get underway.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.yGMJSdU2PFnJu897QhwX4Q&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-10T18:23:36Z",
-      "first_seen": "2026-12-10T18:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "the-day-the-music-died",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-10T22:23:35Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "The Day the Music Died",
-      "description": "Don McLean's death at 81 brought renewed attention to 'The Day the Music Died,' the historic event immortalized in his hit song 'American Pie.'",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.QsRlBGaVMRWiIHRxEiD7ew?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-10T22:23:35Z",
-      "first_seen": "2026-12-10T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "dario",
-      "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-10T22:23:35Z",
-          "r": 18
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Dario",
-      "description": "Anthropic CEO Dario Amodei is trending after being named Time magazine's Person of the Year for 2026.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.hWis4gE7AQOka6iB6sjlpQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-10T22:23:35Z",
-      "first_seen": "2026-12-10T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "geraldo",
-      "rank": 19,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-10T17:23:30Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-10T18:23:36Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-10T19:23:36Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-10T20:23:33Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-10T21:23:34Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-10T22:23:35Z",
-          "r": 19
-        }
-      ],
-      "rank_change": -16,
-      "is_new": false,
-      "topic": "Geraldo",
-      "description": "Geraldo Rivera is trending on social media following his recent commentary expressing his love for the country.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.nPdSFjMbgVy0BB2SQuPNOQHaE7?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-10T17:23:30Z",
-      "first_seen": "2026-12-10T17:23:30Z",
-      "published": null,
-      "last_seen": "2026-12-10T22:23:35Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     }
