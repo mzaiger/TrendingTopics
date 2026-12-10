@@ -338,8 +338,8 @@ const SOURCES = [
 ];
 const SOURCE_BY_KEY = Object.fromEntries(SOURCES.map(s => [s.key, s]));
 // Local default picture for a tile with no image (none in the JSON, it fails to load, or it is a tiny
-// placeholder under 100px). Google tiles have no default and keep the "No Image" box.
-const DEFAULT_IMAGES = { social_media: 'SocialMedia.png', reddit: 'Reddit.png' };
+// placeholder under 100px). Social Media, Google and Reddit each have their own default picture.
+const DEFAULT_IMAGES = { social_media: 'SocialMedia.png', google: 'Google.png', reddit: 'Reddit.png' };
 
 function loadPref(key, fallback) {
   try { const v = localStorage.getItem(key); return v === null ? fallback : v; } catch { return fallback; }

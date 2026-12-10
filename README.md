@@ -33,6 +33,7 @@ reddit_trends.json
     reddit-trends.yml
 apps-script/trigger.gs           the Google Apps Script that starts the workflows
 SocialMedia.png                  default picture for a Social Media tile with no image
+Google.png                       default picture for a Google tile with no image
 Reddit.png                       default picture for a Reddit tile with no image
 ```
 
@@ -310,8 +311,8 @@ Each new topic gets one picture, in three steps. **A topic is only searched when
 description** (its own text, Gemini's, or one saved by the last run; a generic line such as
 "Trending on Google Search right now." doesn't count). A search for a topic with nothing written about
 it only finds random pictures, so those tiles get no search: they use the feed's own picture if there is
-one, otherwise the feed's default picture (`SocialMedia.png` on Social Media tiles, `Reddit.png` on
-Reddit tiles) or "No Image" on Google tiles. Pictures saved earlier are kept; nothing new is pulled for them.
+one, otherwise the feed's default picture (`SocialMedia.png` on Social Media tiles, `Google.png` on
+Google tiles, `Reddit.png` on Reddit tiles). Pictures saved earlier are kept; nothing new is pulled for them.
 Gemini is also told to leave the image query empty when a topic has nothing specific to photograph (a
 vague word such as "Dozens"); that topic keeps its description but gets no search either, and the log
 says `skipped (nothing specific to photograph)`.
@@ -359,7 +360,7 @@ be gentle on DuckDuckGo (same approach as `AddImageUrl.py`): one session, random
 backoff, a cache, at most 20 searches per script per run, and a stop after 3 failures in a row. The
 search is unofficial and the engines may rate-limit GitHub's servers; the run still finishes and the next
 run tries again. Pictures are linked from their original sites, so an occasional one may fail to load;
-the page then shows the feed's default picture (`SocialMedia.png` / `Reddit.png`), or "No Image" on a Google tile.
+the page then shows the feed's default picture (`SocialMedia.png` / `Google.png` / `Reddit.png`).
 
 ---
 
