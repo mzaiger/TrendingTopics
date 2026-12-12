@@ -1,56 +1,18 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-12T02:25:11Z",
+  "updated": "2026-12-12T03:26:40Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 20,
+  "count": 19,
   "items": [
     {
-      "id": "wilder",
-      "rank": 1,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 1
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Wilder",
-      "description": "Deontay Wilder is trending after being brutally knocked out in the third round by Martin Bakole on the Tyson Fury vs. Anthony Joshua undercard.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.tcBWMzgl5Ox/rQmTWIYFCw&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T01:23:42Z",
-      "first_seen": "2026-12-12T01:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "furyjoshua",
-      "rank": 2,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
+      "rank": 1,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
       "rank_history": [
-        {
-          "t": "2026-12-11T21:23:36Z",
-          "r": 18
-        },
         {
           "t": "2026-12-11T22:23:47Z",
           "r": 11
@@ -70,12 +32,16 @@
         {
           "t": "2026-12-12T02:23:35Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 1
         }
       ],
-      "rank_change": 16,
+      "rank_change": 6,
       "is_new": false,
       "topic": "#FuryJoshua",
-      "description": "The Fury-Joshua event is generating buzz online following Martin Bakole's upset knockout win over Deontay Wilder on the undercard.",
+      "description": "Users are discussing the Tyson Fury versus Anthony Joshua fight card, which featured Martin Bakole's knockout win over Deontay Wilder.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th?id=OIF.BDXE/sblZXBcZ7CkoiFhBg&r=0&pid=Api",
@@ -84,23 +50,121 @@
       "started_trending": "2026-12-11T21:23:36Z",
       "first_seen": "2026-12-11T21:23:36Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "wilder",
+      "rank": 2,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
+      "rank_history": [
+        {
+          "t": "2026-12-12T01:23:42Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 2
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
+      "topic": "Wilder",
+      "description": "Deontay Wilder is trending after being brutally knocked out in the third round by Martin Bakole during the Tyson Fury and Anthony Joshua event.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.tcBWMzgl5Ox/rQmTWIYFCw&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T01:23:42Z",
+      "first_seen": "2026-12-12T01:23:42Z",
+      "published": null,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "spurs",
+      "rank": 3,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Spurs",
+      "description": "Fans are following the NBA Cup Championship matchup between the San Antonio Spurs and the Boston Celtics.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.L5z1g8LGDpmMSOsi0SCGgw?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T02:23:35Z",
+      "first_seen": "2026-12-12T02:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "tatum",
+      "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 4
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Tatum",
+      "description": "Channing Tatum is trending as reports reveal that he and Ian McKellen were confused while filming key scenes for Avengers: Doomsday.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.ZDsDd97TdAHwQ2lIMdKR_wHaLH&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T03:23:45Z",
+      "first_seen": "2026-12-12T03:23:45Z",
+      "published": null,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "milwaukee",
-      "rank": 3,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
+      "rank": 5,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-11T21:23:36Z",
-          "r": 3
-        },
         {
           "t": "2026-12-11T22:23:47Z",
           "r": 2
@@ -120,12 +184,16 @@
         {
           "t": "2026-12-12T02:23:35Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 5
         }
       ],
-      "rank_change": 0,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Milwaukee",
-      "description": "Milwaukee is trending after a deadly targeted shooting occurred at the Milwaukee Islamic Dawah Center mosque.",
+      "description": "Social media is reacting to a fatal, targeted shooting at the Milwaukee Islamic Dawah Center that left multiple people dead.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.V09xUinRWYrXXP0gtQygsA&pid=15.1",
@@ -134,46 +202,16 @@
       "started_trending": "2026-12-11T21:23:36Z",
       "first_seen": "2026-12-11T21:23:36Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "spurs",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 4
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Spurs",
-      "description": "The Spurs are trending as they prepare to face the Boston Celtics in the NBA Cup Championship.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.L5z1g8LGDpmMSOsi0SCGgw?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T02:23:35Z",
-      "first_seen": "2026-12-12T02:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "celtics",
-      "rank": 5,
+      "rank": 6,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -184,12 +222,16 @@
         {
           "t": "2026-12-12T02:23:35Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 6
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Celtics",
-      "description": "The Celtics are trending as they face the San Antonio Spurs in the NBA Cup Championship game.",
+      "description": "The Boston Celtics are trending as they face the San Antonio Spurs in the NBA Cup Championship.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIF.0zvCAB5hAnfYOa4NCRjVaA?r=0&pid=Api",
@@ -198,7 +240,37 @@
       "started_trending": "2026-12-12T01:23:42Z",
       "first_seen": "2026-12-12T01:23:42Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "wemby",
+      "rank": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 7
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Wemby",
+      "description": "Victor Wembanyama is drawing attention as the Spurs prepare to face the Celtics in the NBA Cup Championship.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.wNEhuTM_4tXZEKZj3T6zkgHaEM&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T03:23:45Z",
+      "first_seen": "2026-12-12T03:23:45Z",
+      "published": null,
+      "last_seen": "2026-12-12T03:23:45Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -207,18 +279,10 @@
     },
     {
       "id": "astra",
-      "rank": 6,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
+      "rank": 8,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
-        {
-          "t": "2026-12-11T20:23:36Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-11T21:23:36Z",
-          "r": 1
-        },
         {
           "t": "2026-12-11T22:23:47Z",
           "r": 1
@@ -238,12 +302,16 @@
         {
           "t": "2026-12-12T02:23:35Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 8
         }
       ],
-      "rank_change": -5,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Astra",
-      "description": "OpenAI's new GPT-6.3 Astra model is trending as the company launches the AI system to compete with Anthropic.",
+      "description": "OpenAI's announcement of the GPT-6.3 Astra system is generating buzz online as a new rival to Anthropic.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.f1fhP0cSeGMZmWyMvxrDdgHaHa&pid=15.1",
@@ -252,254 +320,46 @@
       "started_trending": "2026-12-11T20:23:36Z",
       "first_seen": "2026-12-11T20:23:36Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "smackdown",
-      "rank": 7,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
-      "rank_history": [
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 7
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "#SmackDown",
-      "description": "WWE SmackDown is trending ahead of Wrestlepalooza 2026, featuring a match between Cody Rhodes and Baron Corbin and a shocking partner reveal for Seth Rollins.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.iHBWsjU7GWUIaA_65G4b8AHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T01:23:42Z",
-      "first_seen": "2026-12-12T01:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "kaiden-fitterer",
-      "rank": 8,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-11T23:23:40Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 8
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Kaiden Fitterer",
-      "description": "Kaiden Fitterer is trending after being identified as the 19-year-old suspect in the deadly, targeted shooting at a Milwaukee mosque.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.f3oOIr-CeiimX1dr9zmxhwHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-11T23:23:40Z",
-      "first_seen": "2026-12-11T23:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nbacup",
+      "id": "purdue",
       "rank": 9,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-12T02:23:35Z",
+          "t": "2026-12-12T03:23:45Z",
           "r": 9
         }
       ],
-      "rank_change": 4,
-      "is_new": false,
-      "topic": "#NBACup",
-      "description": "The NBA Cup is trending as the Boston Celtics and San Antonio Spurs face off in a close championship battle at Hinkle Fieldhouse.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.eyfkCkl61dI/c2ibcKlWdQ&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T01:23:42Z",
-      "first_seen": "2026-12-12T01:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "aaron-fox",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 10
-        }
-      ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Aaron Fox",
-      "description": "De'Aaron Fox is trending as he prepares to play for the San Antonio Spurs in the NBA Cup Championship against the Boston Celtics.",
+      "topic": "Purdue",
+      "description": "Purdue is trending as its men's basketball team prepares to face Tennessee and following its volleyball team's match.",
       "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.imjlvfzGmTrN9iKA23OiogHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T02:23:35Z",
-      "first_seen": "2026-12-12T02:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "michael-buffer",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Michael Buffer",
-      "description": "",
-      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-12T02:23:35Z",
-      "first_seen": "2026-12-12T02:23:35Z",
+      "started_trending": "2026-12-12T03:23:45Z",
+      "first_seen": "2026-12-12T03:23:45Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
+      "last_seen": "2026-12-12T03:23:45Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mosque",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Mosque",
-      "description": "A Milwaukee mosque is trending after a gunman in tactical gear opened fire in a targeted attack, leaving multiple people dead and wounded.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.OyITUL9/cQbHQh410/Hz8g&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T02:23:35Z",
-      "first_seen": "2026-12-12T02:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "piers-morgan",
-      "rank": 13,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Piers Morgan",
-      "description": "Piers Morgan is trending following his joint interview with Dana White and Eddie Hearn ahead of the Tyson Fury and Anthony Joshua boxing event.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.rOoE5mQCfaZyg_BdhDrFJgHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T00:23:34Z",
-      "first_seen": "2026-12-12T00:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "boxing",
-      "rank": 14,
+      "rank": 10,
       "previous_rank": 14,
       "rank_4h_ago": 14,
       "rank_history": [
@@ -510,12 +370,16 @@
         {
           "t": "2026-12-12T02:23:35Z",
           "r": 14
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 10
         }
       ],
-      "rank_change": 0,
+      "rank_change": 4,
       "is_new": false,
       "topic": "#Boxing",
-      "description": "Boxing is trending due to the major Tyson Fury vs. Anthony Joshua fight on Netflix and President Donald Trump signing the Muhammad Ali American Boxing Revival Act of 2026 into law.",
+      "description": "Boxing is in the spotlight due to major matches like Tyson Fury versus Anthony Joshua and newly signed legislation.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.DLcSH_-5-EaKKB1PRiENhQHaEK?r=0&pid=Api",
@@ -524,45 +388,7 @@
       "started_trending": "2026-12-12T01:23:42Z",
       "first_seen": "2026-12-12T01:23:42Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "islamophobia",
-      "rank": 15,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -8,
-      "is_new": false,
-      "topic": "Islamophobia",
-      "description": "Islamophobia is trending as lawmakers and officials condemn the deadly targeted shooting at a Milwaukee mosque and denounce anti-Muslim hate.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.FbMdpfZEUL_sdZtUh7QIqQHaD4?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T00:23:34Z",
-      "first_seen": "2026-12-12T00:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
+      "last_seen": "2026-12-12T03:23:45Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -570,29 +396,29 @@
       "extra": {}
     },
     {
-      "id": "wonderwall",
-      "rank": 16,
+      "id": "jake-paul",
+      "rank": 11,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 16
+          "t": "2026-12-12T03:23:45Z",
+          "r": 11
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Wonderwall",
-      "description": "Wonderwall is trending after Maya Jama sang the song and danced as Anthony Joshua walked out for his fight against Tyson Fury.",
+      "topic": "Jake Paul",
+      "description": "Jake Paul is trending after placing a million-dollar bet on Anthony Joshua to defeat Tyson Fury.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.1i30hgP67R81bvS-8b2_TQHaKx?r=0&pid=Api",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.No_m3X-LfT6naNCjKlAQUAHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-12T02:23:35Z",
-      "first_seen": "2026-12-12T02:23:35Z",
+      "started_trending": "2026-12-12T03:23:45Z",
+      "first_seen": "2026-12-12T03:23:45Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
+      "last_seen": "2026-12-12T03:23:45Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -600,29 +426,63 @@
       "extra": {}
     },
     {
-      "id": "jason-statham",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "aaron-fox",
+      "rank": 12,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
           "t": "2026-12-12T02:23:35Z",
-          "r": 17
+          "r": 10
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 12
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Jason Statham",
-      "description": "Jason Statham is trending after his new R-rated action thriller became the #1 most-watched movie on Amazon Prime Video.",
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Aaron Fox",
+      "description": "Spurs guard De'Aaron Fox is receiving attention after exiting the NBA Cup Championship early due to a hamstring injury.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.AodUqw0KQmSq14YzFpJ3wQHaEL?pid=Api",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.imjlvfzGmTrN9iKA23OiogHaE8?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-12T02:23:35Z",
       "first_seen": "2026-12-12T02:23:35Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bostonblue",
+      "rank": 13,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 13
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#BostonBlue",
+      "description": "Fans are discussing the latest crisis-filled preview and sneak peek of the TV series Boston Blue.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.GopODl56eC-8G2ZMJj-aIgHaJQ?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T03:23:45Z",
+      "first_seen": "2026-12-12T03:23:45Z",
+      "published": null,
+      "last_seen": "2026-12-12T03:23:45Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -631,17 +491,21 @@
     },
     {
       "id": "jake-lang",
-      "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 14,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
       "rank_history": [
         {
           "t": "2026-12-12T02:23:35Z",
           "r": 18
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 14
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 4,
+      "is_new": false,
       "topic": "Jake Lang",
       "description": "",
       "description_source": "no_info",
@@ -652,45 +516,45 @@
       "started_trending": "2026-12-12T02:23:35Z",
       "first_seen": "2026-12-12T02:23:35Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "vanhouter",
-      "rank": 19,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "id": "nbacup",
+      "rank": 15,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
       "rank_history": [
         {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 4
-        },
-        {
           "t": "2026-12-12T01:23:42Z",
-          "r": 8
+          "r": 13
         },
         {
           "t": "2026-12-12T02:23:35Z",
-          "r": 19
+          "r": 9
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 15
         }
       ],
-      "rank_change": -15,
+      "rank_change": -2,
       "is_new": false,
-      "topic": "Vanhouter",
-      "description": "Da'Mazion Vanhouter is trending after suffering an upset defeat against veteran Michael Essomba on the Tyson Fury vs. Anthony Joshua undercard.",
+      "topic": "#NBACup",
+      "description": "Social media is buzzing over the NBA Cup Championship game between the Boston Celtics and the San Antonio Spurs.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.1kpv9h0gNPQn7uT1sx3hUw&pid=15.1",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.eyfkCkl61dI/c2ibcKlWdQ&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-12T00:23:34Z",
-      "first_seen": "2026-12-12T00:23:34Z",
+      "started_trending": "2026-12-12T01:23:42Z",
+      "first_seen": "2026-12-12T01:23:42Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
+      "last_seen": "2026-12-12T03:23:45Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -698,56 +562,130 @@
       "extra": {}
     },
     {
-      "id": "mark-kelly",
-      "rank": 20,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "id": "baylor-scheierman",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-11T20:23:36Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-11T21:23:36Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-11T22:23:47Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-11T23:23:40Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-12T02:23:35Z",
-          "r": 20
+          "t": "2026-12-12T03:23:45Z",
+          "r": 16
         }
       ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Mark Kelly",
-      "description": "Senator Mark Kelly is trending after an appeals court ruled that the Pentagon's efforts to punish him over troop remarks were unlawful.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Baylor Scheierman",
+      "description": "Baylor Scheierman and the Celtics are trending following their rigorous run to the NBA Cup final.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.d2ixYPdxGybVKNbA2mFAzQ?r=0&pid=Api",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIF.Pz52THA1PXdrwpmPXWCoDA?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-11T19:23:35Z",
-      "first_seen": "2026-12-11T19:23:35Z",
+      "started_trending": "2026-12-12T03:23:45Z",
+      "first_seen": "2026-12-12T03:23:45Z",
       "published": null,
-      "last_seen": "2026-12-12T02:23:35Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mosque",
+      "rank": 17,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 17
+        }
+      ],
+      "rank_change": -5,
+      "is_new": false,
+      "topic": "Mosque",
+      "description": "Users are reacting to a deadly targeted attack and shooting at a mosque in Milwaukee.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.OyITUL9/cQbHQh410/Hz8g&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T02:23:35Z",
+      "first_seen": "2026-12-12T02:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jason-statham",
+      "rank": 18,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
+      "rank_history": [
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 17
+        },
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 18
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
+      "topic": "Jason Statham",
+      "description": "Jason Statham's new action thriller is trending after claiming the number one spot on Prime Video.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.AodUqw0KQmSq14YzFpJ3wQHaEL?pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T02:23:35Z",
+      "first_seen": "2026-12-12T02:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "usyk",
+      "rank": 19,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T03:23:45Z",
+          "r": 19
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Usyk",
+      "description": "Oleksandr Usyk is drawing viral attention for his unusual arrival at the Tyson Fury and Anthony Joshua fight while expressing interest in future bouts.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.j3pO2iGlS0qJSbiNmbkvGw?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T03:23:45Z",
+      "first_seen": "2026-12-12T03:23:45Z",
+      "published": null,
+      "last_seen": "2026-12-12T03:23:45Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
