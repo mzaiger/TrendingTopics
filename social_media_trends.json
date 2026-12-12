@@ -1,27 +1,31 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-12T01:27:29Z",
+  "updated": "2026-12-12T02:25:11Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 20,
   "items": [
     {
       "id": "wilder",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-12T01:23:42Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Wilder",
-      "description": "Deontay Wilder is trending following his bout against Martin Bakole on the Tyson Fury versus Anthony Joshua fight card.",
+      "description": "Deontay Wilder is trending after being brutally knocked out in the third round by Martin Bakole on the Tyson Fury vs. Anthony Joshua undercard.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th?id=OIF.tcBWMzgl5Ox/rQmTWIYFCw&r=0&pid=Api",
@@ -30,7 +34,7 @@
       "started_trending": "2026-12-12T01:23:42Z",
       "first_seen": "2026-12-12T01:23:42Z",
       "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
+      "last_seen": "2026-12-12T02:23:35Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -62,12 +66,16 @@
         {
           "t": "2026-12-12T01:23:42Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 2
         }
       ],
       "rank_change": 16,
       "is_new": false,
       "topic": "#FuryJoshua",
-      "description": "The Fury versus Joshua fight card is trending on social media alongside related undercard results and event news.",
+      "description": "The Fury-Joshua event is generating buzz online following Martin Bakole's upset knockout win over Deontay Wilder on the undercard.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th?id=OIF.BDXE/sblZXBcZ7CkoiFhBg&r=0&pid=Api",
@@ -76,7 +84,7 @@
       "started_trending": "2026-12-11T21:23:36Z",
       "first_seen": "2026-12-11T21:23:36Z",
       "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
+      "last_seen": "2026-12-12T02:23:35Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -108,12 +116,16 @@
         {
           "t": "2026-12-12T01:23:42Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 3
         }
       ],
       "rank_change": 0,
       "is_new": false,
       "topic": "Milwaukee",
-      "description": "A targeted shooting at the Milwaukee Islamic Dawah Center left two people dead, including the suspect, drawing widespread attention.",
+      "description": "Milwaukee is trending after a deadly targeted shooting occurred at the Milwaukee Islamic Dawah Center mosque.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.V09xUinRWYrXXP0gtQygsA&pid=15.1",
@@ -122,7 +134,7 @@
       "started_trending": "2026-12-11T21:23:36Z",
       "first_seen": "2026-12-11T21:23:36Z",
       "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
+      "last_seen": "2026-12-12T02:23:35Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -130,8 +142,72 @@
       "extra": {}
     },
     {
-      "id": "astra",
+      "id": "spurs",
       "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 4
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Spurs",
+      "description": "The Spurs are trending as they prepare to face the Boston Celtics in the NBA Cup Championship.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.L5z1g8LGDpmMSOsi0SCGgw?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T02:23:35Z",
+      "first_seen": "2026-12-12T02:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "celtics",
+      "rank": 5,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-12T01:23:42Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 5
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Celtics",
+      "description": "The Celtics are trending as they face the San Antonio Spurs in the NBA Cup Championship game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIF.0zvCAB5hAnfYOa4NCRjVaA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T01:23:42Z",
+      "first_seen": "2026-12-12T01:23:42Z",
+      "published": null,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "astra",
+      "rank": 6,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -158,12 +234,16 @@
         {
           "t": "2026-12-12T01:23:42Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 6
         }
       ],
-      "rank_change": -3,
+      "rank_change": -5,
       "is_new": false,
       "topic": "Astra",
-      "description": "OpenAI has officially unveiled its new GPT-6.3 Astra artificial intelligence model as it looks to compete with rivals.",
+      "description": "OpenAI's new GPT-6.3 Astra model is trending as the company launches the AI system to compete with Anthropic.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.f1fhP0cSeGMZmWyMvxrDdgHaHa&pid=15.1",
@@ -172,7 +252,7 @@
       "started_trending": "2026-12-11T20:23:36Z",
       "first_seen": "2026-12-11T20:23:36Z",
       "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
+      "last_seen": "2026-12-12T02:23:35Z",
       "hours_trending": 5,
       "volume": "5hr trend",
       "volume_value": 5,
@@ -180,29 +260,33 @@
       "extra": {}
     },
     {
-      "id": "celtics",
-      "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "smackdown",
+      "rank": 7,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
       "rank_history": [
         {
           "t": "2026-12-12T01:23:42Z",
-          "r": 5
+          "r": 9
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 7
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Celtics",
-      "description": "The Boston Celtics are trending as they face the San Antonio Spurs in the NBA Cup Championship game.",
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "#SmackDown",
+      "description": "WWE SmackDown is trending ahead of Wrestlepalooza 2026, featuring a match between Cody Rhodes and Baron Corbin and a shocking partner reveal for Seth Rollins.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.0zvCAB5hAnfYOa4NCRjVaA?r=0&pid=Api",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.iHBWsjU7GWUIaA_65G4b8AHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-12T01:23:42Z",
       "first_seen": "2026-12-12T01:23:42Z",
       "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
+      "last_seen": "2026-12-12T02:23:35Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -210,42 +294,8 @@
       "extra": {}
     },
     {
-      "id": "piers-morgan",
-      "rank": 6,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 6
-        }
-      ],
-      "rank_change": 5,
-      "is_new": false,
-      "topic": "Piers Morgan",
-      "description": "Piers Morgan is trending following interviews and commentary regarding political figures, public disputes, and upcoming boxing matches.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.rOoE5mQCfaZyg_BdhDrFJgHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T00:23:34Z",
-      "first_seen": "2026-12-12T00:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "kaiden-fitterer",
-      "rank": 7,
+      "rank": 8,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -260,12 +310,16 @@
         {
           "t": "2026-12-12T01:23:42Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 8
         }
       ],
-      "rank_change": -3,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Kaiden Fitterer",
-      "description": "Reports have identified Kaiden Fitterer as the suspect in the deadly targeted shooting at a Milwaukee mosque.",
+      "description": "Kaiden Fitterer is trending after being identified as the 19-year-old suspect in the deadly, targeted shooting at a Milwaukee mosque.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.f3oOIr-CeiimX1dr9zmxhwHaEK&pid=15.1",
@@ -274,7 +328,7 @@
       "started_trending": "2026-12-11T23:23:40Z",
       "first_seen": "2026-12-11T23:23:40Z",
       "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
+      "last_seen": "2026-12-12T02:23:35Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -282,63 +336,195 @@
       "extra": {}
     },
     {
-      "id": "vanhouter",
-      "rank": 8,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "id": "nbacup",
+      "rank": 9,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
       "rank_history": [
         {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 4
+          "t": "2026-12-12T01:23:42Z",
+          "r": 13
         },
         {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 8
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Vanhouter",
-      "description": "American heavyweight prospect Da'Mazion Vanhouter is trending following an upset defeat against veteran Michael Essomba.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.1kpv9h0gNPQn7uT1sx3hUw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T00:23:34Z",
-      "first_seen": "2026-12-12T00:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "smackdown",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T01:23:42Z",
+          "t": "2026-12-12T02:23:35Z",
           "r": 9
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#SmackDown",
-      "description": "WWE SmackDown is trending on social media as fans discuss results, surprises, and previews ahead of Wrestlepalooza.",
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "#NBACup",
+      "description": "The NBA Cup is trending as the Boston Celtics and San Antonio Spurs face off in a close championship battle at Hinkle Fieldhouse.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.iHBWsjU7GWUIaA_65G4b8AHaEK?r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.eyfkCkl61dI/c2ibcKlWdQ&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-12T01:23:42Z",
       "first_seen": "2026-12-12T01:23:42Z",
       "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "aaron-fox",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Aaron Fox",
+      "description": "De'Aaron Fox is trending as he prepares to play for the San Antonio Spurs in the NBA Cup Championship against the Boston Celtics.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.imjlvfzGmTrN9iKA23OiogHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T02:23:35Z",
+      "first_seen": "2026-12-12T02:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "michael-buffer",
+      "rank": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 11
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Michael Buffer",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-12T02:23:35Z",
+      "first_seen": "2026-12-12T02:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mosque",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Mosque",
+      "description": "A Milwaukee mosque is trending after a gunman in tactical gear opened fire in a targeted attack, leaving multiple people dead and wounded.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.OyITUL9/cQbHQh410/Hz8g&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T02:23:35Z",
+      "first_seen": "2026-12-12T02:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "piers-morgan",
+      "rank": 13,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-12T00:23:34Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-12T01:23:42Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 13
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Piers Morgan",
+      "description": "Piers Morgan is trending following his joint interview with Dana White and Eddie Hearn ahead of the Tyson Fury and Anthony Joshua boxing event.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.rOoE5mQCfaZyg_BdhDrFJgHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T00:23:34Z",
+      "first_seen": "2026-12-12T00:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "boxing",
+      "rank": 14,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-12-12T01:23:42Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 14
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "#Boxing",
+      "description": "Boxing is trending due to the major Tyson Fury vs. Anthony Joshua fight on Netflix and President Donald Trump signing the Muhammad Ali American Boxing Revival Act of 2026 into law.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.DLcSH_-5-EaKKB1PRiENhQHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T01:23:42Z",
+      "first_seen": "2026-12-12T01:23:42Z",
+      "published": null,
+      "last_seen": "2026-12-12T02:23:35Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -347,7 +533,7 @@
     },
     {
       "id": "islamophobia",
-      "rank": 10,
+      "rank": 15,
       "previous_rank": 7,
       "rank_4h_ago": 7,
       "rank_history": [
@@ -358,12 +544,16 @@
         {
           "t": "2026-12-12T01:23:42Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 15
         }
       ],
-      "rank_change": -3,
+      "rank_change": -8,
       "is_new": false,
       "topic": "Islamophobia",
-      "description": "Islamophobia is trending on social media following a deadly targeted attack at a Milwaukee mosque and a surge in anti-Muslim threats.",
+      "description": "Islamophobia is trending as lawmakers and officials condemn the deadly targeted shooting at a Milwaukee mosque and denounce anti-Muslim hate.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.FbMdpfZEUL_sdZtUh7QIqQHaD4?r=0&pid=Api",
@@ -372,50 +562,144 @@
       "started_trending": "2026-12-12T00:23:34Z",
       "first_seen": "2026-12-12T00:23:34Z",
       "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "essomba",
-      "rank": 11,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
+      "id": "wonderwall",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Wonderwall",
+      "description": "Wonderwall is trending after Maya Jama sang the song and danced as Anthony Joshua walked out for his fight against Tyson Fury.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.1i30hgP67R81bvS-8b2_TQHaKx?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T02:23:35Z",
+      "first_seen": "2026-12-12T02:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jason-statham",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Jason Statham",
+      "description": "Jason Statham is trending after his new R-rated action thriller became the #1 most-watched movie on Amazon Prime Video.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.AodUqw0KQmSq14YzFpJ3wQHaEL?pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T02:23:35Z",
+      "first_seen": "2026-12-12T02:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jake-lang",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Jake Lang",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-12T02:23:35Z",
+      "first_seen": "2026-12-12T02:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "vanhouter",
+      "rank": 19,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
       "rank_history": [
         {
           "t": "2026-12-12T00:23:34Z",
-          "r": 5
+          "r": 4
         },
         {
           "t": "2026-12-12T01:23:42Z",
-          "r": 11
+          "r": 8
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 19
         }
       ],
-      "rank_change": -6,
+      "rank_change": -15,
       "is_new": false,
-      "topic": "Essomba",
-      "description": "Michael Essomba is trending after pulling off an upset victory against American heavyweight prospect Da'Mazion Vanhouter.",
+      "topic": "Vanhouter",
+      "description": "Da'Mazion Vanhouter is trending after suffering an upset defeat against veteran Michael Essomba on the Tyson Fury vs. Anthony Joshua undercard.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.2mLR4tcDGHYa/2zaiv8hiQ&r=0&pid=Api",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.1kpv9h0gNPQn7uT1sx3hUw&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-12T00:23:34Z",
       "first_seen": "2026-12-12T00:23:34Z",
       "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "mark-kelly",
-      "rank": 12,
+      "rank": 20,
       "previous_rank": 14,
       "rank_4h_ago": 14,
       "rank_history": [
@@ -442,12 +726,16 @@
         {
           "t": "2026-12-12T01:23:42Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-12T02:23:35Z",
+          "r": 20
         }
       ],
-      "rank_change": 2,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Mark Kelly",
-      "description": "A federal appeals court ruled that the Pentagon's efforts to punish Senator Mark Kelly over troop remarks were unlawful.",
+      "description": "Senator Mark Kelly is trending after an appeals court ruled that the Pentagon's efforts to punish him over troop remarks were unlawful.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIF.d2ixYPdxGybVKNbA2mFAzQ?r=0&pid=Api",
@@ -456,292 +744,10 @@
       "started_trending": "2026-12-11T19:23:35Z",
       "first_seen": "2026-12-11T19:23:35Z",
       "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nbacup",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#NBACup",
-      "description": "The NBA Cup is trending as the Boston Celtics and San Antonio Spurs battle for the 2026 championship title.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.eyfkCkl61dI/c2ibcKlWdQ&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T01:23:42Z",
-      "first_seen": "2026-12-12T01:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "boxing",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#boxing",
-      "description": "The sport of boxing is drawing significant attention on social media following major fight cards and the signing of new legislation.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.DLcSH_-5-EaKKB1PRiENhQHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T01:23:42Z",
-      "first_seen": "2026-12-12T01:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "doechii",
-      "rank": 15,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
-      "rank_history": [
-        {
-          "t": "2026-12-11T20:23:36Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-11T21:23:36Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-11T22:23:47Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-11T23:23:40Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "Doechii",
-      "description": "Singer Gotye has filed a lawsuit against rapper Doechii seeking $10 million over an unauthorized sample in her song 'Anxiety'.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.ofFGJf1ueJvVygaGcZv5WQHaFS?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-11T20:23:36Z",
-      "first_seen": "2026-12-11T20:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "gotye",
-      "rank": 16,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-11T20:23:36Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-11T21:23:36Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-11T22:23:47Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-11T23:23:40Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -11,
-      "is_new": false,
-      "topic": "Gotye",
-      "description": "Gotye is trending after filing a $10 million lawsuit against rapper Doechii over a sample used in her track 'Anxiety'.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.I-O0agawqhNrmQ4laEMM5wHaHa&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-11T20:23:36Z",
-      "first_seen": "2026-12-11T20:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "laura-loomer",
-      "rank": 17,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Laura Loomer",
-      "description": "Laura Loomer is trending on social media after escalating public attacks on JD Vance as he eyes a White House run.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.W0nCFszjegY0ceddD8absQHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T00:23:34Z",
-      "first_seen": "2026-12-12T00:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "punch",
-      "rank": 18,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-11T20:23:36Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-11T21:23:36Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-11T22:23:47Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-11T23:23:40Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -14,
-      "is_new": false,
-      "topic": "Punch",
-      "description": "Punch the viral monkey who clutched a stuffed orangutan has died at 16 months old from a parasitic infection.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.3SfH1I6VuKdbkcBw2Ye_EgHaE6&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-11T11:23:35Z",
-      "first_seen": "2026-12-11T11:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 14,
-      "volume": "14hr trend",
-      "volume_value": 14,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "weis",
-      "rank": 19,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-12-11T23:23:40Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-12T00:23:34Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-12T01:23:42Z",
-          "r": 19
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Weis",
-      "description": "Charlie Weis Jr. is trending after reportedly leaving his role at LSU to become the offensive coordinator at Alabama.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.fKBAkLmYG2lOgBddSzGT6A?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-11T23:23:40Z",
-      "first_seen": "2026-12-11T23:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-12T01:23:42Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-12T02:23:35Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     }
