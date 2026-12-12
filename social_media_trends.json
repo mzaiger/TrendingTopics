@@ -1,57 +1,31 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-12T19:26:06Z",
+  "updated": "2026-12-12T20:25:52Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 18,
   "items": [
     {
-      "id": "palmer",
-      "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 1
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Palmer",
-      "description": "Palmer is trending after a series of sports updates, including high school basketball performances, local municipal decisions, and a clubhouse fire.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-12T19:23:35Z",
-      "first_seen": "2026-12-12T19:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "chelsea",
-      "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 1,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-12T19:23:35Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "Chelsea",
-      "description": "Chelsea is trending due to their Premier League match against Manchester City, featuring lineup announcements and live commentary on social media.",
+      "description": "Chelsea drew 3-3 against Manchester City in a Premier League match featuring VAR drama and a bizarre own goal.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th?id=OIF.go3U7OHBUzEhZufKpEy/yw&r=0&pid=Api",
@@ -60,7 +34,71 @@
       "started_trending": "2026-12-12T19:23:35Z",
       "first_seen": "2026-12-12T19:23:35Z",
       "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "go-army",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Go Army",
+      "description": "The annual Army-Navy college football game is trending as fans discuss team uniforms, predictions, and President Trump's scheduled attendance.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.aTnNTG6sCnpjhLtsGZ9EGQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T20:23:34Z",
+      "first_seen": "2026-12-12T20:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "palmer",
+      "rank": 3,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
+      "rank_history": [
+        {
+          "t": "2026-12-12T19:23:35Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 3
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Palmer",
+      "description": "Players like Cole Palmer and Morgan Rogers started for Chelsea against Manchester City despite a hotel incident earlier in the day.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.Ps9_HISJj6_NqLuG2CuDAQHaE5&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T19:23:35Z",
+      "first_seen": "2026-12-12T19:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -69,7 +107,7 @@
     },
     {
       "id": "welbeck",
-      "rank": 3,
+      "rank": 4,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -80,42 +118,50 @@
         {
           "t": "2026-12-12T19:23:35Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 4
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Welbeck",
-      "description": "Danny Welbeck is trending on social media after being subbed off shortly after coming on during Chelsea's match against Manchester City.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.HlnCHbqZ4hz9FXP1bc2rBgEsCo&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-12T18:23:33Z",
       "first_seen": "2026-12-12T18:23:33Z",
       "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "dior-johnson",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 5,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
       "rank_history": [
         {
           "t": "2026-12-12T19:23:35Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 5
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -1,
+      "is_new": false,
       "topic": "Dior Johnson",
-      "description": "Dior Johnson and the Indiana men's basketball team are trending following their narrow 82-80 victory over UCF to improve to 12-0.",
+      "description": "UCF basketball player Dior Johnson scored 37 points in a narrow, dramatic loss to No. 15 Indiana.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.F8lxdzflah80BVl_Uka2mQHaEK?r=0&pid=Api",
@@ -124,348 +170,32 @@
       "started_trending": "2026-12-12T19:23:35Z",
       "first_seen": "2026-12-12T19:23:35Z",
       "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
+      "last_seen": "2026-12-12T20:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "go-navy",
-      "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 5
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Go Navy",
-      "description": "The U.S. Navy is trending on social media following the establishment of a new 9th Fleet for strategic nuclear deterrence and high-speed submarine sea trials.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.joG2-Enc6vW1Sfr86WqXWgHaEo?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T19:23:35Z",
-      "first_seen": "2026-12-12T19:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "estevao",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 6
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Estevao",
-      "description": "Estêvão is trending as social media discusses his place on the bench in Chelsea's predicted lineup against Manchester City.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.xxN32bd9YOL4FQYEbfq0DQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T19:23:35Z",
-      "first_seen": "2026-12-12T19:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "elliot-anderson",
-      "rank": 7,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 7
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Elliot Anderson",
-      "description": "Elliot Anderson is trending on social media after providing a brilliant assist that put Manchester City ahead against Chelsea.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.A3CLKvKwcRZcEgYsVB9ZTAHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T19:23:35Z",
-      "first_seen": "2026-12-12T19:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "emegha",
-      "rank": 8,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-12T18:23:33Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 8
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Emegha",
-      "description": "Emmanuel Emegha is trending after suffering a thigh injury and being forced off just minutes into Chelsea's match against Manchester City.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.Yj-f2qO9imV96-bQg4x2mQHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T18:23:33Z",
-      "first_seen": "2026-12-12T18:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mciche",
-      "rank": 9,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-12T18:23:33Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 9
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "#MCICHE",
-      "description": "The hashtag #MCICHE is trending as fans on social media follow live updates, TV channels, and streaming info for the Premier League match between Manchester City and Chelsea.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.jGZwQiryb67cLmb9NW4jAQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T18:23:33Z",
-      "first_seen": "2026-12-12T18:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "adeyemi",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Adeyemi",
-      "description": "Tomi Adeyemi is trending on social media after apologizing for her book's film adaptation, alongside unrelated sports news involving Malaga and Barcelona.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.iUywlRIBqdJOqzn1YhO5AA?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T19:23:35Z",
-      "first_seen": "2026-12-12T19:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "georgetown",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Georgetown",
-      "description": "Georgetown is trending as college basketball fans discuss their matchup against North Carolina in the Tar Heels' first true road test.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.38poo_iJBYs3y0865Lt7sQHaFj?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T19:23:35Z",
-      "first_seen": "2026-12-12T19:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "guehi",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Guehi",
-      "description": "Marc Guéhi and Manchester City are trending as analysts and fans discuss team lineups and strategies ahead of their Premier League clash against Chelsea.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.niGyY3Q6lbNa54GETDj37gHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T19:23:35Z",
-      "first_seen": "2026-12-12T19:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "al-leong",
-      "rank": 13,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
-      "rank_history": [
-        {
-          "t": "2026-12-12T17:23:33Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-12T18:23:33Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Al Leong",
-      "description": "Al Leong is trending on social media following the death of the renowned martial artist and villain actor known for roles in 'Die Hard' and 'Lethal Weapon' at age 74.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.svKEGerTsLspKFybqBzVmQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T17:23:33Z",
-      "first_seen": "2026-12-12T17:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "bivol",
-      "rank": 14,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-12T18:23:33Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Bivol",
-      "description": "Dmitry Bivol is trending after defeating Callum Smith to successfully retain his light heavyweight world titles.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th?id=OIF.hxGtL/Ee7/bnPBo1j2YziQ&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T18:23:33Z",
-      "first_seen": "2026-12-12T18:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "colwill",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 6,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
       "rank_history": [
         {
           "t": "2026-12-12T19:23:35Z",
           "r": 15
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 6
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 9,
+      "is_new": false,
       "topic": "Colwill",
-      "description": "Levi Colwill is trending after scoring the decisive goal and receiving a booking for his celebration in Chelsea's 1-0 win over Manchester City.",
+      "description": "Levi Colwill scored a goal and later an own goal that rescued a 3-3 draw for Manchester City against Chelsea.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.p3Iq-ODuXo3-N1z0iK5jZgHaEK?r=0&pid=Api",
@@ -474,7 +204,7 @@
       "started_trending": "2026-12-12T19:23:35Z",
       "first_seen": "2026-12-12T19:23:35Z",
       "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
+      "last_seen": "2026-12-12T20:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -483,7 +213,7 @@
     },
     {
       "id": "jake-lang",
-      "rank": 16,
+      "rank": 7,
       "previous_rank": 15,
       "rank_4h_ago": 15,
       "rank_history": [
@@ -498,12 +228,16 @@
         {
           "t": "2026-12-12T19:23:35Z",
           "r": 16
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 7
         }
       ],
-      "rank_change": -1,
+      "rank_change": 8,
       "is_new": false,
       "topic": "Jake Lang",
-      "description": "Jake Lang is trending on social media after reportedly calling the Milwaukee mosque gunman a patriot.",
+      "description": "Far-right activist Jake Lang is planning a protest outside the Islamic Dawah Center following the Milwaukee mosque shooting.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIF.HIETBz1oyaKTWNFFAUwmeA?r=0&pid=Api",
@@ -512,71 +246,37 @@
       "started_trending": "2026-12-12T17:23:33Z",
       "first_seen": "2026-12-12T17:23:33Z",
       "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "fermin",
-      "rank": 17,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-12T18:23:33Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -13,
-      "is_new": false,
-      "topic": "Fermin",
-      "description": "Fermín López is trending after scoring a brace to help Barcelona take control in their match against Málaga.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.fze1Upbj00R80UGyR3l-kQHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-12T18:23:33Z",
-      "first_seen": "2026-12-12T18:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "xabi",
-      "rank": 18,
+      "id": "swayman",
+      "rank": 8,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-12T19:23:35Z",
-          "r": 18
+          "t": "2026-12-12T20:23:34Z",
+          "r": 8
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Xabi",
-      "description": "Xabi Alonso is trending as social media discusses his lineup choices, tactical decisions, and transfer admissions as manager for Chelsea's match against Manchester City.",
+      "topic": "Swayman",
+      "description": "Boston Bruins goaltender Jeremy Swayman is trending as he battles the New Jersey Devils in an NHL game.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.hh3bstq58h6uPPF9rALjVgHaE8?r=0&pid=Api",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.5K72lEPQxH1CV6lxzKczVAHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-12T19:23:35Z",
-      "first_seen": "2026-12-12T19:23:35Z",
+      "started_trending": "2026-12-12T20:23:34Z",
+      "first_seen": "2026-12-12T20:23:34Z",
       "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
+      "last_seen": "2026-12-12T20:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -584,29 +284,323 @@
       "extra": {}
     },
     {
-      "id": "emi-martinez",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "elliot-anderson",
+      "rank": 9,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
       "rank_history": [
         {
           "t": "2026-12-12T19:23:35Z",
-          "r": 19
+          "r": 7
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 9
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Emi Martinez",
-      "description": "Emi Martínez is trending following discussions on social media regarding his recovery from a fractured jaw, recent performances, and life at Chelsea.",
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Elliot Anderson",
+      "description": "Elliot Anderson put in an outstanding performance for Manchester City, providing a brilliant assist in their 3-3 draw with Chelsea.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.AZicsDerGIHsOAU6ctPDKw?r=0&pid=Api",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.A3CLKvKwcRZcEgYsVB9ZTAHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-12T19:23:35Z",
       "first_seen": "2026-12-12T19:23:35Z",
       "published": null,
-      "last_seen": "2026-12-12T19:23:35Z",
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kai-cenat",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Kai Cenat",
+      "description": "Streamer Kai Cenat signed a multi-year deal with Amazon to grow its creator entertainment business.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.0mI3KE0LOkQJg5/k9vnOog&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T20:23:34Z",
+      "first_seen": "2026-12-12T20:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "emegha",
+      "rank": 11,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
+      "rank_history": [
+        {
+          "t": "2026-12-12T18:23:33Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-12T19:23:35Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -9,
+      "is_new": false,
+      "topic": "Emegha",
+      "description": "Chelsea striker Emmanuel Emegha was forced off the pitch with a thigh injury early in the match against Manchester City.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.Yj-f2qO9imV96-bQg4x2mQHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T18:23:33Z",
+      "first_seen": "2026-12-12T18:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "estevao",
+      "rank": 12,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-12T19:23:35Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 12
+        }
+      ],
+      "rank_change": -6,
+      "is_new": false,
+      "topic": "Estevao",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-12T19:23:35Z",
+      "first_seen": "2026-12-12T19:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "adeyemi",
+      "rank": 13,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-12-12T19:23:35Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 13
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Adeyemi",
+      "description": "Karim Adeyemi scored a goal as Barcelona secured a thumping 6-0 win away against Málaga in La Liga.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.iUywlRIBqdJOqzn1YhO5AA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T19:23:35Z",
+      "first_seen": "2026-12-12T19:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "guehi",
+      "rank": 14,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-12T19:23:35Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 14
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Guehi",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-12T19:23:35Z",
+      "first_seen": "2026-12-12T19:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "western-michigan",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Western Michigan",
+      "description": "Brian Kelly was named the new head football coach at Western Michigan, returning the coach to the MAC.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.R2yK6uhtgCngb3h7mx1nYQ?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T20:23:34Z",
+      "first_seen": "2026-12-12T20:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "haaland",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Haaland",
+      "description": "Erling Haaland continued his hot streak by scoring a goal to help Manchester City draw 3-3 with Chelsea.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.pN2eWI0sgJq-M7u8UcRznAHaKA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T20:23:34Z",
+      "first_seen": "2026-12-12T20:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "balde",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Balde",
+      "description": "Barcelona left-back Alejandro Balde is drawing transfer interest from Italian clubs Juventus and Roma for January.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.zpgz78df35acBqvazd4YVgHaEs?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-12T20:23:34Z",
+      "first_seen": "2026-12-12T20:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "martinez",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-12T20:23:34Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Martinez",
+      "description": "May Martinez, the mother of murder victim Colleen Slemmer, has passed away in Florida months after watching her daughter's killer face failed lethal injections.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-12T20:23:34Z",
+      "first_seen": "2026-12-12T20:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-12T20:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
