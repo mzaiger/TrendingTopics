@@ -1,26 +1,52 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-13T10:25:00Z",
+  "updated": "2026-12-13T11:26:16Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 19,
   "items": [
     {
-      "id": "ufc335",
+      "id": "good-sunday",
       "rank": 1,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-13T10:23:32Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 5,
+      "is_new": false,
+      "topic": "Good Sunday",
+      "description": "Users are discussing weather forecasts and weekend plans as regions anticipate a nice Sunday followed by stormy conditions on Monday.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.DHhMj9rClpujkr6dOWwojw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-13T10:23:32Z",
+      "first_seen": "2026-12-13T10:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ufc335",
+      "rank": 2,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-13T04:23:34Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-13T05:23:33Z",
-          "r": 1
-        },
         {
           "t": "2026-12-13T06:23:32Z",
           "r": 1
@@ -40,12 +66,16 @@
         {
           "t": "2026-12-13T10:23:32Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 2
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "#UFC335",
-      "description": "Fans on social media are discussing UFC 335 following Diego Lopes' quick knockout win over Charles Oliveira to capture the BMF title.",
+      "description": "Fans are discussing the UFC 335 fight results, highlighted by Diego Lopes securing a quick knockout victory over Charles Oliveira to capture the BMF title.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.c3llkpXPrnLJ0uLMnoA/Iw&pid=15.1",
@@ -54,60 +84,10 @@
       "started_trending": "2026-12-13T00:23:35Z",
       "first_seen": "2026-12-13T00:23:35Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 9,
-      "volume": "9hr trend",
-      "volume_value": 9,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "diego-lopes",
-      "rank": 2,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-13T05:23:33Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-13T06:23:32Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-13T07:23:35Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-13T08:23:33Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-13T09:23:33Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-13T10:23:32Z",
-          "r": 2
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Diego Lopes",
-      "description": "Diego Lopes is trending on social media after scoring a first-round knockout against Charles Oliveira to win the BMF title at UFC 335.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.MsxBwqMpAS26DviSH47SAw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-13T05:23:33Z",
-      "first_seen": "2026-12-13T05:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 11,
+      "volume": "11hr trend",
+      "volume_value": 11,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -118,10 +98,6 @@
       "rank_4h_ago": 3,
       "rank_history": [
         {
-          "t": "2026-12-13T05:23:33Z",
-          "r": 3
-        },
-        {
           "t": "2026-12-13T06:23:32Z",
           "r": 3
         },
@@ -140,74 +116,58 @@
         {
           "t": "2026-12-13T10:23:32Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 3
         }
       ],
       "rank_change": 0,
       "is_new": false,
       "topic": "Charles",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-13T05:23:33Z",
-      "first_seen": "2026-12-13T05:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "pereira",
-      "rank": 4,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-13T05:23:33Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-13T06:23:32Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-13T07:23:35Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-13T08:23:33Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-13T09:23:33Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-13T10:23:32Z",
-          "r": 4
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Pereira",
-      "description": "Alex Pereira is trending on social media after scoring a brutal first-round knockout win over Sergei Pavlovich at UFC 335.",
+      "description": "Social media users are discussing recent sports and news events involving figures named Charles, including Charles Oliveira's match at UFC 335 and Hornets coach Charles Lee.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.82MiKLuhsGEnCG2Ypgcc-gHaE8&pid=15.1",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.uxQ7Wp11cilH9bg1vwRsLAHaJQ&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-13T05:23:33Z",
       "first_seen": "2026-12-13T05:23:33Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "lopes",
+      "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 4
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Lopes",
+      "description": "Fans are reacting to Diego Lopes scoring a quick first-round knockout against Charles Oliveira at UFC 335 to win the BMF title.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.d-DtccDVyT6vfj1Td3onYQHaJ4&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-13T11:23:44Z",
+      "first_seen": "2026-12-13T11:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -236,12 +196,16 @@
         {
           "t": "2026-12-13T10:23:32Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 5
         }
       ],
       "rank_change": 0,
       "is_new": false,
       "topic": "Lara",
-      "description": "Erislandy Lara is trending on social media after successfully defending his WBA middleweight title with a 10th-round knockout against Tim Tszyu.",
+      "description": "Boxing fans are reacting to Erislandy Lara's spectacular 10th-round knockout win against Tim Tszyu to successfully defend his WBA middleweight title.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.X/AqrAcCwzJrTzB/0kK/YA&pid=15.1",
@@ -250,53 +214,119 @@
       "started_trending": "2026-12-13T06:23:32Z",
       "first_seen": "2026-12-13T06:23:32Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "good-sunday",
+      "id": "pereira",
       "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
       "rank_history": [
         {
+          "t": "2026-12-13T06:23:32Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-13T07:23:35Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-13T08:23:33Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-13T09:23:33Z",
+          "r": 4
+        },
+        {
           "t": "2026-12-13T10:23:32Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
           "r": 6
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Good Sunday",
-      "description": "",
-      "description_source": "no_info",
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Pereira",
+      "description": "Combat sports fans are talking about Alex Pereira's brutal first-round knockout win over Sergei Pavlovich in their heavyweight bout at UFC 335.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-13T10:23:32Z",
-      "first_seen": "2026-12-13T10:23:32Z",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.82MiKLuhsGEnCG2Ypgcc-gHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-13T05:23:33Z",
+      "first_seen": "2026-12-13T05:23:33Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "gane",
+      "rank": 7,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-13T06:23:32Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-13T07:23:35Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-13T08:23:33Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-13T09:23:33Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-13T10:23:32Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 7
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
+      "topic": "Gane",
+      "description": "Fans are discussing post-fight callouts and potential matchups after UFC 335, following Alex Pereira's knockout win and his reported preference for a rematch against Ciryl Gane over Josh Hokit.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.I4Y08TwOxVa2lMTAe-HONAHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-13T05:23:33Z",
+      "first_seen": "2026-12-13T05:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "volk",
-      "rank": 7,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
+      "rank": 8,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
       "rank_history": [
-        {
-          "t": "2026-12-13T05:23:33Z",
-          "r": 13
-        },
         {
           "t": "2026-12-13T06:23:32Z",
           "r": 10
@@ -316,9 +346,13 @@
         {
           "t": "2026-12-13T10:23:32Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 8
         }
       ],
-      "rank_change": 3,
+      "rank_change": 0,
       "is_new": false,
       "topic": "Volk",
       "description": "",
@@ -330,114 +364,52 @@
       "started_trending": "2026-12-13T05:23:33Z",
       "first_seen": "2026-12-13T05:23:33Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "gane",
-      "rank": 8,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-13T05:23:33Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-13T06:23:32Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-13T07:23:35Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-13T08:23:33Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-13T09:23:33Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-13T10:23:32Z",
-          "r": 8
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Gane",
-      "description": "Ciryl Gane is trending on social media as Alex Pereira has expressed interest in a rematch with him following UFC 335.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.I4Y08TwOxVa2lMTAe-HONAHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-13T05:23:33Z",
-      "first_seen": "2026-12-13T05:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "heisman",
+      "id": "happybirthdaytaylor",
       "rank": 9,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
       "rank_history": [
         {
-          "t": "2026-12-13T04:23:34Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-13T05:23:33Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-13T06:23:32Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-13T07:23:35Z",
-          "r": 7
-        },
-        {
           "t": "2026-12-13T08:23:33Z",
-          "r": 7
+          "r": 18
         },
         {
           "t": "2026-12-13T09:23:33Z",
-          "r": 8
+          "r": 12
         },
         {
           "t": "2026-12-13T10:23:32Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
           "r": 9
         }
       ],
-      "rank_change": -3,
+      "rank_change": 9,
       "is_new": false,
-      "topic": "Heisman",
-      "description": "Ohio State wide receiver Jeremiah Smith is trending on social media after capping a historic season by winning the Heisman Trophy.",
+      "topic": "#HappyBirthdayTaylor",
+      "description": "Fans are celebrating Taylor Swift's birthday on social media as the award-winning artist turns 37 years old.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.3EDOJ0t20aUpOEJr6GGdFw?r=0&pid=Api",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.RKvcOl5LnL6iv68HZpVmxQ&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-13T02:23:33Z",
-      "first_seen": "2026-12-13T02:23:33Z",
+      "started_trending": "2026-12-13T08:23:33Z",
+      "first_seen": "2026-12-13T08:23:33Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -458,12 +430,16 @@
         {
           "t": "2026-12-13T10:23:32Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 10
         }
       ],
       "rank_change": 2,
       "is_new": false,
       "topic": "#Toonami",
-      "description": "Fans on social media are discussing Toonami as an episode of Gachiakuta airs on the programming block.",
+      "description": "Fans are posting and discussing the latest episode of Gachiakuta airing on Toonami.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.RY3YK3FZYtfeNMxnByzGRwHaHa&pid=15.1",
@@ -472,54 +448,16 @@
       "started_trending": "2026-12-13T08:23:33Z",
       "first_seen": "2026-12-13T08:23:33Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "happybirthdaytaylor",
-      "rank": 11,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
-      "rank_history": [
-        {
-          "t": "2026-12-13T08:23:33Z",
-          "r": 18
-        },
-        {
-          "t": "2026-12-13T09:23:33Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-13T10:23:32Z",
-          "r": 11
-        }
-      ],
-      "rank_change": 7,
-      "is_new": false,
-      "topic": "#HappyBirthdayTaylor",
-      "description": "Taylor Swift is trending on social media as fans and users celebrate her birthday.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.RKvcOl5LnL6iv68HZpVmxQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-13T08:23:33Z",
-      "first_seen": "2026-12-13T08:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "sergei",
-      "rank": 12,
+      "rank": 11,
       "previous_rank": 9,
       "rank_4h_ago": 9,
       "rank_history": [
@@ -538,12 +476,16 @@
         {
           "t": "2026-12-13T10:23:32Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 11
         }
       ],
-      "rank_change": -3,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Sergei",
-      "description": "Sergei Pavlovich is trending on social media after suffering a knockout loss to Alex Pereira at UFC 335.",
+      "description": "Fans are discussing Sergei Pavlovich's heavyweight fight against Alex Pereira at UFC 335, where Pereira secured a knockout victory.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIF.bCWbN7GCMFAS9FrJ7SvV7g?r=0&pid=Api",
@@ -552,16 +494,16 @@
       "started_trending": "2026-12-13T07:23:35Z",
       "first_seen": "2026-12-13T07:23:35Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "pro-100",
-      "rank": 13,
+      "rank": 12,
       "previous_rank": 16,
       "rank_4h_ago": 16,
       "rank_history": [
@@ -580,9 +522,13 @@
         {
           "t": "2026-12-13T10:23:32Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 12
         }
       ],
-      "rank_change": 3,
+      "rank_change": 4,
       "is_new": false,
       "topic": "Pro 100",
       "description": "",
@@ -594,23 +540,19 @@
       "started_trending": "2026-12-13T07:23:35Z",
       "first_seen": "2026-12-13T07:23:35Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "hokit",
-      "rank": 14,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
+      "rank": 13,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
       "rank_history": [
-        {
-          "t": "2026-12-13T05:23:33Z",
-          "r": 15
-        },
         {
           "t": "2026-12-13T06:23:32Z",
           "r": 15
@@ -630,12 +572,16 @@
         {
           "t": "2026-12-13T10:23:32Z",
           "r": 14
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 13
         }
       ],
-      "rank_change": 1,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Hokit",
-      "description": "Josh Hokit is trending on social media after reacting to Alex Pereira's UFC 335 knockout and calling for a BMF title fight.",
+      "description": "Social media users are discussing Josh Hokit's reaction to UFC 335, his callout for a BMF title fight against Alex Pereira, and Pereira's response.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.W351nFlCKcIO5esiu2hQ3g&pid=15.1",
@@ -644,7 +590,53 @@
       "started_trending": "2026-12-13T05:23:33Z",
       "first_seen": "2026-12-13T05:23:33Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mick-jagger",
+      "rank": 14,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
+      "rank_history": [
+        {
+          "t": "2026-12-13T07:23:35Z",
+          "r": 18
+        },
+        {
+          "t": "2026-12-13T08:23:33Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-13T09:23:33Z",
+          "r": 18
+        },
+        {
+          "t": "2026-12-13T10:23:32Z",
+          "r": 17
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 14
+        }
+      ],
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "Mick Jagger",
+      "description": "Viewers are reacting to Mick Jagger's surprise appearance on Saturday Night Live, where he dressed in drag to play the Virgin Mary's mother in a Nativity sketch.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.aitV13sUUi8MPcTI7qjEmwHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-13T07:23:35Z",
+      "first_seen": "2026-12-13T07:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-13T11:23:44Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -652,15 +644,49 @@
       "extra": {}
     },
     {
-      "id": "poatan",
+      "id": "tibo",
       "rank": 15,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
+      "previous_rank": 19,
+      "rank_4h_ago": 19,
       "rank_history": [
         {
-          "t": "2026-12-13T05:23:33Z",
-          "r": 7
+          "t": "2026-12-13T09:23:33Z",
+          "r": 19
         },
+        {
+          "t": "2026-12-13T10:23:32Z",
+          "r": 18
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 15
+        }
+      ],
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "Tibo",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-13T09:23:33Z",
+      "first_seen": "2026-12-13T09:23:33Z",
+      "published": null,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "poatan",
+      "rank": 16,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
         {
           "t": "2026-12-13T06:23:32Z",
           "r": 9
@@ -680,12 +706,16 @@
         {
           "t": "2026-12-13T10:23:32Z",
           "r": 15
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 16
         }
       ],
       "rank_change": -6,
       "is_new": false,
       "topic": "Poatan",
-      "description": "Alex Pereira is trending on social media under his nickname Poatan following his impressive knockout win over Sergei Pavlovich at UFC 335.",
+      "description": "MMA fans are reacting online after Alex Pereira returned with a dominant and terrifying knockout victory over Sergei Pavlovich at UFC 335.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.82MiKLuhsGEnCG2Ypgcc-gHaE8&pid=15.1",
@@ -694,138 +724,32 @@
       "started_trending": "2026-12-13T05:23:33Z",
       "first_seen": "2026-12-13T05:23:33Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "otsu",
-      "rank": 16,
-      "previous_rank": 17,
-      "rank_4h_ago": 17,
-      "rank_history": [
-        {
-          "t": "2026-12-13T09:23:33Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-13T10:23:32Z",
-          "r": 16
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Otsu",
-      "description": "",
-      "description_source": "",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-13T09:23:33Z",
-      "first_seen": "2026-12-13T09:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mick-jagger",
-      "rank": 17,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
-      "rank_history": [
-        {
-          "t": "2026-12-13T07:23:35Z",
-          "r": 18
-        },
-        {
-          "t": "2026-12-13T08:23:33Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-13T09:23:33Z",
-          "r": 18
-        },
-        {
-          "t": "2026-12-13T10:23:32Z",
-          "r": 17
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Mick Jagger",
-      "description": "Mick Jagger is trending on social media after making a surprise appearance on Saturday Night Live in drag as the Virgin Mary's mother during a nativity sketch.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.aitV13sUUi8MPcTI7qjEmwHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-13T07:23:35Z",
-      "first_seen": "2026-12-13T07:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tibo",
-      "rank": 18,
-      "previous_rank": 19,
-      "rank_4h_ago": 19,
-      "rank_history": [
-        {
-          "t": "2026-12-13T09:23:33Z",
-          "r": 19
-        },
-        {
-          "t": "2026-12-13T10:23:32Z",
-          "r": 18
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Tibo",
-      "description": "",
-      "description_source": "",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-13T09:23:33Z",
-      "first_seen": "2026-12-13T09:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "brunson",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 17,
+      "previous_rank": 19,
+      "rank_4h_ago": 19,
       "rank_history": [
         {
           "t": "2026-12-13T10:23:32Z",
           "r": 19
+        },
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 17
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 2,
+      "is_new": false,
       "topic": "Brunson",
-      "description": "Jalen Brunson is trending on social media after scoring a team-high 24 points in the Knicks' loss to the Heat.",
+      "description": "Basketball fans are discussing Jalen Brunson's performance after he scored 24 points in a narrow defeat against the Heat.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.uMW9OvfnH8s9xmPcRsy/Pw&pid=15.1",
@@ -834,7 +758,67 @@
       "started_trending": "2026-12-13T10:23:32Z",
       "first_seen": "2026-12-13T10:23:32Z",
       "published": null,
-      "last_seen": "2026-12-13T10:23:32Z",
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "giannis",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Giannis",
+      "description": "Basketball fans are talking about Giannis Antetokounmpo after he helped lead his team to a statement victory over the Knicks.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.oyZB5UMFS6BdRE9sJpi4EAHaFe&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-13T11:23:44Z",
+      "first_seen": "2026-12-13T11:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-13T11:23:44Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "charlo",
+      "rank": 19,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-13T11:23:44Z",
+          "r": 19
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Charlo",
+      "description": "Boxing fans are discussing Jermell Charlo's return to the ring after a three-year absence, capped off by a devastating knockout win over Brock Jarvis.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.lwseOgEkn6njYBguBYLbqAHaE7?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-13T11:23:44Z",
+      "first_seen": "2026-12-13T11:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-13T11:23:44Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
