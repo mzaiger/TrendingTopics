@@ -1,15 +1,153 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-14T15:26:25Z",
+  "updated": "2026-12-14T16:26:24Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 17,
+  "count": 18,
   "items": [
     {
-      "id": "good-monday",
+      "id": "joseph",
       "rank": 1,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-14T10:23:46Z",
+          "r": 18
+        },
+        {
+          "t": "2026-12-14T11:23:45Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-14T12:23:35Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-14T13:23:35Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-14T14:23:51Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-14T15:23:45Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 11,
+      "is_new": false,
+      "topic": "Joseph",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-14T10:23:46Z",
+      "first_seen": "2026-12-14T10:23:46Z",
+      "published": null,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ten-commandments",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Ten Commandments",
+      "description": "The U.S. Supreme Court has rejected challenges and left in place state laws requiring the display of the Ten Commandments in public school classrooms.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.mn3TOShYhcosjL_vo3cUtwHaHa&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-14T16:23:36Z",
+      "first_seen": "2026-12-14T16:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "talarico",
+      "rank": 3,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-14T10:23:46Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-14T11:23:45Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-14T12:23:35Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-14T13:23:35Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-14T14:23:51Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-14T15:23:45Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 8,
+      "is_new": false,
+      "topic": "Talarico",
+      "description": "Texas politician James Talarico sparked backlash and media discussion after claiming in a Christmas speech that ICE would detain baby Jesus today.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.pskZGje_tNQL6h29P845TQHaJb?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-14T09:23:35Z",
+      "first_seen": "2026-12-14T09:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "good-monday",
+      "rank": 4,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -36,61 +174,15 @@
         {
           "t": "2026-12-14T15:23:45Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 4
         }
       ],
-      "rank_change": 0,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Good Monday",
-      "description": "Users are discussing various Monday routines, newsletters, winter weather updates, and public transit delays.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.0Rw6uu93ex9oxpS5skVjXgHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-14T10:23:46Z",
-      "first_seen": "2026-12-14T10:23:46Z",
-      "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "joseph",
-      "rank": 2,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-14T10:23:46Z",
-          "r": 18
-        },
-        {
-          "t": "2026-12-14T11:23:45Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-14T12:23:35Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-14T13:23:35Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-14T14:23:51Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-14T15:23:45Z",
-          "r": 2
-        }
-      ],
-      "rank_change": 9,
-      "is_new": false,
-      "topic": "Joseph",
       "description": "",
       "description_source": "no_info",
       "url": "",
@@ -100,68 +192,18 @@
       "started_trending": "2026-12-14T10:23:46Z",
       "first_seen": "2026-12-14T10:23:46Z",
       "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "talarico",
-      "rank": 3,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-14T10:23:46Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-14T11:23:45Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-14T12:23:35Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-14T13:23:35Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-14T14:23:51Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-14T15:23:45Z",
-          "r": 3
-        }
-      ],
-      "rank_change": 7,
-      "is_new": false,
-      "topic": "Talarico",
-      "description": "James Talarico is generating online discussion after stating in a Christmas speech that ICE would detain Jesus, Mary, and Joseph in America today.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.pskZGje_tNQL6h29P845TQHaJb?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-14T09:23:35Z",
-      "first_seen": "2026-12-14T09:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "victory-monday",
-      "rank": 4,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
+      "rank": 5,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
           "t": "2026-12-14T11:23:45Z",
@@ -182,21 +224,25 @@
         {
           "t": "2026-12-14T15:23:45Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 5
         }
       ],
-      "rank_change": 9,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Victory Monday",
-      "description": "",
-      "description_source": "no_info",
+      "description": "Sports fans on social media are celebrating Victory Mondays following recent wins by NFL teams like the Los Angeles Chargers and the San Francisco 49ers.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.FlGq8kUGsZaJrgARw5jE1w&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-14T11:23:45Z",
       "first_seen": "2026-12-14T11:23:45Z",
       "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
+      "last_seen": "2026-12-14T16:23:36Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -205,19 +251,23 @@
     },
     {
       "id": "acernitro",
-      "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 6,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
       "rank_history": [
         {
           "t": "2026-12-14T15:23:45Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 6
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -1,
+      "is_new": false,
       "topic": "#AcerNitro",
-      "description": "Gamers and tech enthusiasts are discussing comparisons between the Katana 15 HX and Nitro V 16S AI laptops, which both cap at the RTX 5070.",
+      "description": "Acer is currently giving away a Nitro V 16 AI gaming laptop featuring a custom Forza Horizon 6 skin.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.SfGPZTsAisuBJncAeIleGQHaF1&pid=15.1",
@@ -226,7 +276,7 @@
       "started_trending": "2026-12-14T15:23:45Z",
       "first_seen": "2026-12-14T15:23:45Z",
       "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
+      "last_seen": "2026-12-14T16:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -235,19 +285,23 @@
     },
     {
       "id": "forzahorizon6",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 7,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
           "t": "2026-12-14T15:23:45Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 7
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -1,
+      "is_new": false,
       "topic": "#ForzaHorizon6",
-      "description": "Fans are buzzing about Forza Horizon 6 as details emerge regarding its upcoming 'Racers Paradise' expansion in Okinawa, featuring Sung Kang as an island big boss.",
+      "description": "Gamers are discussing Forza Horizon 6 following new gameplay reveals and details regarding its Okinawa expansion, titled Racers Paradise.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.gnCVl3fpLPHtH718La58LQHaHa&pid=15.1",
@@ -256,7 +310,37 @@
       "started_trending": "2026-12-14T15:23:45Z",
       "first_seen": "2026-12-14T15:23:45Z",
       "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "wweraw",
+      "rank": 8,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 8
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#WWERaw",
+      "description": "Fans are reacting to the latest WWE Raw episode featuring John Cena, a Bloodline return, and updates on wrestler injuries.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.aKOocynoxRMp4kPeV6zqTgHaE0&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-14T16:23:36Z",
+      "first_seen": "2026-12-14T16:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-14T16:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -265,7 +349,7 @@
     },
     {
       "id": "bethlehem",
-      "rank": 7,
+      "rank": 9,
       "previous_rank": 16,
       "rank_4h_ago": 16,
       "rank_history": [
@@ -280,30 +364,34 @@
         {
           "t": "2026-12-14T15:23:45Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 9
         }
       ],
-      "rank_change": 9,
+      "rank_change": 7,
       "is_new": false,
       "topic": "Bethlehem",
-      "description": "",
-      "description_source": "no_info",
+      "description": "Local news features Bethlehem sports teams starting their winter seasons and the Bethlehem Flame of Peace being delivered to Kyiv.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.yxD0lOX_ihHDSALdi6c-YAHaE8?pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-14T13:23:35Z",
       "first_seen": "2026-12-14T13:23:35Z",
       "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "herod",
-      "rank": 8,
+      "rank": 10,
       "previous_rank": 12,
       "rank_4h_ago": 12,
       "rank_history": [
@@ -314,21 +402,221 @@
         {
           "t": "2026-12-14T15:23:45Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 10
         }
       ],
-      "rank_change": 4,
+      "rank_change": 2,
       "is_new": false,
       "topic": "Herod",
-      "description": "Discussions are trending around Jim Caviezel's new Christmas thriller film and his remarks on Hollywood refusing to touch his anti-abortion project.",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-14T14:23:51Z",
+      "first_seen": "2026-12-14T14:23:51Z",
+      "published": null,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "doral",
+      "rank": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 11
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Doral",
+      "description": "World leaders are arriving at Trump's Doral resort in Florida for the G20 summit, drawing both geopolitical attention and local security concerns.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.YI0UYKR_Y3cIaIGBpRkzEgHaJ4&pid=15.1",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.ajNbYU2cE2zwSa4QPPOToA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-14T16:23:36Z",
+      "first_seen": "2026-12-14T16:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "egypt",
+      "rank": 12,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
+      "rank_history": [
+        {
+          "t": "2026-12-14T15:23:45Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Egypt",
+      "description": "Egypt is trending as it reveals a new national quantum strategy aimed at regional leadership by 2030, alongside regional diplomacy and severe weather news.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.P7WE_LMr5EMvAFrdjuv1bAHaEP&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-14T15:23:45Z",
+      "first_seen": "2026-12-14T15:23:45Z",
+      "published": null,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "texas-and-louisiana",
+      "rank": 13,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 13
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Texas and Louisiana",
+      "description": "Social media is discussing Texas and Louisiana after the Supreme Court left in place state laws requiring the Ten Commandments in public schools.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.-SURhwL_eVtRFqVb31UeAwHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-14T16:23:36Z",
+      "first_seen": "2026-12-14T16:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "monica-crowley",
+      "rank": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 14
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Monica Crowley",
+      "description": "U.S. Chief of Protocol Monica Crowley is trending after being photographed welcoming world leaders arriving at the G20 summit at Trump National Doral.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.JeI1Gm2YOJ1cU1hRlOJulwHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-14T16:23:36Z",
+      "first_seen": "2026-12-14T16:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "skyline",
+      "rank": 15,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
+      "rank_history": [
+        {
+          "t": "2026-12-14T14:23:51Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-14T15:23:45Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 15
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Skyline",
+      "description": "Car enthusiasts are talking about the Nissan Skyline's return to America, alongside its Infiniti Q50S counterpart featuring a manual transmission.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.sbIDrL2aPkDxurVZeyS1Pg&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-14T14:23:51Z",
       "first_seen": "2026-12-14T14:23:51Z",
       "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "roman-empire",
+      "rank": 16,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
+      "rank_history": [
+        {
+          "t": "2026-12-14T15:23:45Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 16
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Roman Empire",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-14T15:23:45Z",
+      "first_seen": "2026-12-14T15:23:45Z",
+      "published": null,
+      "last_seen": "2026-12-14T16:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -337,7 +625,7 @@
     },
     {
       "id": "torre-n",
-      "rank": 9,
+      "rank": 17,
       "previous_rank": 11,
       "rank_4h_ago": 11,
       "rank_history": [
@@ -348,9 +636,13 @@
         {
           "t": "2026-12-14T15:23:45Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 17
         }
       ],
-      "rank_change": 2,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Torreón",
       "description": "",
@@ -362,50 +654,16 @@
       "started_trending": "2026-12-14T14:23:51Z",
       "first_seen": "2026-12-14T14:23:51Z",
       "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "el-piojo",
-      "rank": 10,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-14T14:23:51Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-14T15:23:45Z",
-          "r": 10
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "El Piojo",
-      "description": "",
-      "description_source": "",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-14T14:23:51Z",
-      "first_seen": "2026-12-14T14:23:51Z",
-      "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "holy-family",
-      "rank": 11,
+      "rank": 18,
       "previous_rank": 14,
       "rank_4h_ago": 14,
       "rank_history": [
@@ -420,228 +678,28 @@
         {
           "t": "2026-12-14T15:23:45Z",
           "r": 11
+        },
+        {
+          "t": "2026-12-14T16:23:36Z",
+          "r": 18
         }
       ],
-      "rank_change": 3,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Holy Family",
-      "description": "",
-      "description_source": "no_info",
+      "description": "Social media users are debating remarks by Texas politician James Talarico, who stated that ICE would detain the Holy Family if they arrived in America today.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.GOY46pTFf0SpwHU37EhdwgHaJa?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-14T13:23:35Z",
       "first_seen": "2026-12-14T13:23:35Z",
       "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "skyline",
-      "rank": 12,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-12-14T14:23:51Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-14T15:23:45Z",
-          "r": 12
-        }
-      ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Skyline",
-      "description": "Car enthusiasts are reacting to the return of the Nissan Skyline to America as the Infiniti Q50S, featuring a retro redesign and a six-speed manual transmission.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.sbIDrL2aPkDxurVZeyS1Pg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-14T14:23:51Z",
-      "first_seen": "2026-12-14T14:23:51Z",
-      "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "egypt",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-14T15:23:45Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Egypt",
-      "description": "Social media users are following news from Egypt, ranging from a national quantum strategy announcement to hundreds of hospitalizations caused by scorpion stings during a freak storm.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.P7WE_LMr5EMvAFrdjuv1bAHaEP&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-14T15:23:45Z",
-      "first_seen": "2026-12-14T15:23:45Z",
-      "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "horner",
-      "rank": 14,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-14T10:23:46Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-14T11:23:45Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-14T12:23:35Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-14T13:23:35Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-14T14:23:51Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-14T15:23:45Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "Horner",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-14T10:23:46Z",
-      "first_seen": "2026-12-14T10:23:46Z",
-      "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "jesse-huerta",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-14T15:23:45Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "jesse huerta",
-      "description": "",
-      "description_source": "",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-14T15:23:45Z",
-      "first_seen": "2026-12-14T15:23:45Z",
-      "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "roman-empire",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-14T15:23:45Z",
-          "r": 16
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Roman Empire",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-14T15:23:45Z",
-      "first_seen": "2026-12-14T15:23:45Z",
-      "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "la-granja",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-14T15:23:45Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "La Granja",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-14T15:23:45Z",
-      "first_seen": "2026-12-14T15:23:45Z",
-      "published": null,
-      "last_seen": "2026-12-14T15:23:45Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-14T16:23:36Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     }
