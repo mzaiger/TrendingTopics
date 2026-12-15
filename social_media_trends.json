@@ -1,7 +1,7 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-15T10:26:10Z",
+  "updated": "2026-12-15T11:26:04Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
@@ -10,18 +10,22 @@
     {
       "id": "good-tuesday",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Good Tuesday",
-      "description": "The term is trending as people discuss local weather forecasts and various community events, including school schedules and business closures, occurring this Tuesday.",
+      "description": "Users on social media are discussing various Tuesday weather updates, savings rates, and local news headlines.",
       "description_source": "gemini",
       "url": "",
       "image_url": "",
@@ -30,10 +34,10 @@
       "started_trending": "2026-12-15T10:23:35Z",
       "first_seen": "2026-12-15T10:23:35Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -58,12 +62,16 @@
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 2
         }
       ],
       "rank_change": 2,
       "is_new": false,
       "topic": "#AvengersDoomsday",
-      "description": "The film is trending as stars like Chris Evans, Florence Pugh, and Chris Hemsworth attend the official Los Angeles premiere of the new Marvel movie.",
+      "description": "Social media is buzzing with first reactions and red carpet appearances from the Los Angeles premiere of Avengers: Doomsday.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.QK7vmNU5x1mnu14TezamDA&pid=15.1",
@@ -72,10 +80,10 @@
       "started_trending": "2026-12-15T07:23:36Z",
       "first_seen": "2026-12-15T07:23:36Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -85,14 +93,6 @@
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-15T04:23:36Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-15T05:23:34Z",
-          "r": 1
-        },
         {
           "t": "2026-12-15T06:23:33Z",
           "r": 1
@@ -112,12 +112,16 @@
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 3
         }
       ],
       "rank_change": -2,
       "is_new": false,
       "topic": "Steelers",
-      "description": "The Steelers are trending after suffering a 27-9 loss to the Jacksonville Jaguars on Monday Night Football.",
+      "description": "Football fans on social media are reacting to the Steelers' 27-9 loss to the Jaguars on Monday Night Football.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.fkXZj3sH2/useCTVtGgPIw&pid=15.1",
@@ -126,18 +130,18 @@
       "started_trending": "2026-12-15T02:23:34Z",
       "first_seen": "2026-12-15T02:23:34Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 9,
+      "volume": "9hr trend",
+      "volume_value": 9,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "embiid",
       "rank": 4,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
           "t": "2026-12-15T06:23:33Z",
@@ -158,12 +162,16 @@
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 4
         }
       ],
-      "rank_change": 14,
+      "rank_change": 6,
       "is_new": false,
       "topic": "Embiid",
-      "description": "Joel Embiid is making news after scoring 26 points for the 76ers, receiving a technical foul, and being listed as probable against the Magic.",
+      "description": "Basketball fans are discussing Joel Embiid's recent performance, injury status, and a technical foul following a no-call.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.ybtMhuJmapbiiTG_QjrxGAHaE8?r=0&pid=Api",
@@ -172,10 +180,10 @@
       "started_trending": "2026-12-15T06:23:33Z",
       "first_seen": "2026-12-15T06:23:33Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -186,14 +194,6 @@
       "rank_4h_ago": 2,
       "rank_history": [
         {
-          "t": "2026-12-15T04:23:36Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-15T05:23:34Z",
-          "r": 2
-        },
-        {
           "t": "2026-12-15T06:23:33Z",
           "r": 2
         },
@@ -212,12 +212,16 @@
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 5
         }
       ],
       "rank_change": -3,
       "is_new": false,
       "topic": "#JohnCenaClassic",
-      "description": "The inaugural WWE John Cena Classic tournament is trending following its recent broadcast on Netflix, which featured high-profile matches and results.",
+      "description": "Wrestling fans on social media are reacting to the results, match winners, and highlights from the inaugural WWE John Cena Classic.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.VUcqlkoxtUusO_weRvAx4gHaEL&pid=15.1",
@@ -226,58 +230,32 @@
       "started_trending": "2026-12-15T00:23:46Z",
       "first_seen": "2026-12-15T00:23:46Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 9,
-      "volume": "9hr trend",
-      "volume_value": 9,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "rudolph",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-15T10:23:35Z",
-          "r": 6
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Rudolph",
-      "description": "Steelers quarterback Mason Rudolph is trending following a difficult performance in a Monday night loss to the Jaguars and a physical altercation with Travis Hunter.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.Uznk2RzAYAz7azrf5HbbmA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-15T10:23:35Z",
-      "first_seen": "2026-12-15T10:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 10,
+      "volume": "10hr trend",
+      "volume_value": 10,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "metcalf",
-      "rank": 7,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 6,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
       "rank_history": [
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 6
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "Metcalf",
-      "description": "DK Metcalf is trending after engaging in a heated, physical on-field exchange with Jaguars player Travis Hunter during their Monday night game.",
+      "description": "Social media users are talking about the physical altercation and heated exchange between DK Metcalf and Travis Hunter during the game.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.ukfV7genU_WEXwGEhSxIEQHaE8&pid=15.1",
@@ -286,82 +264,70 @@
       "started_trending": "2026-12-15T10:23:35Z",
       "first_seen": "2026-12-15T10:23:35Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "jags",
-      "rank": 8,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
+      "id": "bush",
+      "rank": 7,
+      "previous_rank": 19,
+      "rank_4h_ago": 19,
       "rank_history": [
         {
-          "t": "2026-12-15T04:23:36Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-15T05:23:34Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-15T06:23:33Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-15T07:23:36Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-15T08:23:35Z",
-          "r": 8
-        },
-        {
           "t": "2026-12-15T09:23:41Z",
-          "r": 9
+          "r": 19
         },
         {
           "t": "2026-12-15T10:23:35Z",
-          "r": 8
+          "r": 13
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 7
         }
       ],
-      "rank_change": -3,
+      "rank_change": 12,
       "is_new": false,
-      "topic": "Jags",
-      "description": "The Jacksonville Jaguars are trending after a dominant Monday night victory over the Pittsburgh Steelers that moved the team closer to an AFC South title.",
+      "topic": "Bush",
+      "description": "Football fans are reacting to the confirmation that Bears linebacker Devin Bush suffered a season-ending torn ACL and meniscus.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th?id=OIF.pt0WfJm1onNWSuLCl3SQ/A&r=0&pid=Api",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.zpz3PVNkMQc0k_vh7cZRAAHaE8&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-15T01:23:32Z",
-      "first_seen": "2026-12-15T01:23:32Z",
+      "started_trending": "2026-12-15T09:23:41Z",
+      "first_seen": "2026-12-15T09:23:41Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 9,
-      "volume": "9hr trend",
-      "volume_value": 9,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "pastor-bolaji",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 8,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
       "rank_history": [
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 8
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "Pastor Bolaji",
-      "description": "Pastor Bolaji Idowu is trending following unconfirmed allegations regarding unpaid services and an intimate relationship, which have sparked significant social media backlash.",
+      "description": "Social media is reacting to unconfirmed allegations and backlash against Pastor Bolaji Idowu regarding intimate relationships and unpaid services.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.HYd3fq1NuvIhAUVIELGCMQHaE8&pid=15.1",
@@ -370,7 +336,37 @@
       "started_trending": "2026-12-15T10:23:35Z",
       "first_seen": "2026-12-15T10:23:35Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mason-rudolph",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 9
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Mason Rudolph",
+      "description": "Fans are discussing Mason Rudolph's performance and his connection with DK Metcalf following the Steelers' loss to the Jaguars.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.Uznk2RzAYAz7azrf5HbbmA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-15T11:23:36Z",
+      "first_seen": "2026-12-15T11:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-15T11:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -380,17 +376,9 @@
     {
       "id": "zilla",
       "rank": 10,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
       "rank_history": [
-        {
-          "t": "2026-12-15T04:23:36Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-15T05:23:34Z",
-          "r": 9
-        },
         {
           "t": "2026-12-15T06:23:33Z",
           "r": 10
@@ -410,12 +398,16 @@
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 10
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Zilla",
-      "description": "Zilla Fatu is trending after winning an inaugural championship at the WWE John Cena Classic tournament following a high-profile match against Cody Rhodes.",
+      "description": "Wrestling fans are discussing Zilla Fatu's match against Cody Rhodes and winning a championship at the WWE John Cena Classic.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.ghbzNCNKjsA9poipumnFawHaE8?r=0&pid=Api",
@@ -424,70 +416,16 @@
       "started_trending": "2026-12-15T04:23:36Z",
       "first_seen": "2026-12-15T04:23:36Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "travis-hunter",
-      "rank": 11,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-15T04:23:36Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-15T05:23:34Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-15T06:23:33Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-15T07:23:36Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-15T08:23:35Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-15T09:23:41Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-15T10:23:35Z",
-          "r": 11
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Travis Hunter",
-      "description": "Travis Hunter is trending for his standout performance against the Steelers, which included a key interception and a heated on-field altercation with DK Metcalf.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.aYF-fFhRZjWdPCrxLVXIZQHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-15T02:23:34Z",
-      "first_seen": "2026-12-15T02:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "skydive",
-      "rank": 12,
+      "rank": 11,
       "previous_rank": 19,
       "rank_4h_ago": 19,
       "rank_history": [
@@ -506,12 +444,16 @@
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 11
         }
       ],
-      "rank_change": 7,
+      "rank_change": 8,
       "is_new": false,
       "topic": "Skydive",
-      "description": "OpenAI has launched Skydive, a new tool that allows users to control their Mac computers using voice commands through ChatGPT.",
+      "description": "Tech users are discussing OpenAI's launch of Skydive, a real-time tool that allows ChatGPT to control a Mac by voice.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.f1fhP0cSeGMZmWyMvxrDdgHaHa&pid=15.1",
@@ -520,111 +462,19 @@
       "started_trending": "2026-12-15T07:23:36Z",
       "first_seen": "2026-12-15T07:23:36Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "bush",
-      "rank": 13,
-      "previous_rank": 19,
-      "rank_4h_ago": 19,
-      "rank_history": [
-        {
-          "t": "2026-12-15T09:23:41Z",
-          "r": 19
-        },
-        {
-          "t": "2026-12-15T10:23:35Z",
-          "r": 13
-        }
-      ],
-      "rank_change": 6,
-      "is_new": false,
-      "topic": "Bush",
-      "description": "Chicago Bears linebacker Devin Bush is trending after medical reports confirmed he suffered a season-ending torn ACL and meniscus injury.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.zpz3PVNkMQc0k_vh7cZRAAHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-15T09:23:41Z",
-      "first_seen": "2026-12-15T09:23:41Z",
-      "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "jake-laravia",
-      "rank": 14,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-12-15T05:23:34Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-15T06:23:33Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-15T07:23:36Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-15T08:23:35Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-15T09:23:41Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-15T10:23:35Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Jake Laravia",
-      "description": "Jake LaRavia is trending after delivering a strong fourth-quarter performance that helped the Lakers secure a victory over the Pelicans.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.ozzFhvT58VVu2ZLxDpOllA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-15T05:23:34Z",
-      "first_seen": "2026-12-15T05:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "shiloh",
-      "rank": 15,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "rank": 12,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
       "rank_history": [
-        {
-          "t": "2026-12-15T04:23:36Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-15T05:23:34Z",
-          "r": 11
-        },
         {
           "t": "2026-12-15T06:23:33Z",
           "r": 14
@@ -644,12 +494,16 @@
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 15
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 12
         }
       ],
-      "rank_change": -1,
+      "rank_change": 3,
       "is_new": false,
       "topic": "Shiloh",
-      "description": "Shiloh Jolie is trending as social media users discuss her recent starring role in a dance show attended by her mother, Angelina Jolie.",
+      "description": "Social media users are sharing moments of Shiloh Jolie performing in a dance show, supported by Angelina Jolie and Zahara.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.63SGUnTBX/o9z0ffLeTAhA&pid=15.1",
@@ -658,182 +512,82 @@
       "started_trending": "2026-12-15T04:23:36Z",
       "first_seen": "2026-12-15T04:23:36Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "sixers",
-      "rank": 16,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
+      "id": "travis-hunter",
+      "rank": 13,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
       "rank_history": [
         {
-          "t": "2026-12-15T04:23:36Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-15T05:23:34Z",
-          "r": 18
-        },
-        {
           "t": "2026-12-15T06:23:33Z",
-          "r": 16
+          "r": 4
         },
         {
           "t": "2026-12-15T07:23:36Z",
-          "r": 18
+          "r": 5
         },
         {
           "t": "2026-12-15T08:23:35Z",
-          "r": 17
+          "r": 6
         },
         {
           "t": "2026-12-15T09:23:41Z",
-          "r": 15
+          "r": 7
         },
         {
           "t": "2026-12-15T10:23:35Z",
-          "r": 16
+          "r": 11
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 13
         }
       ],
-      "rank_change": 0,
+      "rank_change": -8,
       "is_new": false,
-      "topic": "Sixers",
-      "description": "The Philadelphia 76ers are trending after suffering a fourth consecutive loss, this time in a lopsided defeat against the Orlando Magic.",
+      "topic": "Travis Hunter",
+      "description": "Football fans are talking about Travis Hunter's fourth interception of the season and his on-field scuffle with DK Metcalf.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.qtFPcZWhASUdR6P6JNl17w&pid=15.1",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.aYF-fFhRZjWdPCrxLVXIZQHaE8&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-15T02:23:34Z",
       "first_seen": "2026-12-15T02:23:34Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "marcus-smart",
-      "rank": 17,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-15T04:23:36Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-15T05:23:34Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-15T06:23:33Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-15T07:23:36Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-15T08:23:35Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-15T09:23:41Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-15T10:23:35Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "Marcus Smart",
-      "description": "Marcus Smart is trending after stepping into a starting role for the Rockets in the absence of teammate Fred VanVleet.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.d__bXtyLbuscdXBMOQrpngHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-15T04:23:36Z",
-      "first_seen": "2026-12-15T04:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "jaguars",
-      "rank": 18,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-15T06:23:33Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-15T07:23:36Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-15T08:23:35Z",
-          "r": 19
-        },
-        {
-          "t": "2026-12-15T09:23:41Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-15T10:23:35Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Jaguars",
-      "description": "The Jacksonville Jaguars are trending following their Monday night win over the Steelers and the news that Trevor Lawrence has entered concussion protocol.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th?id=OIF.pt0WfJm1onNWSuLCl3SQ/A&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-15T06:23:33Z",
-      "first_seen": "2026-12-15T06:23:33Z",
-      "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 9,
+      "volume": "9hr trend",
+      "volume_value": 9,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "shivon",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 14,
+      "previous_rank": 19,
+      "rank_4h_ago": 19,
       "rank_history": [
         {
           "t": "2026-12-15T10:23:35Z",
           "r": 19
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 14
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 5,
+      "is_new": false,
       "topic": "Shivon",
-      "description": "Shivon Zilis is trending after being seen accompanying Elon Musk to a G20 dinner event in Florida.",
+      "description": "Social media is trending with reports of Shivon Zilis accompanying Elon Musk to a G20 dinner in Florida.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.VMxyI9r2piWv0J_uUCWXSQHaF7?r=0&pid=Api",
@@ -842,7 +596,177 @@
       "started_trending": "2026-12-15T10:23:35Z",
       "first_seen": "2026-12-15T10:23:35Z",
       "published": null,
-      "last_seen": "2026-12-15T10:23:35Z",
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "trevor-lawrence",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Trevor Lawrence",
+      "description": "Football fans are reacting to the news that Jaguars quarterback Trevor Lawrence entered the NFL concussion protocol after winning against the Steelers.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.0IpBOSY5tRoWjwmfsqaqMQHaKg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-15T11:23:36Z",
+      "first_seen": "2026-12-15T11:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "duuuval",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#DUUUVAL",
+      "description": "Jaguars fans on social media are using the chant during Monday Night Football as the team wears throwback uniforms and defeats the Steelers.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.r44pasa6UpafTvKMrC/C0g&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-15T11:23:36Z",
+      "first_seen": "2026-12-15T11:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mccarthy",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "McCarthy",
+      "description": "Sports fans are discussing Mike McCarthy's comments after a 27-9 loss to the Jaguars and his recent meeting with Pat McAfee.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.d3AGABP3j9TtyFxcSGaR2AHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-15T11:23:36Z",
+      "first_seen": "2026-12-15T11:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jake-laravia",
+      "rank": 18,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
+      "rank_history": [
+        {
+          "t": "2026-12-15T06:23:33Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-15T07:23:36Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-15T08:23:35Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-15T09:23:41Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-15T10:23:35Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 18
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "JAKE LARAVIA",
+      "description": "Basketball fans on social media are praising Jake LaRavia for scoring key fourth-quarter points to help the Lakers beat the Pelicans.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.ozzFhvT58VVu2ZLxDpOllA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-15T05:23:34Z",
+      "first_seen": "2026-12-15T05:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-15T11:23:36Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "secret-wars",
+      "rank": 19,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-15T11:23:36Z",
+          "r": 19
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Secret Wars",
+      "description": "Movie fans are discussing comments from the Russo brothers about whether mixed reactions to Avengers: Doomsday will impact the story of Secret Wars.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.p1WKT4wI1cjow2wSMgz28wHaK_?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-15T11:23:36Z",
+      "first_seen": "2026-12-15T11:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-15T11:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
