@@ -1,36 +1,66 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-16T03:26:45Z",
+  "updated": "2026-12-16T04:26:27Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 19,
   "items": [
     {
-      "id": "pretti",
+      "id": "wemby",
       "rank": 1,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-16T03:23:32Z",
+          "t": "2026-12-16T04:23:41Z",
           "r": 1
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Pretti",
-      "description": "A federal immigration agent has been charged with murder following the shooting death of Alex Pretti.",
+      "topic": "Wemby",
+      "description": "San Antonio Spurs player Wemby is trending after a standout 39-point performance in a recent victory against the Cleveland Cavaliers.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.evA0BP9zrB6FH98arELV4g&pid=15.1",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.w/IHU151dU6R57NB1ua0YA&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-16T03:23:32Z",
-      "first_seen": "2026-12-16T03:23:32Z",
+      "started_trending": "2026-12-16T04:23:41Z",
+      "first_seen": "2026-12-16T04:23:41Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "cavs",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Cavs",
+      "description": "The Cleveland Cavaliers are trending amid ongoing trade rumors involving players like Donovan Mitchell and recent game coverage.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.o9gRq3nvDMxgotBuu11loQHaE9&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T04:23:41Z",
+      "first_seen": "2026-12-16T04:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-16T04:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -39,7 +69,7 @@
     },
     {
       "id": "tamara",
-      "rank": 2,
+      "rank": 3,
       "previous_rank": 20,
       "rank_4h_ago": 20,
       "rank_history": [
@@ -50,41 +80,105 @@
         {
           "t": "2026-12-16T03:23:32Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 3
         }
       ],
-      "rank_change": 18,
+      "rank_change": 17,
       "is_new": false,
       "topic": "Tamara",
-      "description": "The name is trending due to various unrelated news items, including a property manager's fraud sentencing, a poetry book release, and a tennis match prediction.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.IPIeTOooTzWKJUfi-c0vLwHaJa&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-16T02:23:34Z",
       "first_seen": "2026-12-16T02:23:34Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "pretti",
+      "rank": 4,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
+      "rank_history": [
+        {
+          "t": "2026-12-16T03:23:32Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 4
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Pretti",
+      "description": "A federal immigration agent has been charged with murder in the shooting death of Alex Pretti in Minnesota, sparking significant media coverage.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.evA0BP9zrB6FH98arELV4g&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T03:23:32Z",
+      "first_seen": "2026-12-16T03:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bucky-irving",
+      "rank": 5,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-16T03:23:32Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 5
+        }
+      ],
+      "rank_change": 6,
+      "is_new": false,
+      "topic": "Bucky Irving",
+      "description": "Buccaneers player Bucky Irving is trending after posting cryptic social media messages that have fueled speculation about a potential retirement from the NFL.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.tzO2y1gsnPtqY0hULNNhLQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T03:23:32Z",
+      "first_seen": "2026-12-16T03:23:32Z",
+      "published": null,
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "ncaa",
-      "rank": 3,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "rank": 6,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
-        {
-          "t": "2026-12-15T21:23:35Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-15T22:23:37Z",
-          "r": 4
-        },
         {
           "t": "2026-12-15T23:24:02Z",
           "r": 2
@@ -104,12 +198,16 @@
         {
           "t": "2026-12-16T03:23:32Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 6
         }
       ],
-      "rank_change": 1,
+      "rank_change": -4,
       "is_new": false,
       "topic": "NCAA",
-      "description": "The NCAA is in the news for its ongoing college football playoff schedule, recent court victories impacting SEC programs, and eligibility controversies involving athletes like Thomas Castellanos.",
+      "description": "The NCAA is trending due to ongoing controversies regarding athlete eligibility, legal challenges, and the release of the 2026-27 college football bowl schedule.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.D51AUjRugyChZEdZgreSoAHaHa&pid=15.1",
@@ -118,62 +216,46 @@
       "started_trending": "2026-12-15T21:23:35Z",
       "first_seen": "2026-12-15T21:23:35Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "rotten-tomatoes",
-      "rank": 4,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "id": "ethan",
+      "rank": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-15T23:24:02Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-16T00:23:44Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-16T01:23:34Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-16T02:23:34Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-16T03:23:32Z",
-          "r": 4
+          "t": "2026-12-16T04:23:41Z",
+          "r": 7
         }
       ],
-      "rank_change": 10,
-      "is_new": false,
-      "topic": "Rotten Tomatoes",
-      "description": "The movie Avengers: Doomsday is trending after receiving poor critical reviews and setting a record for the lowest Rotten Tomatoes score in the Avengers franchise.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Ethan",
+      "description": "Several athletes named Ethan are currently in the news, including former Penn State quarterback Ethan Grunkemeyer and high school basketball player Ethan Suhajda.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.Ivi9Mx6gkOKmntDrXfH7FAHaFj&pid=15.1",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.FLnBp7S3_mzE5v1_ertcVwHaJJ&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-15T23:24:02Z",
-      "first_seen": "2026-12-15T23:24:02Z",
+      "started_trending": "2026-12-16T04:23:41Z",
+      "first_seen": "2026-12-16T04:23:41Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "infinity-vision",
-      "rank": 5,
+      "rank": 8,
       "previous_rank": 8,
       "rank_4h_ago": 8,
       "rank_history": [
@@ -184,12 +266,16 @@
         {
           "t": "2026-12-16T03:23:32Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 8
         }
       ],
-      "rank_change": 3,
+      "rank_change": 0,
       "is_new": false,
       "topic": "Infinity Vision",
-      "description": "Disney has confirmed that a post-credits scene for the movie Avengers: Doomsday is exclusive to screenings shown in the Infinity Vision format.",
+      "description": "Disney has confirmed that the post-credits scene for the new Avengers: Doomsday film will be exclusively available in select Infinity Vision screenings.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.U5rL2L63POLL07gVbHAtdA&pid=15.1",
@@ -198,7 +284,37 @@
       "started_trending": "2026-12-16T02:23:34Z",
       "first_seen": "2026-12-16T02:23:34Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "harden",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 9
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Harden",
+      "description": "NBA player James Harden is trending following reports of friction within the Cleveland Cavaliers organization and discussions regarding his recent team performance.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.KFSjhku_JXF7Mm47RNO9sQHaI3?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T04:23:41Z",
+      "first_seen": "2026-12-16T04:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-16T04:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -206,33 +322,79 @@
       "extra": {}
     },
     {
-      "id": "paul-mcneil",
-      "rank": 6,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
+      "id": "rotten-tomatoes",
+      "rank": 10,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
       "rank_history": [
         {
+          "t": "2026-12-15T23:24:02Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-16T00:23:44Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 2
+        },
+        {
           "t": "2026-12-16T02:23:34Z",
-          "r": 9
+          "r": 3
         },
         {
           "t": "2026-12-16T03:23:32Z",
-          "r": 6
+          "r": 4
+        },
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 10
         }
       ],
-      "rank_change": 3,
+      "rank_change": 4,
       "is_new": false,
-      "topic": "Paul McNeil",
-      "description": "NC State basketball player Paul McNeil Jr. is trending after scoring 33 points in a narrow loss to the North Carolina Tar Heels.",
+      "topic": "Rotten Tomatoes",
+      "description": "The new film Avengers: Doomsday is trending after receiving a low 50% score on Rotten Tomatoes, marking a franchise record low for the series.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.dnJlWOLIDH3vm4UpFrtBxA&pid=15.1",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.Ivi9Mx6gkOKmntDrXfH7FAHaFj&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-16T02:23:34Z",
-      "first_seen": "2026-12-16T02:23:34Z",
+      "started_trending": "2026-12-15T23:24:02Z",
+      "first_seen": "2026-12-15T23:24:02Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "donovan-mitchell",
+      "rank": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 11
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Donovan Mitchell",
+      "description": "Cleveland Cavaliers star Donovan Mitchell is trending as trade rumors continue to circulate regarding his future with the team.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.rglkpc8Tstrh1n5xLjfFGAHaE7?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T04:23:41Z",
+      "first_seen": "2026-12-16T04:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-16T04:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -240,71 +402,147 @@
       "extra": {}
     },
     {
-      "id": "matt-able",
-      "rank": 7,
+      "id": "victor-wembanyama",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Victor Wembanyama",
+      "description": "Victor Wembanyama is trending after leading the San Antonio Spurs to a victory over the Cavaliers with a 39-point performance.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th?id=OIF.w/IHU151dU6R57NB1ua0YA&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T04:23:41Z",
+      "first_seen": "2026-12-16T04:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "doomsday",
+      "rank": 13,
       "previous_rank": 10,
       "rank_4h_ago": 10,
       "rank_history": [
         {
-          "t": "2026-12-16T01:23:34Z",
+          "t": "2026-12-16T00:23:44Z",
           "r": 10
         },
         {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 6
+        },
+        {
           "t": "2026-12-16T02:23:34Z",
-          "r": 12
+          "r": 7
         },
         {
           "t": "2026-12-16T03:23:32Z",
-          "r": 7
+          "r": 10
+        },
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 13
         }
       ],
-      "rank_change": 3,
+      "rank_change": -3,
       "is_new": false,
-      "topic": "Matt Able",
-      "description": "Matt Able is trending after scoring a career-high 28 points to help North Carolina defeat his former team, NC State.",
+      "topic": "Doomsday",
+      "description": "The new Marvel film Avengers: Doomsday is trending as critics release largely negative reviews, calling the movie messy and disappointing.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.I5v3YycYVAlm/ykIE6o5Tg&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.Yz2imFqN2V/YeHcvLu4msQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T00:23:44Z",
+      "first_seen": "2026-12-16T00:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kaitlan",
+      "rank": 14,
+      "previous_rank": 20,
+      "rank_4h_ago": 20,
+      "rank_history": [
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 20
+        },
+        {
+          "t": "2026-12-16T02:23:34Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-16T03:23:32Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 14
+        }
+      ],
+      "rank_change": 6,
+      "is_new": false,
+      "topic": "Kaitlan",
+      "description": "CNN journalist Kaitlan Collins is trending after a heated exchange with Donald Trump, who accused her of corruption during a recent interview.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.Zz6dgLKe0Pm1RUUL82eVIQ&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-16T01:23:34Z",
       "first_seen": "2026-12-16T01:23:34Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "wwenxt",
-      "rank": 8,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "id": "dunepartthree",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-16T02:23:34Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-16T03:23:32Z",
-          "r": 8
+          "t": "2026-12-16T04:23:41Z",
+          "r": 15
         }
       ],
-      "rank_change": 6,
-      "is_new": false,
-      "topic": "#WWENXT",
-      "description": "WWE NXT is trending following its latest episode, which featured reactions to the recent TLC event and announcements for upcoming title matches.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#DunePartThree",
+      "description": "The film Dune: Part Three is trending as critics and audiences discuss the movie following its recent release and press tour.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.Zl53XP-OU2F77GgO3BoBhQHaEK?r=0&pid=Api",
+      "image_url": "https://tse2.mm.bing.net/th?id=OIF.CtCKqjy1/8LC7rkuw4ZuQg&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-16T02:23:34Z",
-      "first_seen": "2026-12-16T02:23:34Z",
+      "started_trending": "2026-12-16T04:23:41Z",
+      "first_seen": "2026-12-16T04:23:41Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
+      "last_seen": "2026-12-16T04:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -313,7 +551,7 @@
     },
     {
       "id": "minnesota",
-      "rank": 9,
+      "rank": 16,
       "previous_rank": 6,
       "rank_4h_ago": 6,
       "rank_history": [
@@ -332,12 +570,16 @@
         {
           "t": "2026-12-16T03:23:32Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-16T04:23:41Z",
+          "r": 16
         }
       ],
-      "rank_change": -3,
+      "rank_change": -10,
       "is_new": false,
       "topic": "Minnesota",
-      "description": "Minnesota is in the news as state prosecutors have charged a federal immigration agent with the murder of Alex Pretti.",
+      "description": "Minnesota is in the news following the murder charge of a federal agent in the death of Alex Pretti and the state's university basketball team's recent winning streak.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.MbjHaJmjwnjM6pPUtLneDgHaEu&pid=15.1",
@@ -346,319 +588,37 @@
       "started_trending": "2026-12-16T00:23:44Z",
       "first_seen": "2026-12-16T00:23:44Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "doomsday",
-      "rank": 10,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-16T00:23:44Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-16T01:23:34Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-16T02:23:34Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-16T03:23:32Z",
-          "r": 10
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Doomsday",
-      "description": "The film Avengers: Doomsday is receiving significant negative attention from critics, who have described the movie as messy and disappointing.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.Yz2imFqN2V/YeHcvLu4msQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-16T00:23:44Z",
-      "first_seen": "2026-12-16T00:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "bucky-irving",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-16T03:23:32Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Bucky Irving",
-      "description": "Tampa Bay Buccaneers running back Bucky Irving is sparking retirement rumors after posting cryptic messages on social media.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.tzO2y1gsnPtqY0hULNNhLQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-16T03:23:32Z",
-      "first_seen": "2026-12-16T03:23:32Z",
-      "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "barkov",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-16T03:23:32Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Barkov",
-      "description": "Florida Panthers captain Aleksander Barkov is trending after returning to the ice and recording points in recent NHL games.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.cLflScvEnZOS67l4DeG70QHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-16T03:23:32Z",
-      "first_seen": "2026-12-16T03:23:32Z",
-      "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "kaitlan",
-      "rank": 13,
-      "previous_rank": 20,
-      "rank_4h_ago": 20,
-      "rank_history": [
-        {
-          "t": "2026-12-16T01:23:34Z",
-          "r": 20
-        },
-        {
-          "t": "2026-12-16T02:23:34Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-16T03:23:32Z",
-          "r": 13
-        }
-      ],
-      "rank_change": 7,
-      "is_new": false,
-      "topic": "Kaitlan",
-      "description": "CNN reporter Kaitlan Collins is trending after a heated exchange with Donald Trump, who accused her of corruption during a press event.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.Zz6dgLKe0Pm1RUUL82eVIQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-16T01:23:34Z",
-      "first_seen": "2026-12-16T01:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "aslan",
-      "rank": 14,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-15T21:23:35Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-15T22:23:37Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-15T23:24:02Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-16T00:23:44Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-16T01:23:34Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-16T02:23:34Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-16T03:23:32Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -12,
-      "is_new": false,
-      "topic": "Aslan",
-      "description": "A new trailer for the upcoming Narnia film has been released, revealing Meryl Streep's voice performance as the character Aslan.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.bJPb_xnaNSc0H_9IRaFyvwHaF7&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-15T14:23:48Z",
-      "first_seen": "2026-12-15T14:23:48Z",
-      "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 12,
-      "volume": "12hr trend",
-      "volume_value": 12,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tulsa",
-      "rank": 15,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-16T02:23:34Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-16T03:23:32Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -10,
-      "is_new": false,
-      "topic": "Tulsa",
-      "description": "Tulsa is trending due to a recent police-involved shooting and coverage of a college football game between Tulsa and Kennesaw State.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.xXdh_JdzSINxYLHuxt5H1QHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-16T02:23:34Z",
-      "first_seen": "2026-12-16T02:23:34Z",
-      "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "jesus-ochoa",
-      "rank": 16,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-15T21:23:35Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-15T22:23:37Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-15T23:24:02Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-16T00:23:44Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-16T01:23:34Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-16T02:23:34Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-16T03:23:32Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -13,
-      "is_new": false,
-      "topic": "Jesus Ochoa",
-      "description": "Border Patrol agent Jesus Ochoa has been charged with murder in the shooting death of Alex Pretti in Minnesota.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.qb5mKpV3NzU39BGE9gTZ4A&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-15T20:23:35Z",
-      "first_seen": "2026-12-15T20:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "dune-3",
+      "id": "hila",
       "rank": 17,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-16T03:23:32Z",
+          "t": "2026-12-16T04:23:41Z",
           "r": 17
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Dune 3",
-      "description": "Dune 3 is trending as global presales for the film contribute to massive box office projections alongside Avengers: Doomsday.",
+      "topic": "Hila",
+      "description": "Hila Klein is trending after Ethan Klein spoke publicly about their divorce and her decision to step away from their show to focus on healing.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.diJs8byvjWH/iASievScpw&pid=15.1",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.ga1GDUVhAofyeR8ozIMRxQHaLH?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-16T03:23:32Z",
-      "first_seen": "2026-12-16T03:23:32Z",
+      "started_trending": "2026-12-16T04:23:41Z",
+      "first_seen": "2026-12-16T04:23:41Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
+      "last_seen": "2026-12-16T04:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -666,29 +626,29 @@
       "extra": {}
     },
     {
-      "id": "jj-peterka",
+      "id": "blake-coleman",
       "rank": 18,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-16T03:23:32Z",
+          "t": "2026-12-16T04:23:41Z",
           "r": 18
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "JJ Peterka",
-      "description": "Boston Bruins player JJ Peterka is trending after scoring the game-winning goal in the final seconds of overtime against the Florida Panthers.",
+      "topic": "Blake Coleman",
+      "description": "Blake Coleman is trending after scoring the game-winning goal in overtime to lead the Minnesota Wild to a 3-2 victory over the Toronto Maple Leafs.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.4sUoVkFwv6wT76ignPt9fgHaE8&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th?id=OIF.ajwvChRPnEt3bZOT34W1/Q&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-16T03:23:32Z",
-      "first_seen": "2026-12-16T03:23:32Z",
+      "started_trending": "2026-12-16T04:23:41Z",
+      "first_seen": "2026-12-16T04:23:41Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
+      "last_seen": "2026-12-16T04:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -696,40 +656,32 @@
       "extra": {}
     },
     {
-      "id": "skenes",
+      "id": "devils",
       "rank": 19,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-16T01:23:34Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-16T02:23:34Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-16T03:23:32Z",
+          "t": "2026-12-16T04:23:41Z",
           "r": 19
         }
       ],
-      "rank_change": -8,
-      "is_new": false,
-      "topic": "Skenes",
-      "description": "Pittsburgh Pirates pitcher Paul Skenes is trending after expressing a desire to play for a winning team and stating he has not engaged in long-term contract talks.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Devils",
+      "description": "The New Jersey Devils are trending after their 10-game winning streak was snapped by a last-second loss to the New York Rangers.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.uz1NO9x50S5Id-0mukTs2wHaE8&pid=15.1",
+      "image_url": "https://tse4.mm.bing.net/th?id=OIF.6FYZMV//NYE2QFh2ki6n3g&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-16T01:23:34Z",
-      "first_seen": "2026-12-16T01:23:34Z",
+      "started_trending": "2026-12-16T04:23:41Z",
+      "first_seen": "2026-12-16T04:23:41Z",
       "published": null,
-      "last_seen": "2026-12-16T03:23:32Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-16T04:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
