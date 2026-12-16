@@ -1,11 +1,11 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-16T00:25:56Z",
+  "updated": "2026-12-16T01:26:49Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 20,
   "items": [
     {
       "id": "alex-pretti",
@@ -32,12 +32,16 @@
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 1
         }
       ],
       "rank_change": 1,
       "is_new": false,
       "topic": "Alex Pretti",
-      "description": "A US immigration agent has been charged with murder following the shooting death of Alex Pretti in Minneapolis.",
+      "description": "A federal Border Patrol agent has been charged with murder in the shooting death of Alex Pretti in Minneapolis.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.Q95_S5N7yvvAUOWGdGWb_QHaE8&pid=15.1",
@@ -46,7 +50,7 @@
       "started_trending": "2026-12-15T20:23:35Z",
       "first_seen": "2026-12-15T20:23:35Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -54,8 +58,46 @@
       "extra": {}
     },
     {
-      "id": "ncaa",
+      "id": "rotten-tomatoes",
       "rank": 2,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-12-15T23:24:02Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-16T00:23:44Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 2
+        }
+      ],
+      "rank_change": 12,
+      "is_new": false,
+      "topic": "Rotten Tomatoes",
+      "description": "The new Marvel film 'Avengers: Doomsday' has received poor reviews, resulting in one of the lowest Rotten Tomatoes scores in the history of the Marvel Cinematic Universe.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.Ivi9Mx6gkOKmntDrXfH7FAHaFj&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-15T23:24:02Z",
+      "first_seen": "2026-12-15T23:24:02Z",
+      "published": null,
+      "last_seen": "2026-12-16T01:23:34Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ncaa",
+      "rank": 3,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -74,12 +116,16 @@
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 3
         }
       ],
-      "rank_change": 2,
+      "rank_change": 1,
       "is_new": false,
       "topic": "NCAA",
-      "description": "The NCAA won a legal battle that has resulted in several college athletes, including Seth Trimble and Mark Mitchell, being ruled ineligible.",
+      "description": "The NCAA won an appeal in a lawsuit, resulting in several college athletes being ruled ineligible to play just before the College Football Playoff.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.D51AUjRugyChZEdZgreSoAHaHa&pid=15.1",
@@ -88,7 +134,7 @@
       "started_trending": "2026-12-15T21:23:35Z",
       "first_seen": "2026-12-15T21:23:35Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
@@ -97,7 +143,7 @@
     },
     {
       "id": "aslan",
-      "rank": 3,
+      "rank": 4,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -124,12 +170,16 @@
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 4
         }
       ],
-      "rank_change": -2,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Aslan",
-      "description": "A new trailer for the film 'Narnia: The Magician’s Nephew' has been released, featuring Meryl Streep as the voice of Aslan.",
+      "description": "A new trailer for 'Narnia: The Magician’s Nephew' has been released, featuring Meryl Streep as the voice of the character Aslan.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.bJPb_xnaNSc0H_9IRaFyvwHaF7&pid=15.1",
@@ -138,16 +188,16 @@
       "started_trending": "2026-12-15T14:23:48Z",
       "first_seen": "2026-12-15T14:23:48Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
-      "hours_trending": 9,
-      "volume": "9hr trend",
-      "volume_value": 9,
+      "last_seen": "2026-12-16T01:23:34Z",
+      "hours_trending": 10,
+      "volume": "10hr trend",
+      "volume_value": 10,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "jesus-ochoa",
-      "rank": 4,
+      "rank": 5,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -170,12 +220,16 @@
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 5
         }
       ],
-      "rank_change": -1,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Jesus Ochoa",
-      "description": "Jesus Ochoa is the Border Patrol agent charged with murder in the shooting death of Alex Pretti in Minneapolis.",
+      "description": "Jesus Ochoa, a Border Patrol agent, has been charged with murder in the shooting death of Alex Pretti in Minneapolis.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.qb5mKpV3NzU39BGE9gTZ4A&pid=15.1",
@@ -184,7 +238,7 @@
       "started_trending": "2026-12-15T20:23:35Z",
       "first_seen": "2026-12-15T20:23:35Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -192,33 +246,33 @@
       "extra": {}
     },
     {
-      "id": "rotten-tomatoes",
-      "rank": 5,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "id": "doomsday",
+      "rank": 6,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
-          "t": "2026-12-15T23:24:02Z",
-          "r": 14
+          "t": "2026-12-16T00:23:44Z",
+          "r": 10
         },
         {
-          "t": "2026-12-16T00:23:44Z",
-          "r": 5
+          "t": "2026-12-16T01:23:34Z",
+          "r": 6
         }
       ],
-      "rank_change": 9,
+      "rank_change": 4,
       "is_new": false,
-      "topic": "Rotten Tomatoes",
-      "description": "The new Marvel movie 'Avengers: Doomsday' has received poor reviews, resulting in one of the lowest Rotten Tomatoes scores for an Avengers film.",
+      "topic": "Doomsday",
+      "description": "The new Marvel film 'Avengers: Doomsday' is receiving negative reviews from critics, who have described the movie as messy and disappointing.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.Ivi9Mx6gkOKmntDrXfH7FAHaFj&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.Yz2imFqN2V/YeHcvLu4msQ&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-15T23:24:02Z",
-      "first_seen": "2026-12-15T23:24:02Z",
+      "started_trending": "2026-12-16T00:23:44Z",
+      "first_seen": "2026-12-16T00:23:44Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -227,17 +281,21 @@
     },
     {
       "id": "minnesota",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 7,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 7
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -1,
+      "is_new": false,
       "topic": "Minnesota",
       "description": "Minnesota prosecutors have filed murder charges against a federal Border Patrol agent involved in the shooting death of Alex Pretti.",
       "description_source": "gemini",
@@ -248,7 +306,7 @@
       "started_trending": "2026-12-16T00:23:44Z",
       "first_seen": "2026-12-16T00:23:44Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -257,7 +315,7 @@
     },
     {
       "id": "castellanos",
-      "rank": 7,
+      "rank": 8,
       "previous_rank": 6,
       "rank_4h_ago": 6,
       "rank_history": [
@@ -280,12 +338,16 @@
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 8
         }
       ],
-      "rank_change": -1,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Castellanos",
-      "description": "Texas Tech quarterback Thomas Castellanos has been ruled ineligible for the College Football Playoff following a recent court ruling regarding the NCAA.",
+      "description": "Texas Tech quarterback Thomas Castellanos has been ruled ineligible for the College Football Playoff following a recent court ruling in an NCAA lawsuit.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.xmWGbmPlmVbDpokc4F0RFQ&pid=15.1",
@@ -294,7 +356,7 @@
       "started_trending": "2026-12-15T20:23:35Z",
       "first_seen": "2026-12-15T20:23:35Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -303,7 +365,7 @@
     },
     {
       "id": "narnia",
-      "rank": 8,
+      "rank": 9,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -330,12 +392,16 @@
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 9
         }
       ],
-      "rank_change": -4,
+      "rank_change": -5,
       "is_new": false,
       "topic": "Narnia",
-      "description": "A new trailer for Greta Gerwig's 'Narnia: The Magician’s Nephew' has been released, showcasing a new look at the character Aslan.",
+      "description": "A new trailer for the film 'Narnia: The Magician’s Nephew,' directed by Greta Gerwig, has been released.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.ac/CbOFQ5bztRNlYCbp3pg&pid=15.1",
@@ -344,16 +410,76 @@
       "started_trending": "2026-12-15T14:23:48Z",
       "first_seen": "2026-12-15T14:23:48Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
-      "hours_trending": 9,
-      "volume": "9hr trend",
-      "volume_value": 9,
+      "last_seen": "2026-12-16T01:23:34Z",
+      "hours_trending": 10,
+      "volume": "10hr trend",
+      "volume_value": 10,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "matt-able",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Matt Able",
+      "description": "Matt Able is a key focus as North Carolina and NC State face off in the Tobacco Road Classic basketball game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.I5v3YycYVAlm/ykIE6o5Tg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T01:23:34Z",
+      "first_seen": "2026-12-16T01:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-16T01:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "skenes",
+      "rank": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 11
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Skenes",
+      "description": "Pittsburgh Pirates pitcher Paul Skenes has stated he will not discuss a long-term contract extension until the team makes the playoffs.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.uz1NO9x50S5Id-0mukTs2wHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T01:23:34Z",
+      "first_seen": "2026-12-16T01:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-16T01:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "border-patrol",
-      "rank": 9,
+      "rank": 12,
       "previous_rank": 17,
       "rank_4h_ago": 17,
       "rank_history": [
@@ -376,12 +502,16 @@
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 12
         }
       ],
-      "rank_change": 8,
+      "rank_change": 5,
       "is_new": false,
       "topic": "Border Patrol",
-      "description": "A US Border Patrol agent has been charged with murder in the shooting death of Alex Pretti in Minneapolis.",
+      "description": "A Border Patrol agent has been charged with murder following the shooting death of a protester named Alex Pretti in Minneapolis.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.LeGy2whxjbH49s_R1xNpoQHaFj&pid=15.1",
@@ -390,100 +520,10 @@
       "started_trending": "2026-12-15T20:23:35Z",
       "first_seen": "2026-12-15T20:23:35Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "doomsday",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-16T00:23:44Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Doomsday",
-      "description": "The new Marvel film 'Avengers: Doomsday' is trending due to its poor critical reception and low Rotten Tomatoes score.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.Yz2imFqN2V/YeHcvLu4msQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-16T00:23:44Z",
-      "first_seen": "2026-12-16T00:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "cotton",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-16T00:23:44Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Cotton",
-      "description": "Senator Tom Cotton is trending after blocking a Senate move to make daylight saving time permanent, citing safety concerns.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.a1d5XSNowjVG1ISRoC9Yiw?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-16T00:23:44Z",
-      "first_seen": "2026-12-16T00:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "paul-mcneil",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-16T00:23:44Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Paul McNeil",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-16T00:23:44Z",
-      "first_seen": "2026-12-16T00:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -504,12 +544,16 @@
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 13
         }
       ],
       "rank_change": 2,
       "is_new": false,
       "topic": "Shatner",
-      "description": "Actor William Shatner is trending after announcing a 2027 tour with his metal band, The Uckers.",
+      "description": "Actor William Shatner and his band, The Uckers, have announced a tour for 2027.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.rJ-vJvuzbJeZ6eFbVUiEygHaI9&pid=15.1",
@@ -518,7 +562,7 @@
       "started_trending": "2026-12-15T22:23:37Z",
       "first_seen": "2026-12-15T22:23:37Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -526,8 +570,80 @@
       "extra": {}
     },
     {
-      "id": "supremacy-clause",
+      "id": "cotton",
       "rank": 14,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-16T00:23:44Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 14
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Cotton",
+      "description": "Senator Tom Cotton has blocked a Senate effort to make daylight saving time permanent, citing concerns over late sunrises.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.a1d5XSNowjVG1ISRoC9Yiw?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T00:23:44Z",
+      "first_seen": "2026-12-16T00:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-16T01:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "standard-time",
+      "rank": 15,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
+      "rank_history": [
+        {
+          "t": "2026-12-15T23:24:02Z",
+          "r": 17
+        },
+        {
+          "t": "2026-12-16T00:23:44Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 15
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "Standard Time",
+      "description": "Legislative efforts are underway in several states to change time zones or adopt permanent standard time, while federal moves for permanent daylight saving time remain blocked.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.uNqTMu5z7QOcLARnO0ZkzA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-15T23:24:02Z",
+      "first_seen": "2026-12-15T23:24:02Z",
+      "published": null,
+      "last_seen": "2026-12-16T01:23:34Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "supremacy-clause",
+      "rank": 16,
       "previous_rank": 14,
       "rank_4h_ago": 14,
       "rank_history": [
@@ -546,12 +662,16 @@
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 14
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 16
         }
       ],
-      "rank_change": 0,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Supremacy Clause",
-      "description": "The Supremacy Clause is being discussed in legal commentary regarding whether Minnesota has the authority to prosecute a federal agent for murder.",
+      "description": "Legal experts are debating whether Minnesota has the authority to prosecute a federal Border Patrol agent charged with murder in the death of Alex Pretti.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.oapScZTl6AMkThTAsviAwgHaE8?r=0&pid=Api",
@@ -560,7 +680,7 @@
       "started_trending": "2026-12-15T21:23:35Z",
       "first_seen": "2026-12-15T21:23:35Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
@@ -569,19 +689,23 @@
     },
     {
       "id": "steam-replay",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 17,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
       "rank_history": [
         {
           "t": "2026-12-16T00:23:44Z",
           "r": 15
+        },
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 17
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -2,
+      "is_new": false,
       "topic": "Steam Replay",
-      "description": "Steam Replay 2026 has been released, allowing users to view and share their personal gaming statistics and achievements from the year.",
+      "description": "Steam has released its 2026 Replay, allowing PC gamers to view and share a summary of their gaming activity from the past year.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.YUr1_n7hNZfrTW5ZPkGXVAHaEo?r=0&pid=Api",
@@ -590,7 +714,7 @@
       "started_trending": "2026-12-16T00:23:44Z",
       "first_seen": "2026-12-16T00:23:44Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -598,105 +722,29 @@
       "extra": {}
     },
     {
-      "id": "standard-time",
-      "rank": 16,
-      "previous_rank": 17,
-      "rank_4h_ago": 17,
-      "rank_history": [
-        {
-          "t": "2026-12-15T23:24:02Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-16T00:23:44Z",
-          "r": 16
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Standard Time",
-      "description": "Legislative efforts are underway in states like Massachusetts to potentially switch to permanent standard time or Atlantic Standard Time.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.uNqTMu5z7QOcLARnO0ZkzA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-15T23:24:02Z",
-      "first_seen": "2026-12-15T23:24:02Z",
-      "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mary-moriarty",
-      "rank": 17,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
-      "rank_history": [
-        {
-          "t": "2026-12-15T21:23:35Z",
-          "r": 18
-        },
-        {
-          "t": "2026-12-15T22:23:37Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-15T23:24:02Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-16T00:23:44Z",
-          "r": 17
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Mary Moriarty",
-      "description": "Minneapolis prosecutor Mary Moriarty is involved in the case against the Border Patrol agent charged with the murder of Alex Pretti.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.ILW6SJnB6274EZPUPTbRQwHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-15T21:23:35Z",
-      "first_seen": "2026-12-15T21:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "supergirl",
+      "id": "marvel",
       "rank": 18,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-16T00:23:44Z",
+          "t": "2026-12-16T01:23:34Z",
           "r": 18
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Supergirl",
-      "description": "The 2026 film 'Supergirl' is trending as details emerge about its filming locations in the Scottish Highlands and Iceland.",
+      "topic": "Marvel",
+      "description": "The new Marvel film 'Avengers: Doomsday' has been released to negative critical reception, with some reviewers criticizing the film's quality.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.5XZc_6La7lu9emup1o_P2gHaDt?r=0&pid=Api",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.RIg1fccv7W_YcTitjdo8zQHaEK&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-16T00:23:44Z",
-      "first_seen": "2026-12-16T00:23:44Z",
+      "started_trending": "2026-12-16T01:23:34Z",
+      "first_seen": "2026-12-16T01:23:34Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
+      "last_seen": "2026-12-16T01:23:34Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -704,48 +752,62 @@
       "extra": {}
     },
     {
-      "id": "cancelo",
+      "id": "secret-wars",
       "rank": 19,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-15T20:23:35Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-15T21:23:35Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-15T22:23:37Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-15T23:24:02Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-16T00:23:44Z",
+          "t": "2026-12-16T01:23:34Z",
           "r": 19
         }
       ],
-      "rank_change": -8,
-      "is_new": false,
-      "topic": "Cancelo",
-      "description": "Barcelona footballer Joao Cancelo is trending after being sent off for mocking a referee with a gesture during a match against Real Zaragoza.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Secret Wars",
+      "description": "Marvel is currently working on 'Avengers: Secret Wars,' with reports indicating some scenes were filmed alongside 'Avengers: Doomsday.'",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.Arrn3qpd18gfT_1l3o8DmwHaE7&pid=15.1",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.p1WKT4wI1cjow2wSMgz28wHaK_&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-15T20:23:35Z",
-      "first_seen": "2026-12-15T20:23:35Z",
+      "started_trending": "2026-12-16T01:23:34Z",
+      "first_seen": "2026-12-16T01:23:34Z",
       "published": null,
-      "last_seen": "2026-12-16T00:23:44Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-16T01:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kaitlan",
+      "rank": 20,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-16T01:23:34Z",
+          "r": 20
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Kaitlan",
+      "description": "Donald Trump clashed with CNN reporter Kaitlan Collins during a G20 press conference, labeling her corrupt.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.Zz6dgLKe0Pm1RUUL82eVIQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-16T01:23:34Z",
+      "first_seen": "2026-12-16T01:23:34Z",
+      "published": null,
+      "last_seen": "2026-12-16T01:23:34Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
