@@ -1,7 +1,7 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-17T18:27:33Z",
+  "updated": "2026-12-17T19:27:11Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
@@ -13,10 +13,6 @@
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-17T13:23:35Z",
-          "r": 1
-        },
         {
           "t": "2026-12-17T14:23:45Z",
           "r": 1
@@ -36,12 +32,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 1
         }
       ],
       "rank_change": 0,
       "is_new": false,
       "topic": "Epstein",
-      "description": "Social media is discussing the House voting overwhelmingly to override Donald Trump's veto of the Epstein transparency bill, with the Senate set to vote next.",
+      "description": "Congress has overridden President Trump's veto of the Epstein files transparency bill, drawing widespread attention on social media.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.K/VKlS3k7WWSk8gHNw4sVg&pid=15.1",
@@ -50,10 +50,10 @@
       "started_trending": "2026-12-17T11:23:33Z",
       "first_seen": "2026-12-17T11:23:33Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -82,12 +82,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 2
         }
       ],
       "rank_change": 2,
       "is_new": false,
       "topic": "Lutnick",
-      "description": "Commerce Secretary Howard Lutnick testified before a Senate hearing regarding AI chips and China, facing heavy criticism over the Nvidia scandal.",
+      "description": "Commerce Secretary Lutnick faced a combative Senate hearing addressing Nvidia AI chip sales and a State Department cable on China diversions.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.qs3aEK7e3/qcgsoQ1fuMeA&pid=15.1",
@@ -96,23 +100,79 @@
       "started_trending": "2026-12-17T14:23:45Z",
       "first_seen": "2026-12-17T14:23:45Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "senate",
+      "rank": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 3
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Senate",
+      "description": "The Senate followed the House in voting to override President Trump's veto of the Epstein disclosure bill.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.lxHz_56PV1sdSFDOa3G8JwHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-17T19:23:39Z",
+      "first_seen": "2026-12-17T19:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "tommy-tuberville",
+      "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 4
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Tommy Tuberville",
+      "description": "Tommy Tuberville gave his farewell Senate address and cast a vote against overriding Trump's Epstein bill veto.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.qmavHktTmSkn4lQn7yI4MQHaJQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-17T19:23:39Z",
+      "first_seen": "2026-12-17T19:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "massie",
-      "rank": 3,
+      "rank": 5,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
-        {
-          "t": "2026-12-17T13:23:35Z",
-          "r": 3
-        },
         {
           "t": "2026-12-17T14:23:45Z",
           "r": 3
@@ -132,12 +192,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 5
         }
       ],
-      "rank_change": 0,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Massie",
-      "description": "Social media is reacting as the House overrides Trump's veto on the Massie-sponsored Epstein files bill, following Thomas Massie's remarks on the issue.",
+      "description": "Rep. Thomas Massie led the House in overriding President Trump's veto of the Epstein files bill.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.7oOu-HH639vY4vh4ei9KDAHaFR&pid=15.1",
@@ -146,16 +210,50 @@
       "started_trending": "2026-12-17T09:23:34Z",
       "first_seen": "2026-12-17T09:23:34Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 9,
-      "volume": "9hr trend",
-      "volume_value": 9,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 10,
+      "volume": "10hr trend",
+      "volume_value": 10,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "congress",
+      "rank": 6,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-12-17T18:23:44Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "Congress",
+      "description": "Congress overwhelmingly voted to override President Trump's veto of the Epstein files bill, turning it into law.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.FWfxu2aytG-S8pDEBOJeyQHaH0&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-17T18:23:44Z",
+      "first_seen": "2026-12-17T18:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "clay-higgins",
-      "rank": 4,
+      "rank": 7,
       "previous_rank": 6,
       "rank_4h_ago": 6,
       "rank_history": [
@@ -170,12 +268,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 7
         }
       ],
-      "rank_change": 2,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Clay Higgins",
-      "description": "Representative Clay Higgins drew attention on social media after voting against the House override of Trump's veto on the Epstein transparency bill.",
+      "description": "Rep. Clay Higgins was among a small group of lawmakers who voted to support President Trump's veto of the Epstein files bill.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.-3V8zCoA1tr3XyxdV1KaXQHaE8?r=0&pid=Api",
@@ -184,16 +286,16 @@
       "started_trending": "2026-12-17T16:23:47Z",
       "first_seen": "2026-12-17T16:23:47Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "andy-ogles",
-      "rank": 5,
+      "rank": 8,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -208,12 +310,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 8
         }
       ],
-      "rank_change": -2,
+      "rank_change": -5,
       "is_new": false,
       "topic": "Andy Ogles",
-      "description": "Social media users are talking about Representative Andy Ogles being one of only five House Republicans who voted against overriding Trump's veto of the Epstein files bill.",
+      "description": "Rep. Andy Ogles was one of only five House members who voted against overriding the Epstein transparency bill veto.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th?id=OIF.ZVL07gYNsvZKD4jw2BYe/A&r=0&pid=Api",
@@ -222,16 +328,16 @@
       "started_trending": "2026-12-17T16:23:47Z",
       "first_seen": "2026-12-17T16:23:47Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "chuck-edwards",
-      "rank": 6,
+      "rank": 9,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -246,12 +352,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 9
         }
       ],
-      "rank_change": -1,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Chuck Edwards",
-      "description": "Representative Chuck Edwards is trending on social media after being identified as one of the five Republicans who voted against overriding Trump's Epstein bill veto.",
+      "description": "Rep. Chuck Edwards drew attention for voting to uphold President Trump's veto and avoid releasing Epstein files.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.RY5vsXo1bR8ExpbzdeIJJQHaE7?pid=Api",
@@ -260,45 +370,45 @@
       "started_trending": "2026-12-17T16:23:47Z",
       "first_seen": "2026-12-17T16:23:47Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "the-house",
-      "rank": 7,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
+      "id": "laken-riley-act",
+      "rank": 10,
+      "previous_rank": 20,
+      "rank_4h_ago": 20,
       "rank_history": [
         {
-          "t": "2026-12-17T16:23:47Z",
-          "r": 8
-        },
-        {
           "t": "2026-12-17T17:23:48Z",
-          "r": 9
+          "r": 20
         },
         {
           "t": "2026-12-17T18:23:44Z",
-          "r": 7
+          "r": 12
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 10
         }
       ],
-      "rank_change": 1,
+      "rank_change": 10,
       "is_new": false,
-      "topic": "The House",
-      "description": "Social media is buzzing over the U.S. House voting overwhelmingly to override Trump's Epstein bill veto, while the UK's House of Lords faces proposals for abolition.",
+      "topic": "Laken Riley Act",
+      "description": "Rep. Thomas Massie referenced the Laken Riley Act while discussing potential DOJ challenges against the second Epstein transparency bill.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.uVNm2LErC17MI6vRGeoVZAHaE8?r=0&pid=Api",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.0zNCENrYF8dRGAcAMQRTGw&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-17T16:23:47Z",
-      "first_seen": "2026-12-17T16:23:47Z",
+      "started_trending": "2026-12-17T17:23:48Z",
+      "first_seen": "2026-12-17T17:23:48Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
+      "last_seen": "2026-12-17T19:23:39Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -306,29 +416,29 @@
       "extra": {}
     },
     {
-      "id": "congress",
-      "rank": 8,
+      "id": "blanche",
+      "rank": 11,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-17T18:23:44Z",
-          "r": 8
+          "t": "2026-12-17T19:23:39Z",
+          "r": 11
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Congress",
-      "description": "",
-      "description_source": "",
+      "topic": "Blanche",
+      "description": "AG Blanche announced that the Justice Department intends to challenge the new Epstein files bill in court if Congress overrides the veto.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-17T18:23:44Z",
-      "first_seen": "2026-12-17T18:23:44Z",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.zlpFEIhC3CsVAzpanVp47AHaJ4&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-17T19:23:39Z",
+      "first_seen": "2026-12-17T19:23:39Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
+      "last_seen": "2026-12-17T19:23:39Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -337,7 +447,7 @@
     },
     {
       "id": "tom-mcclintock",
-      "rank": 9,
+      "rank": 12,
       "previous_rank": 9,
       "rank_4h_ago": 9,
       "rank_history": [
@@ -352,12 +462,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 12
         }
       ],
-      "rank_change": 0,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Tom McClintock",
-      "description": "Representative Tom McClintock is trending on social media for being one of the five House Republicans who voted against overriding Trump's Epstein files bill veto.",
+      "description": "Rep. Tom McClintock was one of the five Republicans who voted against overriding President Trump's Epstein files veto.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.XRjPDSxrSe_3syBS3I5CfwHaIU?r=0&pid=Api",
@@ -366,16 +480,16 @@
       "started_trending": "2026-12-17T16:23:47Z",
       "first_seen": "2026-12-17T16:23:47Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "john-rutherford",
-      "rank": 10,
+      "rank": 13,
       "previous_rank": 7,
       "rank_4h_ago": 7,
       "rank_history": [
@@ -390,12 +504,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 13
         }
       ],
-      "rank_change": -3,
+      "rank_change": -6,
       "is_new": false,
       "topic": "John Rutherford",
-      "description": "Representative John Rutherford is being discussed online after joining a small group of Republicans who voted against the override of Trump's Epstein veto.",
+      "description": "Rep. John Rutherford joined most House members in supporting the override of Donald Trump's veto on the Jeffrey Epstein files.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.KFlSmDBOH-3BEFNXN7Z3sAHaKD?r=0&pid=Api",
@@ -404,49 +522,7 @@
       "started_trending": "2026-12-17T16:23:47Z",
       "first_seen": "2026-12-17T16:23:47Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "alice-huang",
-      "rank": 11,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-17T15:23:49Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-17T16:23:47Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-17T17:23:48Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-17T18:23:44Z",
-          "r": 11
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Alice Huang",
-      "description": "Commerce Secretary Howard Lutnick told a Senate panel that Chinese businesswoman Alice Huang and her husband will face indictments very soon over the Nvidia scandal.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.cJ91OD2Mayi1NiPThfddNg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-17T15:23:49Z",
-      "first_seen": "2026-12-17T15:23:49Z",
-      "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
+      "last_seen": "2026-12-17T19:23:39Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -454,42 +530,8 @@
       "extra": {}
     },
     {
-      "id": "laken-riley-act",
-      "rank": 12,
-      "previous_rank": 20,
-      "rank_4h_ago": 20,
-      "rank_history": [
-        {
-          "t": "2026-12-17T17:23:48Z",
-          "r": 20
-        },
-        {
-          "t": "2026-12-17T18:23:44Z",
-          "r": 12
-        }
-      ],
-      "rank_change": 8,
-      "is_new": false,
-      "topic": "Laken Riley Act",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-17T17:23:48Z",
-      "first_seen": "2026-12-17T17:23:48Z",
-      "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "the-doj",
-      "rank": 13,
+      "rank": 14,
       "previous_rank": 13,
       "rank_4h_ago": 13,
       "rank_history": [
@@ -508,12 +550,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 14
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "The DOJ",
-      "description": "Social media is discussing recent Department of Justice news, including acting Attorney General Todd Blanche, election-related charges, and an emergency alert system breach.",
+      "description": "The Justice Department stated its intention to fight the new Epstein law in court if Congress overrides the presidential veto.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.p6fJlZ0mlbkFgrVpzqehtQHaGp?r=0&pid=Api",
@@ -522,23 +568,65 @@
       "started_trending": "2026-12-17T15:23:49Z",
       "first_seen": "2026-12-17T15:23:49Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "alice-huang",
+      "rank": 15,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-17T15:23:49Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-17T16:23:47Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-17T17:23:48Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-17T18:23:44Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 15
+        }
+      ],
+      "rank_change": -10,
+      "is_new": false,
+      "topic": "Alice Huang",
+      "description": "Commerce Secretary Lutnick told a Senate panel that indictments for Alice Huang and her husband are coming very soon regarding an Nvidia scandal.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.cJ91OD2Mayi1NiPThfddNg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-17T15:23:49Z",
+      "first_seen": "2026-12-17T15:23:49Z",
+      "published": null,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "h-r-185",
-      "rank": 14,
+      "rank": 16,
       "previous_rank": 6,
       "rank_4h_ago": 6,
       "rank_history": [
-        {
-          "t": "2026-12-17T13:23:35Z",
-          "r": 6
-        },
         {
           "t": "2026-12-17T14:23:45Z",
           "r": 6
@@ -558,12 +646,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 14
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 16
         }
       ],
-      "rank_change": -8,
+      "rank_change": -10,
       "is_new": false,
       "topic": "H.R. 185",
-      "description": "Social media is discussing H.R. 185, also known as the Epstein Files Transparency Act II, following the House vote to override Donald Trump's veto.",
+      "description": "Lawmakers are discussing H.R. 185, also known as the Epstein Files Transparency Act II, after Congress moved to override Trump's veto.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.fQsNZZ6rDC7zLsMAMD9MtAHaDL?r=0&pid=Api",
@@ -572,58 +664,16 @@
       "started_trending": "2026-12-17T08:23:34Z",
       "first_seen": "2026-12-17T08:23:34Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 10,
-      "volume": "10hr trend",
-      "volume_value": 10,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nutlick",
-      "rank": 15,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-12-17T15:23:49Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-17T16:23:47Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-17T17:23:48Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-17T18:23:44Z",
-          "r": 15
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Nutlick",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-17T15:23:49Z",
-      "first_seen": "2026-12-17T15:23:49Z",
-      "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 11,
+      "volume": "11hr trend",
+      "volume_value": 11,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "unconstitutional",
-      "rank": 16,
+      "rank": 17,
       "previous_rank": 17,
       "rank_4h_ago": 17,
       "rank_history": [
@@ -642,12 +692,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 16
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 17
         }
       ],
-      "rank_change": 1,
+      "rank_change": 0,
       "is_new": false,
       "topic": "Unconstitutional",
-      "description": "Social media is discussing legal challenges, including a jury ruling that Montana's single-use plastics ban is unconstitutional and Donald Trump's veto statements.",
+      "description": "President Trump vetoed the second Epstein files release bill, calling the legislation patently unconstitutional.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.ueZq4ntaZTnxgpGB15o2UwHaEK?r=0&pid=Api",
@@ -656,57 +710,19 @@
       "started_trending": "2026-12-17T15:23:49Z",
       "first_seen": "2026-12-17T15:23:49Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "megaspeed",
-      "rank": 17,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-17T17:23:48Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-17T18:23:44Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Megaspeed",
-      "description": "Commerce Secretary Howard Lutnick testified before Congress regarding sales delays and chip shipments involving Megaspeed, while disputing blame from colleagues.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-17T17:23:48Z",
-      "first_seen": "2026-12-17T17:23:48Z",
-      "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "house-of-lords",
       "rank": 18,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
       "rank_history": [
-        {
-          "t": "2026-12-17T13:23:35Z",
-          "r": 13
-        },
         {
           "t": "2026-12-17T14:23:45Z",
           "r": 8
@@ -726,12 +742,16 @@
         {
           "t": "2026-12-17T18:23:44Z",
           "r": 18
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
+          "r": 18
         }
       ],
-      "rank_change": -5,
+      "rank_change": -10,
       "is_new": false,
       "topic": "House of Lords",
-      "description": "UK Prime Minister Andy Burnham announced a controversial plan to abolish the 700-year-old House of Lords and replace it with an elected Senate.",
+      "description": "Britain's leader announced a plan to abolish the 700-year-old House of Lords, sparking a rare intervention by King Charles.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.FUF_W-dndbPbvEcnB_wdBQAAAA&pid=15.1",
@@ -740,37 +760,37 @@
       "started_trending": "2026-12-17T13:23:35Z",
       "first_seen": "2026-12-17T13:23:35Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "acapulco",
+      "id": "kawhi-leonard",
       "rank": 19,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-17T18:23:44Z",
+          "t": "2026-12-17T19:23:39Z",
           "r": 19
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Acapulco",
-      "description": "",
-      "description_source": "",
+      "topic": "Kawhi Leonard",
+      "description": "The NBA reportedly iced out Steve Ballmer and the Clippers over a punishment involving Kawhi Leonard, sparking discussion online.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-17T18:23:44Z",
-      "first_seen": "2026-12-17T18:23:44Z",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.EcfHxMeQHyqzpkpYrrD7AQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-17T19:23:39Z",
+      "first_seen": "2026-12-17T19:23:39Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
+      "last_seen": "2026-12-17T19:23:39Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -778,52 +798,48 @@
       "extra": {}
     },
     {
-      "id": "read-the-bill",
+      "id": "nutlick",
       "rank": 20,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
       "rank_history": [
         {
-          "t": "2026-12-17T13:23:35Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-17T14:23:45Z",
-          "r": 5
-        },
-        {
           "t": "2026-12-17T15:23:49Z",
-          "r": 7
+          "r": 16
         },
         {
           "t": "2026-12-17T16:23:47Z",
-          "r": 14
+          "r": 15
         },
         {
           "t": "2026-12-17T17:23:48Z",
-          "r": 17
+          "r": 15
         },
         {
           "t": "2026-12-17T18:23:44Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-17T19:23:39Z",
           "r": 20
         }
       ],
-      "rank_change": -11,
+      "rank_change": -4,
       "is_new": false,
-      "topic": "READ THE BILL",
-      "description": "Social media users are sharing and reading President Trump's official message vetoing the bill to release more Epstein files.",
-      "description_source": "gemini",
+      "topic": "Nutlick",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.9GmLjMz2vZ06bHDtkZy1wAHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-17T12:23:31Z",
-      "first_seen": "2026-12-17T12:23:31Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-17T15:23:49Z",
+      "first_seen": "2026-12-17T15:23:49Z",
       "published": null,
-      "last_seen": "2026-12-17T18:23:44Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
+      "last_seen": "2026-12-17T19:23:39Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     }
