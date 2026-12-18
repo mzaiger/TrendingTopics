@@ -1,27 +1,31 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-18T22:26:36Z",
+  "updated": "2026-12-18T23:27:09Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 20,
   "items": [
     {
       "id": "luigi-mangione",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-18T22:23:38Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Luigi Mangione",
-      "description": "Luigi Mangione has been sentenced to 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
+      "description": "Luigi Mangione has been sentenced to over 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.mE0ab9c0H4ZrB300lTHJtg&pid=15.1",
@@ -30,41 +34,7 @@
       "started_trending": "2026-12-18T22:23:38Z",
       "first_seen": "2026-12-18T22:23:38Z",
       "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "brian-thompson",
-      "rank": 2,
-      "previous_rank": 19,
-      "rank_4h_ago": 19,
-      "rank_history": [
-        {
-          "t": "2026-12-18T20:23:44Z",
-          "r": 19
-        },
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 2
-        }
-      ],
-      "rank_change": 17,
-      "is_new": false,
-      "topic": "Brian Thompson",
-      "description": "The family of the late UnitedHealthcare CEO Brian Thompson shared their grief in court during the sentencing of his killer, Luigi Mangione.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.fcxKFQ1qWo809SHlTMw-2AHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T20:23:44Z",
-      "first_seen": "2026-12-18T20:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
+      "last_seen": "2026-12-18T23:23:59Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -73,7 +43,7 @@
     },
     {
       "id": "cincinnati",
-      "rank": 3,
+      "rank": 2,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -84,12 +54,16 @@
         {
           "t": "2026-12-18T22:23:38Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 2
         }
       ],
-      "rank_change": -2,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Cincinnati",
-      "description": "The University of Cincinnati football team is trending as they face Alabama in the Gasparilla Bowl.",
+      "description": "Cincinnati is trending due to recent sports news, including the Cincinnati Bearcats' appearance in the Gasparilla Bowl against Alabama and updates regarding their football program.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th?id=OIF.zoBHhX5nODAZK0LIbAs/nA&r=0&pid=Api",
@@ -98,28 +72,70 @@
       "started_trending": "2026-12-18T20:23:44Z",
       "first_seen": "2026-12-18T20:23:44Z",
       "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "brian-thompson",
+      "rank": 3,
+      "previous_rank": 19,
+      "rank_4h_ago": 19,
+      "rank_history": [
+        {
+          "t": "2026-12-18T20:23:44Z",
+          "r": 19
+        },
+        {
+          "t": "2026-12-18T22:23:38Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 16,
+      "is_new": false,
+      "topic": "Brian Thompson",
+      "description": "The family of the late UnitedHealthcare CEO Brian Thompson shared their grief and addressed his killer, Luigi Mangione, during the recent sentencing hearing.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.fcxKFQ1qWo809SHlTMw-2AHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T20:23:44Z",
+      "first_seen": "2026-12-18T20:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "cole-tabb",
       "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
       "rank_history": [
         {
           "t": "2026-12-18T22:23:38Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 4
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Cole Tabb",
-      "description": "Cincinnati running back Cole Tabb is trending after an impressive performance, including a 69-yard rushing touchdown, during the Gasparilla Bowl.",
+      "description": "Cincinnati football player Cole Tabb is trending after recording an impressive 69-yard rushing touchdown during the Gasparilla Bowl against Alabama.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.y1KRKDGRG3m2jj1NOPELEAHaFY&pid=15.1",
@@ -128,37 +144,143 @@
       "started_trending": "2026-12-18T22:23:38Z",
       "first_seen": "2026-12-18T22:23:38Z",
       "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "daniel-hill",
+      "id": "keelon-russell",
       "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
       "rank_history": [
         {
           "t": "2026-12-18T22:23:38Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
           "r": 5
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Daniel Hill",
-      "description": "Alabama running back Daniel Hill is trending after officially re-signing with the Crimson Tide for the 2027 season.",
+      "rank_change": 7,
+      "is_new": false,
+      "topic": "Keelon Russell",
+      "description": "Alabama quarterback Keelon Russell is trending after earning MVP honors and setting a record during the team's Gasparilla Bowl victory over Cincinnati.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.CI3L4FH5gO-Y0XtGUDL6gwHaEK&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.YC98ZaZNwqmyXbRB1fGhuwHaEc?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-18T22:23:38Z",
       "first_seen": "2026-12-18T22:23:38Z",
       "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "rolltide",
+      "rank": 6,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-18T22:23:38Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 5,
+      "is_new": false,
+      "topic": "#RollTide",
+      "description": "The hashtag is trending as fans discuss Alabama athletics, including the football team's recent Gasparilla Bowl win and roster updates for the 2027 season.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.ezq2rWsXm9eRjfBCT2SFqAHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T22:23:38Z",
+      "first_seen": "2026-12-18T22:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "gasparilla-bowl",
+      "rank": 7,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-18T20:23:44Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-18T22:23:38Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 7
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Gasparilla Bowl",
+      "description": "The Gasparilla Bowl is trending following the matchup between Alabama and Cincinnati, which drew attention for its low attendance and game results.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIF.jV3MSsG92dL8mbCXpl4H2A?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T20:23:44Z",
+      "first_seen": "2026-12-18T20:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "easter",
+      "rank": 8,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 8
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Easter",
+      "description": "The term is trending as social media users discuss hidden references and secret cameos, known as Easter eggs, found in recent movies and television shows.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.x2Ox2tB9Z-D09LaZpSpKYAHaFj&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T23:23:59Z",
+      "first_seen": "2026-12-18T23:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -166,29 +288,29 @@
       "extra": {}
     },
     {
-      "id": "ant",
-      "rank": 6,
+      "id": "avengers",
+      "rank": 9,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 6
+          "t": "2026-12-18T23:23:59Z",
+          "r": 9
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "$ANT",
-      "description": "Anthropic, trading under the ticker symbol ANT, is trending as its stock price rises ahead of its expected inclusion in the Nasdaq 100.",
+      "topic": "#Avengers",
+      "description": "The movie Avengers: Doomsday is trending as audiences and critics discuss its record-breaking box office opening and mixed reviews.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.tsP0Sdz9vKrsPq137w6lLwHaE7&pid=15.1",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.E1Klm6AAHuN/3Xixox/2TQ&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-18T22:23:38Z",
-      "first_seen": "2026-12-18T22:23:38Z",
+      "started_trending": "2026-12-18T23:23:59Z",
+      "first_seen": "2026-12-18T23:23:59Z",
       "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
+      "last_seen": "2026-12-18T23:23:59Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -197,9 +319,9 @@
     },
     {
       "id": "raisingthecannons",
-      "rank": 7,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
+      "rank": 10,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
           "t": "2026-12-18T18:23:38Z",
@@ -216,12 +338,16 @@
         {
           "t": "2026-12-18T22:23:38Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 10
         }
       ],
-      "rank_change": 11,
+      "rank_change": 0,
       "is_new": false,
       "topic": "#RaisingTheCannons",
-      "description": "The new Netflix series Raising the Cannons is trending as it offers a candid look at Nick Cannon's life raising 12 children across multiple homes.",
+      "description": "The reality series Raising the Cannons is trending as viewers discuss Nick Cannon's family life and the participation of his children's mothers in the show.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.cvmdNtgcES4z0nNCfwAVfQ&pid=15.1",
@@ -230,26 +356,286 @@
       "started_trending": "2026-12-18T18:23:38Z",
       "first_seen": "2026-12-18T18:23:38Z",
       "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "only-35",
+      "rank": 11,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-12-18T22:23:38Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
+      "topic": "Only 35",
+      "description": "The phrase is trending in relation to the 35-year prison sentence handed down to Luigi Mangione for the killing of a healthcare CEO.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.qo1cX0185LdgVlrmhjYONg?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T22:23:38Z",
+      "first_seen": "2026-12-18T22:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "muse-glimmer-1-5",
+      "rank": 12,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-12-18T22:23:38Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "Muse Glimmer 1.5",
+      "description": "Meta has released Muse Glimmer 1.5, a new local agentic coding model designed to run on consumer GPUs.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.WoT_-RYFOVHTRAn9ZbFNXAHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T22:23:38Z",
+      "first_seen": "2026-12-18T22:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ant",
+      "rank": 13,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-18T22:23:38Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 13
+        }
+      ],
+      "rank_change": -7,
+      "is_new": false,
+      "topic": "$ANT",
+      "description": "The ticker symbol $ANT is trending as social media users discuss stock market news regarding the company Anthropic.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.tsP0Sdz9vKrsPq137w6lLwHaE7&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T22:23:38Z",
+      "first_seen": "2026-12-18T22:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "matt-gaetz",
+      "rank": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 14
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Matt Gaetz",
+      "description": "Matt Gaetz is trending as social media users discuss his recent association with Turning Point USA events and ongoing legal investigations.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.6d-SXfqgJQgcojliiGoEXwHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T23:23:59Z",
+      "first_seen": "2026-12-18T23:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "nick-cannon",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Nick Cannon",
+      "description": "Nick Cannon is trending due to the release of his new reality series, Raising the Cannons, which focuses on his large family.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.J3zPggw8vcN6VyQBshsHqwHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T23:23:59Z",
+      "first_seen": "2026-12-18T23:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "daniel-hill",
+      "rank": 16,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-18T22:23:38Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 16
+        }
+      ],
+      "rank_change": -11,
+      "is_new": false,
+      "topic": "Daniel Hill",
+      "description": "Alabama football player Daniel Hill is trending after officially re-signing with the team for the 2027 season.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.CI3L4FH5gO-Y0XtGUDL6gwHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T22:23:38Z",
+      "first_seen": "2026-12-18T22:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "triads",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Triads",
+      "description": "The Triad region of North Carolina is trending as residents track weather forecasts for potential snow and discuss local community news.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-18T23:23:59Z",
+      "first_seen": "2026-12-18T23:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "margaret-garnett",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Margaret Garnett",
+      "description": "Judge Margaret Garnett is trending for presiding over the sentencing of Luigi Mangione, who received over 35 years in prison for the killing of Brian Thompson.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.18nGozHnuvtuImL4G7m7eQHaE7?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T23:23:59Z",
+      "first_seen": "2026-12-18T23:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-18T23:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "danny-lewis",
-      "rank": 8,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 19,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
       "rank_history": [
         {
           "t": "2026-12-18T22:23:38Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-18T23:23:59Z",
+          "r": 19
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -11,
+      "is_new": false,
       "topic": "Danny Lewis",
       "description": "",
       "description_source": "no_info",
@@ -260,41 +646,7 @@
       "started_trending": "2026-12-18T22:23:38Z",
       "first_seen": "2026-12-18T22:23:38Z",
       "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "gasparilla-bowl",
-      "rank": 9,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-18T20:23:44Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 9
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "Gasparilla Bowl",
-      "description": "The Gasparilla Bowl is trending as Alabama and Cincinnati face off in the college football postseason matchup.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.jV3MSsG92dL8mbCXpl4H2A?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T20:23:44Z",
-      "first_seen": "2026-12-18T20:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
+      "last_seen": "2026-12-18T23:23:59Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -302,315 +654,29 @@
       "extra": {}
     },
     {
-      "id": "only-35",
-      "rank": 10,
+      "id": "bearcats",
+      "rank": 20,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 10
+          "t": "2026-12-18T23:23:59Z",
+          "r": 20
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Only 35",
-      "description": "The phrase is trending following news that Luigi Mangione was sentenced to 35 years in prison for the killing of a health insurance CEO.",
+      "topic": "Bearcats",
+      "description": "The Cincinnati Bearcats are trending following their participation in the 2026 Gasparilla Bowl against the Alabama Crimson Tide.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.qo1cX0185LdgVlrmhjYONg?r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.6CyO0UadoE1/9xuiQTY2ig&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-18T22:23:38Z",
-      "first_seen": "2026-12-18T22:23:38Z",
+      "started_trending": "2026-12-18T23:23:59Z",
+      "first_seen": "2026-12-18T23:23:59Z",
       "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "rolltide",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#RollTide",
-      "description": "Alabama fans are using the hashtag as the Crimson Tide football team competes in the Gasparilla Bowl against Cincinnati.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.ezq2rWsXm9eRjfBCT2SFqAHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T22:23:38Z",
-      "first_seen": "2026-12-18T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "keelon-russell",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Keelon Russell",
-      "description": "Alabama quarterback Keelon Russell is trending for his performance in the Gasparilla Bowl against Cincinnati and his outlook for the 2027 season.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.YC98ZaZNwqmyXbRB1fGhuwHaEc?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T22:23:38Z",
-      "first_seen": "2026-12-18T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "blackhawks",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#Blackhawks",
-      "description": "The Chicago Blackhawks are trending after defeating the Ottawa Senators 5-1 in the opening game of the Global Series in Germany.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.m5JMmya5aPf4ySOo6Ibv2g?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T22:23:38Z",
-      "first_seen": "2026-12-18T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "muse-glimmer-1-5",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Muse Glimmer 1.5",
-      "description": "Meta has released Muse Glimmer 1.5, a new local coding model designed to run efficiently on consumer hardware.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.WoT_-RYFOVHTRAn9ZbFNXAHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T22:23:38Z",
-      "first_seen": "2026-12-18T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "gemini-helium",
-      "rank": 15,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-12-18T17:23:44Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-18T18:23:38Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-18T19:23:36Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-18T20:23:44Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -14,
-      "is_new": false,
-      "topic": "Gemini Helium",
-      "description": "Google has launched Gemini Helium, a new AI model designed to reduce coding costs and handle high-volume workloads.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.0OChdyHPvg-YoDwLRErMbwHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T17:23:44Z",
-      "first_seen": "2026-12-18T17:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "timberview",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 16
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Timberview",
-      "description": "Mansfield Timberview is trending after a narrow 55-54 loss to Fort Bend Crawford in the UIL 5A Division II state football championship.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.nfXcM8emXKrBIZ8AY/0kMQ&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T22:23:38Z",
-      "first_seen": "2026-12-18T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "dijon-lee",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Dijon Lee",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-18T22:23:38Z",
-      "first_seen": "2026-12-18T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nfts-live-forever",
-      "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 18
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "NFTS LIVE FOREVER",
-      "description": "",
-      "description_source": "",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-18T22:23:38Z",
-      "first_seen": "2026-12-18T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "rico-scott",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 19
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Rico Scott",
-      "description": "Alabama wide receiver Rico Scott is trending after catching a 55-yard pass from Keelon Russell during the Gasparilla Bowl.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.RDqdxyP_Aa9rgYit83JzFAHaEc?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T22:23:38Z",
-      "first_seen": "2026-12-18T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-18T22:23:38Z",
+      "last_seen": "2026-12-18T23:23:59Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
