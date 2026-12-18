@@ -1,27 +1,31 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-18T17:25:40Z",
+  "updated": "2026-12-18T18:26:15Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 16,
+  "count": 18,
   "items": [
     {
       "id": "gemini-helium",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-18T17:23:44Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Gemini Helium",
-      "description": "Google has announced Gemini Helium, a new lightweight AI model designed to reduce coding costs and replace the previous Hydrogen version.",
+      "description": "Google has launched Gemini Helium, a new lightweight AI model designed to reduce coding costs and replace the previous Hydrogen model.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.0OChdyHPvg-YoDwLRErMbwHaEK?r=0&pid=Api",
@@ -30,7 +34,7 @@
       "started_trending": "2026-12-18T17:23:44Z",
       "first_seen": "2026-12-18T17:23:44Z",
       "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
+      "last_seen": "2026-12-18T18:23:38Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -50,12 +54,16 @@
         {
           "t": "2026-12-18T17:23:44Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 2
         }
       ],
       "rank_change": -1,
       "is_new": false,
       "topic": "Roberto Martinez",
-      "description": "Reports indicate that U.S. Soccer is finalizing a deal to hire Roberto Martínez as the new head coach of the Men's National Team, succeeding Mauricio Pochettino.",
+      "description": "Reports indicate that U.S. Soccer is finalizing a deal to hire former Belgium and Portugal coach Roberto Martínez as the new head coach of the USMNT.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.imO7k2n9FmHkrpwG3hJ6Fw&pid=15.1",
@@ -64,7 +72,7 @@
       "started_trending": "2026-12-18T16:23:39Z",
       "first_seen": "2026-12-18T16:23:39Z",
       "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
+      "last_seen": "2026-12-18T18:23:38Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -84,12 +92,16 @@
         {
           "t": "2026-12-18T17:23:44Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 3
         }
       ],
       "rank_change": 1,
       "is_new": false,
       "topic": "USMNT",
-      "description": "The U.S. Men's National Team is reportedly set to hire former Belgium and Portugal coach Roberto Martínez as their new head coach.",
+      "description": "The USMNT is reportedly in the final stages of hiring former Belgium and Portugal coach Roberto Martínez to replace Mauricio Pochettino as head coach.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.oVQ2Lpu/syqgb1MvrXtFYg&pid=15.1",
@@ -98,41 +110,7 @@
       "started_trending": "2026-12-18T16:23:39Z",
       "first_seen": "2026-12-18T16:23:39Z",
       "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "quinn-ewers",
-      "rank": 4,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-18T16:23:39Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-18T17:23:44Z",
-          "r": 4
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Quinn Ewers",
-      "description": "Quinn Ewers is set to start for the Jacksonville Jaguars this Sunday after Trevor Lawrence was ruled out due to a concussion.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.NCjtXYFQRZErowZ/tUyTZQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T16:23:39Z",
-      "first_seen": "2026-12-18T16:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
+      "last_seen": "2026-12-18T18:23:38Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -141,19 +119,23 @@
     },
     {
       "id": "poch",
-      "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 4,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
       "rank_history": [
         {
           "t": "2026-12-18T17:23:44Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 4
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "Poch",
-      "description": "Mauricio Pochettino, often referred to as Poch, is trending following reports that he is plotting a controversial transfer move for a former Premier League star.",
+      "description": "Former USMNT coach Mauricio Pochettino is currently in the news regarding his comments on Manchester United's appeal to players and his recent departure from the U.S. national team.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.C8dANbUxI3lc89hf0Kj6ywHaEK?r=0&pid=Api",
@@ -162,7 +144,7 @@
       "started_trending": "2026-12-18T17:23:44Z",
       "first_seen": "2026-12-18T17:23:44Z",
       "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
+      "last_seen": "2026-12-18T18:23:38Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -171,7 +153,7 @@
     },
     {
       "id": "cj-bailey",
-      "rank": 6,
+      "rank": 5,
       "previous_rank": 13,
       "rank_4h_ago": 13,
       "rank_history": [
@@ -182,12 +164,16 @@
         {
           "t": "2026-12-18T17:23:44Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 5
         }
       ],
-      "rank_change": 7,
+      "rank_change": 8,
       "is_new": false,
       "topic": "CJ Bailey",
-      "description": "NC State quarterback CJ Bailey plans to enter the NCAA transfer portal.",
+      "description": "NC State quarterback CJ Bailey has announced his plans to enter the NCAA transfer portal.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.CvsCM2mp1hHeBX3RINRjKA&pid=15.1",
@@ -196,7 +182,45 @@
       "started_trending": "2026-12-18T16:23:39Z",
       "first_seen": "2026-12-18T16:23:39Z",
       "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
+      "last_seen": "2026-12-18T18:23:38Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "quinn-ewers",
+      "rank": 6,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-12-18T16:23:39Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-18T17:23:44Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 6
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Quinn Ewers",
+      "description": "Quinn Ewers is set to start for the Jacksonville Jaguars in their upcoming game after Trevor Lawrence was ruled out due to a concussion.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.NCjtXYFQRZErowZ/tUyTZQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T16:23:39Z",
+      "first_seen": "2026-12-18T16:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-18T18:23:38Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -220,12 +244,16 @@
         {
           "t": "2026-12-18T17:23:44Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 7
         }
       ],
       "rank_change": -3,
       "is_new": false,
       "topic": "Richard Allen",
-      "description": "An Indiana appeals court has overturned the conviction of Richard Allen in the 2017 Delphi murders case, ruling that he is entitled to a new trial.",
+      "description": "An Indiana appeals court has overturned the conviction of Richard Allen in the Delphi murders case, ruling that he is entitled to a new trial.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.j6-DpoPcv0gHrs1YSyzAIwHaFj?r=0&pid=Api",
@@ -234,7 +262,7 @@
       "started_trending": "2026-12-18T15:23:42Z",
       "first_seen": "2026-12-18T15:23:42Z",
       "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
+      "last_seen": "2026-12-18T18:23:38Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -242,15 +270,215 @@
       "extra": {}
     },
     {
-      "id": "good-friday",
+      "id": "belgium",
       "rank": 8,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-18T17:23:44Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 8
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Belgium",
+      "description": "Belgium is trending due to various news stories, including a major art forgery investigation, Princess Elisabeth's fashion choices, and warnings regarding DNS disruptions.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.0FMn7WA4Su_0EMYteg6QbAHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T17:23:44Z",
+      "first_seen": "2026-12-18T17:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-18T18:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "final-life-spoilers",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 9
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "FINAL LIFE SPOILERS",
+      "description": "Social media is discussing the ending of the film Avengers: Doomsday and its implications for the future of the Marvel Cinematic Universe.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.4Mc2e0zSTOEBE6XwyqjuWg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T18:23:38Z",
+      "first_seen": "2026-12-18T18:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-18T18:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "hydrogen",
+      "rank": 10,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-12-18T17:23:44Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 10
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Hydrogen",
+      "description": "Google has replaced its one-month-old AI model, Hydrogen, with a new lightweight option called Gemini Helium.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.ox6umO2SWMYboHZYgi_DiAHaGJ?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T17:23:44Z",
+      "first_seen": "2026-12-18T17:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-18T18:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "gpt-live-1-2",
+      "rank": 11,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-18T17:23:44Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 11
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "GPT-Live-1.2",
+      "description": "OpenAI has introduced GPT-Live-1.2, an upgrade for ChatGPT that enables full-duplex live video chat capabilities.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.-rCEYCSEqNFOJAgNVqTOoQHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T17:23:44Z",
+      "first_seen": "2026-12-18T17:23:44Z",
+      "published": null,
+      "last_seen": "2026-12-18T18:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "luigi-mangione",
+      "rank": 12,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-18T15:23:42Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-18T16:23:39Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-18T17:23:44Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 12
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Luigi Mangione",
+      "description": "Luigi Mangione is awaiting sentencing after admitting to the killing of UnitedHealthcare CEO Brian Thompson.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.XyfhCx0rxTyIdAMX3aB99g?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T15:23:42Z",
+      "first_seen": "2026-12-18T15:23:42Z",
+      "published": null,
+      "last_seen": "2026-12-18T18:23:38Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "naviferias",
+      "rank": 13,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 13
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Naviferias",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-18T18:23:38Z",
+      "first_seen": "2026-12-18T18:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-18T18:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "good-friday",
+      "rank": 14,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-18T12:23:36Z",
-          "r": 1
-        },
         {
           "t": "2026-12-18T13:23:32Z",
           "r": 1
@@ -270,12 +498,16 @@
         {
           "t": "2026-12-18T17:23:44Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 14
         }
       ],
-      "rank_change": -7,
+      "rank_change": -13,
       "is_new": false,
       "topic": "Good Friday",
-      "description": "The phrase is trending as a recurring segment title used by various local news outlets to share positive and uplifting community stories.",
+      "description": "The term is trending due to various local news segments across the U.S. that feature positive or heartwarming community stories under the 'Feel Good Friday' headline.",
       "description_source": "gemini",
       "url": "",
       "image_url": "",
@@ -284,67 +516,37 @@
       "started_trending": "2026-12-18T12:23:36Z",
       "first_seen": "2026-12-18T12:23:36Z",
       "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-18T18:23:38Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "belgium",
-      "rank": 9,
+      "id": "cory-mills",
+      "rank": 15,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-18T17:23:44Z",
-          "r": 9
+          "t": "2026-12-18T18:23:38Z",
+          "r": 15
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Belgium",
-      "description": "Belgium is in the news due to various reports, including warnings of internet disruptions, its inclusion on a Florida blacklist, and a rising budget deficit forecast.",
+      "topic": "Cory Mills",
+      "description": "The House Ethics Committee has referred Representative Cory Mills to the Department of Justice for a criminal investigation regarding unexplained cash deposits totaling $450,000.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.0FMn7WA4Su_0EMYteg6QbAHaE8?r=0&pid=Api",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.4mYCE44HAUvecQHY9hdhVAHaLH&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-18T17:23:44Z",
-      "first_seen": "2026-12-18T17:23:44Z",
+      "started_trending": "2026-12-18T18:23:38Z",
+      "first_seen": "2026-12-18T18:23:38Z",
       "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "hydrogen",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T17:23:44Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Hydrogen",
-      "description": "Hydrogen is trending as it is being replaced by Google's new Gemini Helium AI model, while also remaining a topic in industrial energy sectors.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.ox6umO2SWMYboHZYgi_DiAHaGJ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T17:23:44Z",
-      "first_seen": "2026-12-18T17:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
+      "last_seen": "2026-12-18T18:23:38Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -353,7 +555,7 @@
     },
     {
       "id": "miyamoto",
-      "rank": 11,
+      "rank": 16,
       "previous_rank": 7,
       "rank_4h_ago": 7,
       "rank_history": [
@@ -372,12 +574,16 @@
         {
           "t": "2026-12-18T17:23:44Z",
           "r": 11
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 16
         }
       ],
-      "rank_change": -4,
+      "rank_change": -9,
       "is_new": false,
       "topic": "Miyamoto",
-      "description": "Shigeru Miyamoto is trending as Nintendo prepares to reveal a long-awaited project, specifically a Legend of Zelda movie, during an upcoming Direct.",
+      "description": "Nintendo is set to reveal a long-awaited project related to The Legend of Zelda during a Nintendo Direct event on December 22.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.cQz7XQzsc2FDgMQoqjJAawHaEK?r=0&pid=Api",
@@ -386,164 +592,16 @@
       "started_trending": "2026-12-18T14:23:34Z",
       "first_seen": "2026-12-18T14:23:34Z",
       "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "gpt-live-1-2",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T17:23:44Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "GPT-Live-1.2",
-      "description": "OpenAI has launched GPT-Live-1.2, a new model for ChatGPT that features full-duplex video capabilities and API access.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.-rCEYCSEqNFOJAgNVqTOoQHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T17:23:44Z",
-      "first_seen": "2026-12-18T17:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "luigi-mangione",
-      "rank": 13,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
-      "rank_history": [
-        {
-          "t": "2026-12-18T15:23:42Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-18T16:23:39Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-18T17:23:44Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Luigi Mangione",
-      "description": "Luigi Mangione is set to be sentenced for the killing of UnitedHealthcare CEO Brian Thompson.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.XyfhCx0rxTyIdAMX3aB99g?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T15:23:42Z",
-      "first_seen": "2026-12-18T15:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tyrone",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-18T17:23:44Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Tyrone",
-      "description": "The name Tyrone is trending due to local news reports involving a school district, a running club, and a character storyline on the show Coronation Street.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-18T17:23:44Z",
-      "first_seen": "2026-12-18T17:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "red-friday",
-      "rank": 15,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-18T12:23:36Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-18T13:23:32Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-18T14:23:34Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-18T15:23:42Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-18T16:23:39Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-18T17:23:44Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -13,
-      "is_new": false,
-      "topic": "RED Friday",
-      "description": "The term is trending due to various unrelated Friday events, including a Red Wings hockey game, transit service suspensions, and charity drives.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-18T11:23:38Z",
-      "first_seen": "2026-12-18T11:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
+      "last_seen": "2026-12-18T18:23:38Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "boca-raton-bowl",
-      "rank": 16,
+      "rank": 17,
       "previous_rank": 11,
       "rank_4h_ago": 11,
       "rank_history": [
@@ -554,12 +612,16 @@
         {
           "t": "2026-12-18T17:23:44Z",
           "r": 16
+        },
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 17
         }
       ],
-      "rank_change": -5,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Boca Raton Bowl",
-      "description": "The Boca Raton Bowl is scheduled for December 18, 2026, featuring a matchup between UConn and FAU.",
+      "description": "The Boca Raton Bowl is trending as fans and analysts discuss the upcoming matchup between UConn and Florida Atlantic.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.GwENJQ6XXWCLzXcjIzESWQ&pid=15.1",
@@ -568,10 +630,40 @@
       "started_trending": "2026-12-18T16:23:39Z",
       "first_seen": "2026-12-18T16:23:39Z",
       "published": null,
-      "last_seen": "2026-12-18T17:23:44Z",
+      "last_seen": "2026-12-18T18:23:38Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "raisingthecannons",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-18T18:23:38Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#RaisingTheCannons",
+      "description": "The reality show Raising the Cannons, which follows Nick Cannon and his family, is trending on social media following its release on Netflix.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.cvmdNtgcES4z0nNCfwAVfQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-18T18:23:38Z",
+      "first_seen": "2026-12-18T18:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-18T18:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
