@@ -1,11 +1,11 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-19T18:25:49Z",
+  "updated": "2026-12-19T19:25:35Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 20,
+  "count": 19,
   "items": [
     {
       "id": "iowa",
@@ -20,12 +20,16 @@
         {
           "t": "2026-12-19T18:23:40Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 1
         }
       ],
       "rank_change": 0,
       "is_new": false,
       "topic": "Iowa",
-      "description": "Iowa is trending as the team prepares to face Tennessee in the College Football Playoff first round, drawing massive sports media attention.",
+      "description": "Iowa and Tennessee face off in the first round of the College Football Playoff, drawing significant attention regarding game coverage, odds, and venue details.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.AiLgzSRXizvX0lIU5L976gHaIF?r=0&pid=Api",
@@ -34,7 +38,7 @@
       "started_trending": "2026-12-19T17:23:39Z",
       "first_seen": "2026-12-19T17:23:39Z",
       "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
+      "last_seen": "2026-12-19T19:23:35Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -42,29 +46,263 @@
       "extra": {}
     },
     {
-      "id": "bishop",
+      "id": "heupel",
       "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
       "rank_history": [
         {
           "t": "2026-12-19T18:23:40Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
           "r": 2
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Bishop",
-      "description": "Tennessee running back DeSean Bishop is trending after exiting the College Football Playoff game against Iowa due to an injury.",
+      "rank_change": 10,
+      "is_new": false,
+      "topic": "Heupel",
+      "description": "Tennessee coach Josh Heupel is making headlines after nailing the crossbar for a charity donation during College GameDay, as well as facing criticism for a costly coaching decision during their playoff game against Iowa.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.GTZoJSSghMjk69JnTiGGIA&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.Wzx1ZjJHd3DFq3Pe4dQ3XQ?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-19T18:23:40Z",
       "first_seen": "2026-12-19T18:23:40Z",
       "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "solanke",
+      "rank": 3,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-19T18:23:40Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Solanke",
+      "description": "Dominic Solanke missed a major scoring chance in the opening minute for Tottenham against Liverpool, drawing attention as the team evaluates its striker options.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.10tFssSskqU1Gm1pA8oHhwHaFB?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T18:23:40Z",
+      "first_seen": "2026-12-19T18:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "melania",
+      "rank": 4,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
+      "rank_history": [
+        {
+          "t": "2026-12-19T18:23:40Z",
+          "r": 17
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 4
+        }
+      ],
+      "rank_change": 13,
+      "is_new": false,
+      "topic": "Melania",
+      "description": "Melania Trump has strongly denied and called \"lies\" recent claims made by lawmaker Thomas Massie suggesting she is included in remaining Epstein files.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.Rm9KBRA1TPcuHWDegBBFHg?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T18:23:40Z",
+      "first_seen": "2026-12-19T18:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ryan-moesch",
+      "rank": 5,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-12-19T18:23:40Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 5
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "Ryan Moesch",
+      "description": "Ryan Moesch contributed a key assist with an alley-oop pass to Amarri Monroe during Syracuse's victory over Providence.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.bBhPubyjDa8Vx5VYk5JjwgHaFj&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T18:23:40Z",
+      "first_seen": "2026-12-19T18:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "hank-brown",
+      "rank": 6,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-12-19T18:23:40Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Hank Brown",
+      "description": "Iowa quarterback Hank Brown is trending as fans discuss his performance in the College Football Playoff, his NIL valuation, and personal life news.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.ngWrr2ffaOkXfoWxJYSbnwHaE7?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T18:23:40Z",
+      "first_seen": "2026-12-19T18:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "isak",
+      "rank": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 7
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Isak",
+      "description": "Liverpool manager Andoni Iraola and others have defended forward Alexander Isak amid a current goal drought as the team prepares to face Spurs.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.RC9Y1tINZGngRGnwHxtqzgHaEo&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T19:23:35Z",
+      "first_seen": "2026-12-19T19:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "massie",
+      "rank": 8,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 8
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Massie",
+      "description": "Representative Thomas Massie is trending following a public dispute with Melania Trump over his claims regarding the remaining Epstein files.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.7oOu-HH639vY4vh4ei9KDAHaFR?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T19:23:35Z",
+      "first_seen": "2026-12-19T19:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "george-macintyre",
+      "rank": 9,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-19T18:23:40Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 9
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "George MacIntyre",
+      "description": "Tennessee quarterback George MacIntyre is drawing attention ahead of his first playoff game, with analysts discussing his NIL valuation and advice from coaches.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.2ZK5vcB3O33PpsDAb5mGfAHaFO?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T18:23:40Z",
+      "first_seen": "2026-12-19T18:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-19T19:23:35Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -73,7 +311,7 @@
     },
     {
       "id": "neyland",
-      "rank": 3,
+      "rank": 10,
       "previous_rank": 6,
       "rank_4h_ago": 6,
       "rank_history": [
@@ -84,12 +322,16 @@
         {
           "t": "2026-12-19T18:23:40Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 10
         }
       ],
-      "rank_change": 3,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Neyland",
-      "description": "Neyland Stadium is trending as it hosts the high-profile College Football Playoff matchup between Tennessee and Iowa.",
+      "description": "Neyland Stadium is trending as it hosts the high-stakes College Football Playoff matchup between Tennessee and Iowa, alongside game-day events and stadium news.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIF.Hu5xkcaxShyeI3AfeeK1IA?r=0&pid=Api",
@@ -98,7 +340,7 @@
       "started_trending": "2026-12-19T17:23:39Z",
       "first_seen": "2026-12-19T17:23:39Z",
       "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
+      "last_seen": "2026-12-19T19:23:35Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -106,153 +348,29 @@
       "extra": {}
     },
     {
-      "id": "solanke",
-      "rank": 4,
+      "id": "gmac",
+      "rank": 11,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 4
+          "t": "2026-12-19T19:23:35Z",
+          "r": 11
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Solanke",
-      "description": "Dominic Solanke is trending on social media after missing a massive scoring chance for Tottenham in the opening minute against Liverpool.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.10tFssSskqU1Gm1pA8oHhwHaFB?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "donnarumma",
-      "rank": 5,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-19T17:23:39Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 5
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Donnarumma",
-      "description": "Gianluigi Donnarumma is trending after a costly late error gifted Hull City a goal during Manchester City's Premier League match.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.gZ2iIPuOB_9HB9C-HpvYkQHaFJ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T17:23:39Z",
-      "first_seen": "2026-12-19T17:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "qua-moss",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 6
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Qua Moss",
-      "description": "Tennessee defensive back Qua Moss is trending after suffering an injury on a punt return during the game against Iowa.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.4gHjRk10Mte2dT_NHAIVQwHaD4?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "hank-brown",
-      "rank": 7,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 7
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Hank Brown",
-      "description": "Iowa quarterback Hank Brown is trending on social media alongside discussions of his NIL value and fiancée Brooke Walden.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.ngWrr2ffaOkXfoWxJYSbnwHaE7?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ryan-moesch",
-      "rank": 8,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 8
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Ryan Moesch",
+      "topic": "GMac",
       "description": "",
-      "description_source": "no_info",
+      "description_source": "",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
+      "started_trending": "2026-12-19T19:23:35Z",
+      "first_seen": "2026-12-19T19:23:35Z",
       "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
+      "last_seen": "2026-12-19T19:23:35Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -260,29 +378,97 @@
       "extra": {}
     },
     {
-      "id": "george-macintyre",
-      "rank": 9,
+      "id": "gakpo",
+      "rank": 12,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
+      "rank_history": [
+        {
+          "t": "2026-12-19T18:23:40Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "Gakpo",
+      "description": "Cody Gakpo scored a crucial first-half goal for Liverpool against Tottenham after capitalizing on an opponent's error.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.X5JVqDWwXph9_ASh443MXgHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T18:23:40Z",
+      "first_seen": "2026-12-19T18:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bishop",
+      "rank": 13,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
+      "rank_history": [
+        {
+          "t": "2026-12-19T18:23:40Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 13
+        }
+      ],
+      "rank_change": -11,
+      "is_new": false,
+      "topic": "Bishop",
+      "description": "Tennessee running back DeSean Bishop exited the College Football Playoff game against Iowa due to an apparent shoulder injury.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.GTZoJSSghMjk69JnTiGGIA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T18:23:40Z",
+      "first_seen": "2026-12-19T18:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kirk-ferentz",
+      "rank": 14,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 9
+          "t": "2026-12-19T19:23:35Z",
+          "r": 14
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "George MacIntyre",
-      "description": "Tennessee quarterback George MacIntyre is trending on social media ahead of his first College Football Playoff game and amid talk of his NIL value.",
+      "topic": "Kirk Ferentz",
+      "description": "Iowa coach Kirk Ferentz is making news as he prepares his team for their College Football Playoff debut and deals with stadium noise expectations.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.2ZK5vcB3O33PpsDAb5mGfAHaFO?r=0&pid=Api",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.evBBEhfMbGYWkOP7tKnZHQHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
+      "started_trending": "2026-12-19T19:23:35Z",
+      "first_seen": "2026-12-19T19:23:35Z",
       "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
+      "last_seen": "2026-12-19T19:23:35Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -290,42 +476,38 @@
       "extra": {}
     },
     {
-      "id": "a-ja",
-      "rank": 10,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "id": "providence",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-19T17:23:39Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 10
+          "t": "2026-12-19T19:23:35Z",
+          "r": 15
         }
       ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "A'ja",
-      "description": "A'ja Wilson is trending on social media after announcing in a Vogue interview that she is pregnant and engaged to Bam Adebayo.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Providence",
+      "description": "Providence and Syracuse are trending on social media as fans look up live streams, TV channels, and scores for their men's basketball matchup.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.vj8CzUqmAf9hyGIbuPGtpA?r=0&pid=Api",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.RAFuXVMZ0myIfroLSivDsw?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-19T17:23:39Z",
-      "first_seen": "2026-12-19T17:23:39Z",
+      "started_trending": "2026-12-19T19:23:35Z",
+      "first_seen": "2026-12-19T19:23:35Z",
       "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "go-hawks",
-      "rank": 11,
+      "rank": 16,
       "previous_rank": 13,
       "rank_4h_ago": 13,
       "rank_history": [
@@ -340,12 +522,16 @@
         {
           "t": "2026-12-19T18:23:40Z",
           "r": 11
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 16
         }
       ],
-      "rank_change": 2,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Go Hawks",
-      "description": "Fans cheering 'Go Hawks' are trending as law enforcement reportedly disperses Iowa fans and tailgates ahead of the Tennessee playoff game.",
+      "description": "Iowa fans are making headlines on social media after law enforcement reportedly dispersed tailgates and removed fans from a donor lot ahead of the game in Tennessee.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.tl3_VJHK_TbexqMbFPhXjwHaE_?r=0&pid=Api",
@@ -354,7 +540,7 @@
       "started_trending": "2026-12-19T16:23:39Z",
       "first_seen": "2026-12-19T16:23:39Z",
       "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
+      "last_seen": "2026-12-19T19:23:35Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -362,63 +548,37 @@
       "extra": {}
     },
     {
-      "id": "heupel",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Heupel",
-      "description": "Tennessee head coach Josh Heupel is trending after successfully hitting the crossbar on College GameDay to secure a $150,000 charity donation.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.Wzx1ZjJHd3DFq3Pe4dQ3XQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "rocky-top",
-      "rank": 13,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
+      "id": "donnarumma",
+      "rank": 17,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-19T17:23:39Z",
-          "r": 9
+          "r": 2
         },
         {
           "t": "2026-12-19T18:23:40Z",
-          "r": 13
+          "r": 5
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 17
         }
       ],
-      "rank_change": -4,
+      "rank_change": -15,
       "is_new": false,
-      "topic": "Rocky Top",
-      "description": "Rocky Top is trending as the Tennessee tradition takes center stage while hosting its very first College Football Playoff game.",
+      "topic": "Donnarumma",
+      "description": "Manchester City goalkeeper Donnarumma is facing heavy discussion after a costly howler against Hull City, though manager Maresca maintains his support.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.91V_hJ58BpsG5_XbJ0MOvgHaEJ?r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.gZ2iIPuOB_9HB9C-HpvYkQHaFJ?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-19T17:23:39Z",
       "first_seen": "2026-12-19T17:23:39Z",
       "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
+      "last_seen": "2026-12-19T19:23:35Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -426,224 +586,74 @@
       "extra": {}
     },
     {
-      "id": "gakpo",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Gakpo",
-      "description": "Cody Gakpo is trending after capitalizing on an opponent's error to give Liverpool the lead in a match against Tottenham.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.X5JVqDWwXph9_ASh443MXgHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tony-diaz",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Tony Diaz",
-      "description": "Tony Diaz is trending as he prepares to face former high school teammates in the College Football Playoff game in Knoxville.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP._WP61fQeAgXOZElq45sUaQHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "govols",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 16
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#GoVols",
-      "description": "The hashtag GoVols is trending as Tennessee releases hype videos and kicks off its College Football Playoff matchup against Iowa.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.VBjNdh1UA_x9Ts4yDbTj9AHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "melania",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Melania",
-      "description": "Melania Trump is trending after lashing out at GOP Representative Thomas Massie over comments regarding Epstein files.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.Rm9KBRA1TPcuHWDegBBFHg?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tk-keys",
+      "id": "qua-moss",
       "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
           "t": "2026-12-19T18:23:40Z",
-          "r": 18
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "TK Keys",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "special-teams",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T18:23:40Z",
-          "r": 19
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Special Teams",
-      "description": "Special teams is trending following college football coaching news, including Ohio State reportedly hiring Luke Paschall as coordinator.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.14ylTVAdAk5zNiYltjeCRAHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tpusa",
-      "rank": 20,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-12-19T15:23:39Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-19T16:23:39Z",
           "r": 6
         },
         {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 18
+        }
+      ],
+      "rank_change": -12,
+      "is_new": false,
+      "topic": "Qua Moss",
+      "description": "Tennessee defensive back Qua Moss suffered an injury during a punt return against Iowa and was transported from Neyland Stadium in an ambulance.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.4gHjRk10Mte2dT_NHAIVQwHaD4?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T18:23:40Z",
+      "first_seen": "2026-12-19T18:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "a-ja",
+      "rank": 19,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
           "t": "2026-12-19T17:23:39Z",
-          "r": 8
+          "r": 4
         },
         {
           "t": "2026-12-19T18:23:40Z",
-          "r": 20
+          "r": 10
+        },
+        {
+          "t": "2026-12-19T19:23:35Z",
+          "r": 19
         }
       ],
-      "rank_change": -6,
+      "rank_change": -15,
       "is_new": false,
-      "topic": "TPUSA",
-      "description": "TPUSA is trending following discussions of its annual AmericaFest gathering in Phoenix, a speed-dating event, and related political speeches.",
+      "topic": "A'ja",
+      "description": "WNBA star A'ja Wilson and NBA player Bam Adebayo announced in an exclusive Vogue interview that they are engaged and expecting their first child together.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.246McZpNDgf6lvCu6LfS8QHaEK?r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.vj8CzUqmAf9hyGIbuPGtpA?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-19T15:23:39Z",
-      "first_seen": "2026-12-19T15:23:39Z",
+      "started_trending": "2026-12-19T17:23:39Z",
+      "first_seen": "2026-12-19T17:23:39Z",
       "published": null,
-      "last_seen": "2026-12-19T18:23:40Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-19T19:23:35Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     }
