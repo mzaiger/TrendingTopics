@@ -1,36 +1,36 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-19T01:27:10Z",
+  "updated": "2026-12-19T02:26:30Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 20,
   "items": [
     {
-      "id": "smackdown",
+      "id": "charlie-becker",
       "rank": 1,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-19T01:23:39Z",
+          "t": "2026-12-19T02:23:41Z",
           "r": 1
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "#SmackDown",
-      "description": "WWE SmackDown is trending following recent title matches, including Trick Williams defending his United States Championship against Damian Priest.",
+      "topic": "Charlie Becker",
+      "description": "Charlie Becker is a record-setting Indiana University wide receiver and a projected first-round NFL draft pick who is currently trending for his performance in the College Football Playoff game against BYU.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.NQM/uh0QTQhELPviEy64iQ&pid=15.1",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.AT725lA/fNcgp52n1oTfug&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-19T01:23:39Z",
-      "first_seen": "2026-12-19T01:23:39Z",
+      "started_trending": "2026-12-19T02:23:41Z",
+      "first_seen": "2026-12-19T02:23:41Z",
       "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
+      "last_seen": "2026-12-19T02:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -40,18 +40,22 @@
     {
       "id": "indiana",
       "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-19T01:23:39Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 2
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Indiana",
-      "description": "Indiana is trending as the university's football team prepares to face BYU in the College Football Playoff.",
+      "description": "Indiana University's football team is trending due to their College Football Playoff matchup against BYU and recent discussions regarding the fairness of their playoff seeding.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.0ZY2ANrdlfpJ2zErPOK70Q&pid=15.1",
@@ -60,28 +64,32 @@
       "started_trending": "2026-12-19T01:23:39Z",
       "first_seen": "2026-12-19T01:23:39Z",
       "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "josh-hoover",
       "rank": 3,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
       "rank_history": [
         {
           "t": "2026-12-19T01:23:39Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 3
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Josh Hoover",
-      "description": "Indiana football quarterback Josh Hoover is a trending topic as he prepares for his upcoming College Football Playoff appearance.",
+      "description": "Indiana quarterback Josh Hoover is trending after a viral video showed him colliding with a referee while attempting to chase down a BYU player during a 100-yard pick-six touchdown.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.9DR593shaPATnhPdxijdXA&pid=15.1",
@@ -90,7 +98,71 @@
       "started_trending": "2026-12-19T01:23:39Z",
       "first_seen": "2026-12-19T01:23:39Z",
       "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "smackdown",
+      "rank": 4,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
+      "rank_history": [
+        {
+          "t": "2026-12-19T01:23:39Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 4
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "#SmackDown",
+      "description": "WWE SmackDown is trending following the latest episode featuring Trick Williams defending his United States Title against Damian Priest and ongoing storylines involving Sami Zayn.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.NQM/uh0QTQhELPviEy64iQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T01:23:39Z",
+      "first_seen": "2026-12-19T01:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "cignetti",
+      "rank": 5,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 5
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Cignetti",
+      "description": "Indiana head coach Curt Cignetti is trending after facing criticism for his behavior and having an item thrown at him by fans upon arriving for the College Football Playoff game against BYU.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.EZ8mNLrKgJxS4fEtwehNfw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T02:23:41Z",
+      "first_seen": "2026-12-19T02:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -98,8 +170,336 @@
       "extra": {}
     },
     {
+      "id": "iufb",
+      "rank": 6,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-12-19T01:23:39Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "#iufb",
+      "description": "The hashtag #iufb is trending as fans discuss Indiana University's football team, specifically the hostile reception head coach Curt Cignetti received from BYU fans before their playoff game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.0ZY2ANrdlfpJ2zErPOK70Q&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T01:23:39Z",
+      "first_seen": "2026-12-19T01:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "provo",
+      "rank": 7,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-19T00:23:38Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-19T01:23:39Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 7
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Provo",
+      "description": "Provo, Utah, is trending as the host city for the College Football Playoff game between BYU and Indiana, which also featured a broadcast of ESPN's College GameDay.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.UKC5TOBlNy6_V52ETOAqVgHaE7?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T00:23:38Z",
+      "first_seen": "2026-12-19T00:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "pick-6",
+      "rank": 8,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
+      "rank_history": [
+        {
+          "t": "2026-12-19T01:23:39Z",
+          "r": 18
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 8
+        }
+      ],
+      "rank_change": 10,
+      "is_new": false,
+      "topic": "Pick 6",
+      "description": "A pick-six is trending after a controversial play in the Indiana vs. BYU College Football Playoff game where a referee appeared to trip an Indiana player during a 99-yard touchdown return.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th?id=OIF.bWsLVDa///k2jfnucz3rmg&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T01:23:39Z",
+      "first_seen": "2026-12-19T01:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "hoosiers",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 9
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Hoosiers",
+      "description": "The Indiana Hoosiers are trending due to their strong performance in both men's basketball and their College Football Playoff appearance against the BYU Cougars.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.pza7qozTMOdCaRUmGw62CwHaLH&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T02:23:41Z",
+      "first_seen": "2026-12-19T02:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "iuvsbyu",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#IUvsBYU",
+      "description": "The hashtag #IUvsBYU is trending as fans follow the College Football Playoff matchup between the Indiana Hoosiers and the BYU Cougars.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.0zfrT7d1sea1lmKLwbqchg?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T02:23:41Z",
+      "first_seen": "2026-12-19T02:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ajay",
+      "rank": 11,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-19T01:23:39Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -6,
+      "is_new": false,
+      "topic": "Ajay",
+      "description": "OKC Thunder guard Ajay Mitchell is trending after suffering a knee injury during a game against the Hornets that required him to be carried off the court.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.uwbraQ1YLaWIFPCdOtswwwHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T01:23:39Z",
+      "first_seen": "2026-12-19T01:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "cougars",
+      "rank": 12,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
+      "rank_history": [
+        {
+          "t": "2026-12-19T01:23:39Z",
+          "r": 17
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 5,
+      "is_new": false,
+      "topic": "Cougars",
+      "description": "The BYU Cougars are trending as they compete in the College Football Playoff against the Indiana Hoosiers.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.ncd99ePJV5XVkTbbtd8Uug?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T01:23:39Z",
+      "first_seen": "2026-12-19T01:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "adou",
+      "rank": 13,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 13
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Adou",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-19T02:23:41Z",
+      "first_seen": "2026-12-19T02:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "gaetz",
+      "rank": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 14
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Gaetz",
+      "description": "Matt Gaetz is trending as he is expected to speak at the Turning Point USA AmericaFest event.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.6d-SXfqgJQgcojliiGoEXwHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T02:23:41Z",
+      "first_seen": "2026-12-19T02:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "gocougs",
+      "rank": 15,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
+      "rank_history": [
+        {
+          "t": "2026-12-19T01:23:39Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 15
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "#GoCougs",
+      "description": "The hashtag #GoCougs is trending as BYU fans show support for their team ahead of the College Football Playoff game against Indiana.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.xFM6TTv6jJ0HUmCC3G09/w&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T01:23:39Z",
+      "first_seen": "2026-12-19T01:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
       "id": "luigi-mangione",
-      "rank": 4,
+      "rank": 16,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -118,12 +518,16 @@
         {
           "t": "2026-12-19T01:23:39Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 16
         }
       ],
-      "rank_change": -3,
+      "rank_change": -15,
       "is_new": false,
       "topic": "Luigi Mangione",
-      "description": "Luigi Mangione has been sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
+      "description": "Luigi Mangione is trending after being sentenced to 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.mE0ab9c0H4ZrB300lTHJtg&pid=15.1",
@@ -132,185 +536,7 @@
       "started_trending": "2026-12-18T22:23:38Z",
       "first_seen": "2026-12-18T22:23:38Z",
       "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ajay",
-      "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 5
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Ajay",
-      "description": "OKC Thunder guard Ajay Mitchell is trending after being carried off the court following a scary-looking knee injury during a game.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.uwbraQ1YLaWIFPCdOtswwwHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T01:23:39Z",
-      "first_seen": "2026-12-19T01:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "provo",
-      "rank": 6,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-19T00:23:38Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 6
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Provo",
-      "description": "Provo is trending as the host city for the College Football Playoff game between Indiana and BYU.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.UKC5TOBlNy6_V52ETOAqVgHaE7?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T00:23:38Z",
-      "first_seen": "2026-12-19T00:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "iufb",
-      "rank": 7,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 7
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#iufb",
-      "description": "The Indiana football team is trending following criticism regarding a risky playoff decision made by coach Curt Cignetti before their game against BYU.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.0ZY2ANrdlfpJ2zErPOK70Q&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T01:23:39Z",
-      "first_seen": "2026-12-19T01:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "matt-gaetz",
-      "rank": 8,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-12-18T23:23:59Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-19T00:23:38Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 8
-        }
-      ],
-      "rank_change": 6,
-      "is_new": false,
-      "topic": "Matt Gaetz",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-18T23:23:59Z",
-      "first_seen": "2026-12-18T23:23:59Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "brian-thompson",
-      "rank": 9,
-      "previous_rank": 19,
-      "rank_4h_ago": 19,
-      "rank_history": [
-        {
-          "t": "2026-12-18T20:23:44Z",
-          "r": 19
-        },
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-18T23:23:59Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-19T00:23:38Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 9
-        }
-      ],
-      "rank_change": 10,
-      "is_new": false,
-      "topic": "Brian Thompson",
-      "description": "The family of Brian Thompson is in the news after delivering emotional statements during the sentencing of his killer, Luigi Mangione.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.fcxKFQ1qWo809SHlTMw-2AHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T20:23:44Z",
-      "first_seen": "2026-12-18T20:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
+      "last_seen": "2026-12-19T02:23:41Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -318,44 +544,10 @@
       "extra": {}
     },
     {
-      "id": "dennis-gates",
-      "rank": 10,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-19T00:23:38Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 10
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Dennis Gates",
-      "description": "Missouri basketball coach Dennis Gates is facing scrutiny following a significant 92-57 loss to Indiana.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.EfEVHQdBVLfrc7NwZ52AVg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T00:23:38Z",
-      "first_seen": "2026-12-19T00:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "raisingthecannons",
-      "rank": 11,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
+      "rank": 17,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
       "rank_history": [
         {
           "t": "2026-12-18T20:23:44Z",
@@ -376,12 +568,16 @@
         {
           "t": "2026-12-19T01:23:39Z",
           "r": 11
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 17
         }
       ],
-      "rank_change": -5,
+      "rank_change": -10,
       "is_new": false,
       "topic": "#RaisingTheCannons",
-      "description": "The new Netflix reality series Raising the Cannons, which follows the family life of Nick Cannon, is trending on social media.",
+      "description": "The show Raising the Cannons is trending as viewers discuss the new Netflix series focusing on Nick Cannon and his family life.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.cvmdNtgcES4z0nNCfwAVfQ&pid=15.1",
@@ -390,16 +586,46 @@
       "started_trending": "2026-12-18T18:23:38Z",
       "first_seen": "2026-12-18T18:23:38Z",
       "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "john-mcentee",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "John McEntee",
+      "description": "Former Trump official John McEntee is trending after publicly criticizing the Iran War as a mistake during an appearance at AmericaFest, highlighting divisions within the conservative movement.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.IUTBXe9B0-AcqqIaT_WIkQHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-19T02:23:41Z",
+      "first_seen": "2026-12-19T02:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "easter",
-      "rank": 12,
+      "rank": 19,
       "previous_rank": 8,
       "rank_4h_ago": 8,
       "rank_history": [
@@ -414,12 +640,16 @@
         {
           "t": "2026-12-19T01:23:39Z",
           "r": 12
+        },
+        {
+          "t": "2026-12-19T02:23:41Z",
+          "r": 19
         }
       ],
-      "rank_change": -4,
+      "rank_change": -11,
       "is_new": false,
       "topic": "Easter",
-      "description": "The Minnesota Legislature is trending after deciding to remove Easter from the official state calendar.",
+      "description": "Easter is trending after the Minnesota Legislature removed the holiday from the official 2027 state calendar.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.x2Ox2tB9Z-D09LaZpSpKYAHaFj&pid=15.1",
@@ -428,244 +658,40 @@
       "started_trending": "2026-12-18T23:23:59Z",
       "first_seen": "2026-12-18T23:23:59Z",
       "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-19T02:23:41Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "lady-vols",
-      "rank": 13,
+      "id": "legree",
+      "rank": 20,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 13
+          "t": "2026-12-19T02:23:41Z",
+          "r": 20
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Lady Vols",
-      "description": "The Tennessee Lady Vols basketball team is trending after securing a buzzer-beater victory against Baylor in Nashville.",
+      "topic": "Legree",
+      "description": "Oregon State football player Jesse Legree is trending due to his recent All-American honors and reports of potential interest from the University of Miami.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF./8/76Gc6pPISqenQWAhL1Q&r=0&pid=Api",
+      "image_url": "https://tse3.mm.bing.net/th?id=OIF.7HI78Wt11IbPCZjb/rW0AA&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-19T01:23:39Z",
-      "first_seen": "2026-12-19T01:23:39Z",
+      "started_trending": "2026-12-19T02:23:41Z",
+      "first_seen": "2026-12-19T02:23:41Z",
       "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
+      "last_seen": "2026-12-19T02:23:41Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "cincinnati",
-      "rank": 14,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-12-18T20:23:44Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-18T22:23:38Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-18T23:23:59Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-19T00:23:38Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -13,
-      "is_new": false,
-      "topic": "Cincinnati",
-      "description": "Cincinnati is trending following the football team's recent bowl game appearance against Alabama.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th?id=OIF.zoBHhX5nODAZK0LIbAs/nA&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T20:23:44Z",
-      "first_seen": "2026-12-18T20:23:44Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "curt-cignetti",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Curt Cignetti",
-      "description": "Indiana football coach Curt Cignetti is trending after an item was thrown at him by a fan before the team's playoff game against BYU.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.OTIgtjVu2IrDltj8tj4RAg?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T01:23:39Z",
-      "first_seen": "2026-12-19T01:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "gocougs",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 16
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#GoCougs",
-      "description": "BYU is trending as the team prepares to face Indiana in a highly anticipated College Football Playoff matchup.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.xFM6TTv6jJ0HUmCC3G09/w&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T01:23:39Z",
-      "first_seen": "2026-12-19T01:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "cougars",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 17
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Cougars",
-      "description": "The BYU Cougars are trending as they prepare to host the Indiana Hoosiers in a College Football Playoff game.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.ncd99ePJV5XVkTbbtd8Uug?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T01:23:39Z",
-      "first_seen": "2026-12-19T01:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "pick-6",
-      "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 18
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Pick 6",
-      "description": "Pick 6 is trending as a term related to horse racing betting pools and state lottery games.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th?id=OIF.bWsLVDa///k2jfnucz3rmg&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T01:23:39Z",
-      "first_seen": "2026-12-19T01:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nick-cannon",
-      "rank": 19,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-12-18T23:23:59Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-19T00:23:38Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-19T01:23:39Z",
-          "r": 19
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Nick Cannon",
-      "description": "Nick Cannon is trending due to the release of his new reality series, Raising the Cannons, which documents his life with his children and their mothers.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.J3zPggw8vcN6VyQBshsHqwHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-18T23:23:59Z",
-      "first_seen": "2026-12-18T23:23:59Z",
-      "published": null,
-      "last_seen": "2026-12-19T01:23:39Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     }
