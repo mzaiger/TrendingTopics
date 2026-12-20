@@ -1,15 +1,109 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-20T03:25:45Z",
+  "updated": "2026-12-20T04:28:00Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 20,
+  "count": 19,
   "items": [
     {
-      "id": "aewworldsend",
+      "id": "miami",
       "rank": 1,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 1
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Miami",
+      "description": "The Miami Hurricanes are trending during their College Football Playoff first-round clash against Texas Tech, drawing attention for a sideline paint issue and standout performances.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-20T04:23:37Z",
+      "first_seen": "2026-12-20T04:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "josh-allen",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Josh Allen",
+      "description": "Josh Allen and the Buffalo Bills are trending during their Saturday night showdown against the Chicago Bears.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.Uhw00hypGlrOZ0tRLtIxVg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T04:23:37Z",
+      "first_seen": "2026-12-20T04:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bears",
+      "rank": 3,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
+      "rank_history": [
+        {
+          "t": "2026-12-20T03:23:39Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 3
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
+      "topic": "Bears",
+      "description": "The Chicago Bears are trending during their Saturday night game against the Buffalo Bills amid roster moves and pregame injuries.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.0sqlaKb3JS-YG3QVcD8QVAHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T03:23:39Z",
+      "first_seen": "2026-12-20T03:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "aewworldsend",
+      "rank": 4,
       "previous_rank": 10,
       "rank_4h_ago": 10,
       "rank_history": [
@@ -28,12 +122,16 @@
         {
           "t": "2026-12-20T03:23:39Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 4
         }
       ],
-      "rank_change": 9,
+      "rank_change": 6,
       "is_new": false,
       "topic": "#AEWWorldsEnd",
-      "description": "Trending on social media as match results and title contenders unfold at AEW Worlds End 2026.",
+      "description": "Fans on social media are discussing AEW Worlds End 2026 as Jon Moxley, Konosuke Takeshita, and other wrestlers secure major wins and title matches.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIF.0CYMyg9T1L86wqoJzUyZmg?r=0&pid=Api",
@@ -42,7 +140,7 @@
       "started_trending": "2026-12-20T00:23:39Z",
       "first_seen": "2026-12-20T00:23:39Z",
       "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
+      "last_seen": "2026-12-20T04:23:37Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
@@ -50,68 +148,8 @@
       "extra": {}
     },
     {
-      "id": "bears",
-      "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 2
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Bears",
-      "description": "Trending on social media as the Chicago Bears make roster moves and face the Buffalo Bills in Week 15.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.0sqlaKb3JS-YG3QVcD8QVAHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T03:23:39Z",
-      "first_seen": "2026-12-20T03:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "joe-brady",
-      "rank": 3,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 3
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Joe Brady",
-      "description": "Trending on social media after Bills offensive coordinator Joe Brady faced sideline reactions from players during the game against the Bears.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.j_1uppF10CHF-oZweNjZKAHaFB?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T03:23:39Z",
-      "first_seen": "2026-12-20T03:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "dj-moore",
-      "rank": 4,
+      "rank": 5,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
@@ -122,12 +160,16 @@
         {
           "t": "2026-12-20T03:23:39Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 5
         }
       ],
-      "rank_change": -2,
+      "rank_change": -3,
       "is_new": false,
       "topic": "DJ Moore",
-      "description": "Trending on social media as DJ Moore scored a touchdown against his former team during the matchup between the Bills and Bears.",
+      "description": "DJ Moore is trending after scoring a touchdown against his former team as the Buffalo Bills face the Chicago Bears.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.uXJF_1xtIaqEHDadZBmEjAHaEK&pid=15.1",
@@ -136,44 +178,10 @@
       "started_trending": "2026-12-20T02:23:43Z",
       "first_seen": "2026-12-20T02:23:43Z",
       "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "james-cook",
-      "rank": 5,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-20T02:23:43Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 5
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "James Cook",
-      "description": "Trending on social media as Bills running back James Cook approaches an NFL record and reacts on the sideline during the game against the Bears.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.jPEo0acXpjlLHh2PHYEV8Q&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T02:23:43Z",
-      "first_seen": "2026-12-20T02:23:43Z",
-      "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -194,12 +202,16 @@
         {
           "t": "2026-12-20T03:23:39Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 6
         }
       ],
       "rank_change": 1,
       "is_new": false,
       "topic": "Mensah",
-      "description": "Trending on social media as Miami quarterback Darian Mensah competes in the College Football Playoff.",
+      "description": "Miami quarterback Darian Mensah is trending as he leads his team in the College Football Playoff opening game against Texas Tech.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th?id=OIF.mRraAUZgx0h/6ySSPl/zXA&r=0&pid=Api",
@@ -208,41 +220,75 @@
       "started_trending": "2026-12-20T01:23:35Z",
       "first_seen": "2026-12-20T01:23:35Z",
       "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "gary-trent",
+      "id": "james-cook",
       "rank": 7,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
       "rank_history": [
         {
           "t": "2026-12-20T02:23:43Z",
-          "r": 4
+          "r": 3
         },
         {
           "t": "2026-12-20T03:23:39Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
           "r": 7
         }
       ],
-      "rank_change": -3,
+      "rank_change": -4,
       "is_new": false,
-      "topic": "Gary Trent",
-      "description": "Trending on social media after the NBA stripped the Milwaukee Bucks of draft picks and penalized them over Gary Trent Jr.'s contract.",
+      "topic": "James Cook",
+      "description": "James Cook is trending after expressing frustration on the Bills' sideline during their game against the Bears following a failed goal-line series.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.HSzhXafEZ9ucStu2V0BiVQHaJ4&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.jPEo0acXpjlLHh2PHYEV8Q&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-20T02:23:43Z",
       "first_seen": "2026-12-20T02:23:43Z",
       "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "caleb",
+      "rank": 8,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 8
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Caleb",
+      "description": "Caleb Williams is trending after scoring a 24-yard rushing touchdown for the Chicago Bears in their game against the Buffalo Bills.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.zq9_9i-bz5fwuqFRSXPVBQHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T04:23:37Z",
+      "first_seen": "2026-12-20T04:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-20T04:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -250,33 +296,157 @@
       "extra": {}
     },
     {
-      "id": "bucks",
-      "rank": 8,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
+      "id": "texas-tech",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-20T02:23:43Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 8
+          "t": "2026-12-20T04:23:37Z",
+          "r": 9
         }
       ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Bucks",
-      "description": "Trending on social media after the Milwaukee Bucks were found guilty of salary cap circumvention regarding Gary Trent Jr.'s deal.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Texas Tech",
+      "description": "Texas Tech is trending during their College Football Playoff first-round matchup against the Miami Hurricanes.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.ORKHa55WOhRc11ysm6rOyAHaE8&pid=15.1",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.EoQFIVBEQbPrpWBcqwhS0g&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-20T02:23:43Z",
-      "first_seen": "2026-12-20T02:23:43Z",
+      "started_trending": "2026-12-20T04:23:37Z",
+      "first_seen": "2026-12-20T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "shakir",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Shakir",
+      "description": "Khalil Shakir is trending after making key plays and catching a touchdown pass from Josh Allen in the Bills' game against the Bears.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.QOUpVIvKwPb26PhR98MQYAHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T04:23:37Z",
+      "first_seen": "2026-12-20T04:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "joe-brady",
+      "rank": 11,
+      "previous_rank": 3,
+      "rank_4h_ago": 3,
+      "rank_history": [
+        {
+          "t": "2026-12-20T03:23:39Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -8,
+      "is_new": false,
+      "topic": "Joe Brady",
+      "description": "Joe Brady is trending after having to intervene when Bills running back James Cook grew furious on the sideline following a failed goal-line play.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.j_1uppF10CHF-oZweNjZKAHaFB?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T03:23:39Z",
+      "first_seen": "2026-12-20T03:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "castellanos",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Castellanos",
+      "description": "Texas Tech quarterback Thomas Castellanos is trending after playing in the CFP game against Miami following an NCAA emergency appeal decision.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.yV8eOiM7D4dzI0qZYpNthQHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T04:23:37Z",
+      "first_seen": "2026-12-20T04:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ben-johnson",
+      "rank": 13,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
+      "rank_history": [
+        {
+          "t": "2026-12-20T03:23:39Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 13
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Ben Johnson",
+      "description": "Bears coach Ben Johnson is trending on social media as he addresses team execution issues and roster situations.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.fp65JJsRHarwHBoMhUMnvwHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T03:23:39Z",
+      "first_seen": "2026-12-20T03:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-20T04:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -285,7 +455,7 @@
     },
     {
       "id": "chivsbuf",
-      "rank": 9,
+      "rank": 14,
       "previous_rank": 18,
       "rank_4h_ago": 18,
       "rank_history": [
@@ -296,12 +466,16 @@
         {
           "t": "2026-12-20T03:23:39Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 14
         }
       ],
-      "rank_change": 9,
+      "rank_change": 4,
       "is_new": false,
       "topic": "#CHIvsBUF",
-      "description": "Trending on social media during the game between the Chicago Bears and Buffalo Bills following a controversial interception and player injuries.",
+      "description": "Fans are following live updates and injury news as the Buffalo Bills and Chicago Bears face off in a Saturday night game.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIF.WVug73I1GWLWxl7fJDBlKA?r=0&pid=Api",
@@ -310,159 +484,37 @@
       "started_trending": "2026-12-20T02:23:43Z",
       "first_seen": "2026-12-20T02:23:43Z",
       "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "eagles",
-      "rank": 10,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-20T02:23:43Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 10
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Eagles",
-      "description": "Trending on social media after the Philadelphia Eagles were eliminated from playoff contention following a loss to the Seahawks.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th?id=OIF.15grOEDpYfC7zu/9YqMXfQ&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T00:23:39Z",
-      "first_seen": "2026-12-20T00:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "iowa",
-      "rank": 11,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-12-19T22:23:35Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-19T23:23:38Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-20T02:23:43Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 11
-        }
-      ],
-      "rank_change": -10,
-      "is_new": false,
-      "topic": "Iowa",
-      "description": "Trending on social media after Iowa secured a victory against Tennessee in their College Football Playoff debut.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.7B9nBjHXm31CJOkiqpia1g&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T22:23:35Z",
-      "first_seen": "2026-12-19T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "thieneman",
-      "rank": 12,
+      "id": "kincaid",
+      "rank": 15,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 12
+          "t": "2026-12-20T04:23:37Z",
+          "r": 15
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Thieneman",
-      "description": "Trending on social media after Chicago Bears defensive back Dillon Thieneman suffered a concussion following a controversial interception against the Bills.",
+      "topic": "Kincaid",
+      "description": "Dalton Kincaid is trending as analysts and fans discuss his prop bets and performance for the Buffalo Bills against the Chicago Bears.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.0LcjF7vOGmR4cNbRyH4iZg?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T03:23:39Z",
-      "first_seen": "2026-12-20T03:23:39Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-20T04:23:37Z",
+      "first_seen": "2026-12-20T04:23:37Z",
       "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ben-johnson",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Ben Johnson",
-      "description": "Trending on social media as Chicago Bears coach Ben Johnson addresses team challenges and roster situations.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.fp65JJsRHarwHBoMhUMnvwHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T03:23:39Z",
-      "first_seen": "2026-12-20T03:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
+      "last_seen": "2026-12-20T04:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -471,19 +523,23 @@
     },
     {
       "id": "cooper-flagg",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 16,
+      "previous_rank": 14,
+      "rank_4h_ago": 14,
       "rank_history": [
         {
           "t": "2026-12-20T03:23:39Z",
           "r": 14
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 16
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -2,
+      "is_new": false,
       "topic": "Cooper Flagg",
-      "description": "Trending on social media as Cooper Flagg showcases strong performances and assists on the basketball court.",
+      "description": "Cooper Flagg is trending after scoring 48 points for the Mavericks in a win against the Chicago Bulls in his final game as a teenager.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.dVCd6nsF6V5yLIdgwME19wHaEK?r=0&pid=Api",
@@ -492,94 +548,30 @@
       "started_trending": "2026-12-20T03:23:39Z",
       "first_seen": "2026-12-20T03:23:39Z",
       "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
+      "last_seen": "2026-12-20T04:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "ray-davis",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Ray Davis",
-      "description": "Trending on social media as fantasy football players and analysts discuss Buffalo Bills running back Ray Davis ahead of Week 15.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.MNCMn1n6ln-wzvlPFDcy5AHaE7?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T03:23:39Z",
-      "first_seen": "2026-12-20T03:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "boise",
-      "rank": 16,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-20T02:23:43Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -11,
-      "is_new": false,
-      "topic": "Boise",
-      "description": "Trending on social media after Boise State fell to Texas in the first round of the College Football Playoff.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.B2ntSjCkr/B3L2bFJRt0UA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T01:23:35Z",
-      "first_seen": "2026-12-20T01:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "bradbury",
       "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
       "rank_history": [
         {
           "t": "2026-12-20T03:23:39Z",
           "r": 17
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 17
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Bradbury",
       "description": "",
       "description_source": "no_info",
@@ -590,7 +582,7 @@
       "started_trending": "2026-12-20T03:23:39Z",
       "first_seen": "2026-12-20T03:23:39Z",
       "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
+      "last_seen": "2026-12-20T04:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -598,93 +590,67 @@
       "extra": {}
     },
     {
-      "id": "tiger-johnson",
+      "id": "bucks",
       "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 18
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Tiger Johnson",
-      "description": "Trending on social media after boxer Tiger Johnson scored a brutal knockout victory.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.Kc3HW66l9651drwU_zpPNwHaEY?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T03:23:39Z",
-      "first_seen": "2026-12-20T03:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "darby",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-20T03:23:39Z",
-          "r": 19
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Darby",
-      "description": "Trending on social media after Darby Allin successfully defended his TNT Title at AEW Worlds End.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.xwqIkfPXbcgXmGHDBCJGbwHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T03:23:39Z",
-      "first_seen": "2026-12-20T03:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "kyler-gordon",
-      "rank": 20,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
       "rank_history": [
         {
           "t": "2026-12-20T02:23:43Z",
-          "r": 15
+          "r": 11
         },
         {
           "t": "2026-12-20T03:23:39Z",
-          "r": 20
+          "r": 8
+        },
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 18
         }
       ],
-      "rank_change": -5,
+      "rank_change": -7,
       "is_new": false,
-      "topic": "Kyler Gordon",
-      "description": "Trending on social media after Chicago Bears defensive back Kyler Gordon was ruled out of the game against the Bills due to a pregame hamstring injury.",
+      "topic": "Bucks",
+      "description": "The Milwaukee Bucks are trending after the NBA stripped the team of two first-round draft picks, suspended their general manager, and fined them $15 million for salary-cap circumvention.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.-hWg_zAYNiO4K7uPbwvIwQHaE8?r=0&pid=Api",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.ORKHa55WOhRc11ysm6rOyAHaE8&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-20T02:23:43Z",
       "first_seen": "2026-12-20T02:23:43Z",
       "published": null,
-      "last_seen": "2026-12-20T03:23:39Z",
+      "last_seen": "2026-12-20T04:23:37Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "dawson",
+      "rank": 19,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T04:23:37Z",
+          "r": 19
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Dawson",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-20T04:23:37Z",
+      "first_seen": "2026-12-20T04:23:37Z",
+      "published": null,
+      "last_seen": "2026-12-20T04:23:37Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
