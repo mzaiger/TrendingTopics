@@ -1,15 +1,143 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-20T01:25:50Z",
+  "updated": "2026-12-20T02:27:07Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 20,
   "items": [
     {
-      "id": "eagles",
+      "id": "aewworldsend",
       "rank": 1,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
+      "rank_history": [
+        {
+          "t": "2026-12-20T00:23:39Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-20T01:23:35Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 9,
+      "is_new": false,
+      "topic": "#AEWWorldsEnd",
+      "description": "Fans are buzzing over the Continental Classic final set, new world title contenders crowned, and dramatic matches at AEW Worlds End.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.0CYMyg9T1L86wqoJzUyZmg?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T00:23:39Z",
+      "first_seen": "2026-12-20T00:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "dj-moore",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "DJ Moore",
+      "description": "Bills wide receiver DJ Moore is trending as he plays against his former team, the Chicago Bears.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.uXJF_1xtIaqEHDadZBmEjAHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "james-cook",
+      "rank": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 3
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "James Cook",
+      "description": "Bills star James Cook is trending as he stands on the verge of setting a historic NFL consecutive-game touchdown record.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.jPEo0acXpjlLHh2PHYEV8Q&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "gary-trent",
+      "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 4
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Gary Trent",
+      "description": "The NBA has penalized the Milwaukee Bucks and suspended their general manager following an investigation into Gary Trent Jr.'s deal for salary cap circumvention.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.HSzhXafEZ9ucStu2V0BiVQHaJ4&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "eagles",
+      "rank": 5,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -20,12 +148,16 @@
         {
           "t": "2026-12-20T01:23:35Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 5
         }
       ],
-      "rank_change": 3,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Eagles",
-      "description": "The Philadelphia Eagles are trending due to their Week 15 matchup against the Seattle Seahawks.",
+      "description": "The Philadelphia Eagles are trending after losing 25-17 to the Seattle Seahawks, eliminating them from playoff contention.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th?id=OIF.15grOEDpYfC7zu/9YqMXfQ&r=0&pid=Api",
@@ -34,16 +166,50 @@
       "started_trending": "2026-12-20T00:23:39Z",
       "first_seen": "2026-12-20T00:23:39Z",
       "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mensah",
+      "rank": 6,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-12-20T01:23:35Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Mensah",
+      "description": "Miami quarterback Darian Mensah is drawing attention on social media ahead of the team's College Football Playoff games.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th?id=OIF.mRraAUZgx0h/6ySSPl/zXA&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T01:23:35Z",
+      "first_seen": "2026-12-20T01:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "joe-milton",
-      "rank": 2,
+      "rank": 7,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -58,12 +224,16 @@
         {
           "t": "2026-12-20T01:23:35Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 7
         }
       ],
-      "rank_change": 1,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Joe Milton",
-      "description": "Philadelphia Eagles quarterback Joe Milton III is trending after suffering a left ankle injury and being carted off the field during the game against the Seahawks.",
+      "description": "Eagles quarterback Joe Milton is trending after being carted off the field with a left ankle injury during the game against the Seahawks.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.bv5A4Hg_oApc4JxzZSiHZAHaE8?r=0&pid=Api",
@@ -72,16 +242,16 @@
       "started_trending": "2026-12-19T23:23:38Z",
       "first_seen": "2026-12-19T23:23:38Z",
       "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "iowa",
-      "rank": 3,
+      "rank": 8,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -100,12 +270,16 @@
         {
           "t": "2026-12-20T01:23:35Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 8
         }
       ],
-      "rank_change": -2,
+      "rank_change": -7,
       "is_new": false,
       "topic": "Iowa",
-      "description": "Iowa is trending after pulling off a chaotic College Football Playoff win against Tennessee to secure the program's first CFP victory.",
+      "description": "The Iowa Hawkeyes are trending following their College Football Playoff debut win against Tennessee and ahead of their Cotton Bowl matchup.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.7B9nBjHXm31CJOkiqpia1g&pid=15.1",
@@ -114,41 +288,37 @@
       "started_trending": "2026-12-19T22:23:35Z",
       "first_seen": "2026-12-19T22:23:35Z",
       "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "aewworldsend",
-      "rank": 4,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
+      "id": "seahawks",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 4
+          "t": "2026-12-20T02:23:43Z",
+          "r": 9
         }
       ],
-      "rank_change": 6,
-      "is_new": false,
-      "topic": "#AEWWorldsEnd",
-      "description": "The AEW Worlds End event is trending amid matches, dramatic promos, and Xfinity pay-per-view ordering issues.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Seahawks",
+      "description": "The Seattle Seahawks are trending after securing a 25-17 comeback victory against the Philadelphia Eagles.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.0CYMyg9T1L86wqoJzUyZmg?r=0&pid=Api",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.udKTCCGbuDV862PQsAc2ggHaEK&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-20T00:23:39Z",
-      "first_seen": "2026-12-20T00:23:39Z",
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
       "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
+      "last_seen": "2026-12-20T02:23:43Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -157,19 +327,23 @@
     },
     {
       "id": "boise",
-      "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 10,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
       "rank_history": [
         {
           "t": "2026-12-20T01:23:35Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 10
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -5,
+      "is_new": false,
       "topic": "Boise",
-      "description": "Boise State is trending following a blowout loss to Texas in the first round of the College Football Playoff.",
+      "description": "Boise State is trending after falling to Texas in the first round of the College Football Playoff.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.B2ntSjCkr/B3L2bFJRt0UA&pid=15.1",
@@ -178,7 +352,37 @@
       "started_trending": "2026-12-20T01:23:35Z",
       "first_seen": "2026-12-20T01:23:35Z",
       "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bucks",
+      "rank": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 11
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Bucks",
+      "description": "The Milwaukee Bucks were found guilty of salary cap circumvention regarding Gary Trent Jr., resulting in heavy fines and lost draft picks.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.ORKHa55WOhRc11ysm6rOyAHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -187,19 +391,23 @@
     },
     {
       "id": "tennessee",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 12,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
           "t": "2026-12-20T01:23:35Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 12
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -6,
+      "is_new": false,
       "topic": "Tennessee",
-      "description": "Tennessee is trending after a narrow, one-point College Football Playoff loss to Iowa.",
+      "description": "Tennessee football is trending after a hard-fought 25-24 loss to Iowa in their College Football Playoff debut.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.AtnOllPxBoG6oHyFUpeqIg&pid=15.1",
@@ -208,7 +416,37 @@
       "started_trending": "2026-12-20T01:23:35Z",
       "first_seen": "2026-12-20T01:23:35Z",
       "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "billsmafia",
+      "rank": 13,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 13
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#BillsMafia",
+      "description": "Buffalo Bills fans are trending on social media as they brave freezing weather to support the team against the Chicago Bears.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.67itmNxM1AxQC91Yvr1RngHaHU?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -216,29 +454,179 @@
       "extra": {}
     },
     {
-      "id": "mensah",
-      "rank": 7,
+      "id": "dabears",
+      "rank": 14,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 7
+          "t": "2026-12-20T02:23:43Z",
+          "r": 14
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Mensah",
-      "description": "Miami quarterback Darian Mensah is trending as he leads his team's offense ahead of their College Football Playoff matchup against Texas Tech.",
+      "topic": "#DaBears",
+      "description": "Chicago Bears fans are sharing excitement on social media as their team prepares for their matchup against the Buffalo Bills.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th?id=OIF.mRraAUZgx0h/6ySSPl/zXA&r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.4AmyPF3Ri4NYNgPlaeh2rw?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-20T01:23:35Z",
-      "first_seen": "2026-12-20T01:23:35Z",
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
       "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kyler-gordon",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Kyler Gordon",
+      "description": "Bears cornerback Kyler Gordon is trending after being a late scratch from the lineup due to a hamstring injury sustained during pre-game warmups.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.-hWg_zAYNiO4K7uPbwvIwQHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "big-chungus",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Big Chungus",
+      "description": "Broadcaster Jim Nantz drew social media attention after giving Kyle Monangai the unexpected nickname 'Big Chungus' following a Bears touchdown.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.WQae0kTYXM1cGDSEwR2hQAHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "tyler-bass",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Tyler Bass",
+      "description": "Bills kicker Tyler Bass is drawing fan and fantasy sports discussion as questions arise regarding his recent performances and status.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIF.ne2GiFc4PZ2uVV8aajgKLA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "chivsbuf",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#CHIvsBUF",
+      "description": "Fans are tracking live updates and injury reports for the marquee matchup between the Buffalo Bills and Chicago Bears.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.WVug73I1GWLWxl7fJDBlKA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jay-white",
+      "rank": 19,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 19
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Jay White",
+      "description": "Jay White is trending after being eliminated from the Continental Classic following a referee stoppage loss to Jon Moxley at AEW Worlds End.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.mqa--ote8143QF4cWiJ8eQHaHa?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T02:23:43Z",
+      "first_seen": "2026-12-20T02:23:43Z",
+      "published": null,
+      "last_seen": "2026-12-20T02:23:43Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -247,19 +635,23 @@
     },
     {
       "id": "tanner-mckee",
-      "rank": 8,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 20,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
       "rank_history": [
         {
           "t": "2026-12-20T01:23:35Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-20T02:23:43Z",
+          "r": 20
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -12,
+      "is_new": false,
       "topic": "Tanner McKee",
-      "description": "Tanner McKee is trending after coming on in relief of injured quarterback Joe Milton during the Eagles' game against the Seahawks.",
+      "description": "Tanner McKee is trending after coming on in relief for the injured Joe Milton and attempting a late Hail Mary pass for the Eagles.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIF.RUv6ozLeETHJjV7FJTuJGQ?r=0&pid=Api",
@@ -268,458 +660,10 @@
       "started_trending": "2026-12-20T01:23:35Z",
       "first_seen": "2026-12-20T01:23:35Z",
       "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "texas",
-      "rank": 9,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-19T22:23:35Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-19T23:23:38Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 9
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Texas",
-      "description": "Texas is trending after cruising past Boise State in their College Football Playoff opener to set up a Rose Bowl showdown against Wake Forest.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.rEFhapUdtpQwp8VQ1HHx0gHaHa?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T22:23:35Z",
-      "first_seen": "2026-12-19T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "smitty",
-      "rank": 10,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 10
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Smitty",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-20T00:23:39Z",
-      "first_seen": "2026-12-20T00:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "nick-wayne",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 11
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Nick Wayne",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-20T01:23:35Z",
-      "first_seen": "2026-12-20T01:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "devonta-smith",
-      "rank": 12,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 12
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Devonta Smith",
-      "description": "Philadelphia Eagles wide receiver DeVonta Smith is trending after scoring a blazing 73-yard touchdown against the Seahawks, amid updates regarding a potential back injury.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.q1kaPrj-3ypLWJopYnBnJQHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T00:23:39Z",
-      "first_seen": "2026-12-20T00:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "staley",
-      "rank": 13,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-19T21:23:46Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-19T22:23:35Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-19T23:23:38Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -11,
-      "is_new": false,
-      "topic": "Staley",
-      "description": "Tennessee wide receiver Braylon Staley is trending following a crucial dropped pass that contributed to his team's playoff loss to Iowa.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.zg39Fxxo7tH95G3A8L5ZBw?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T21:23:46Z",
-      "first_seen": "2026-12-19T21:23:46Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "seavsphi",
-      "rank": 14,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 14
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "#SEAvsPHI",
-      "description": "The matchup between the Seahawks and the Eagles is trending as Seattle defeats Philadelphia 25-17 in Week 15.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.8BLdzfL7vFD6cmegzoMh2A?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T01:23:35Z",
-      "first_seen": "2026-12-20T01:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "byron-murphy",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 15
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Byron Murphy",
-      "description": "Seahawks defensive tackle Byron Murphy II is trending after recording a clutch fourth-down sack and setting a new career high against the Eagles.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.7QdnynhOR7ccYgwSS8K6oA?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T01:23:35Z",
-      "first_seen": "2026-12-20T01:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "arch-manning",
-      "rank": 16,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-12-19T21:23:46Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-19T22:23:35Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-19T23:23:38Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Arch Manning",
-      "description": "Arch Manning is trending due to ongoing transfer rumors, NFL draft scouting discussions, and his participation in Texas's College Football Playoff run.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIF.vRmjWKkiOTohYxZO3iev2Q?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T21:23:46Z",
-      "first_seen": "2026-12-19T21:23:46Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "hookem",
-      "rank": 17,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-12-19T22:23:35Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-19T23:23:38Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "#HookEm",
-      "description": "Texas fans are trending on social media celebrating their team's College Football Playoff win over Boise State and looking ahead to the Rose Bowl.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.be2iG4X_PtHxW1FWn8Ii1QHaHa?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T22:23:35Z",
-      "first_seen": "2026-12-19T22:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "heupel",
-      "rank": 18,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-19T20:23:37Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-19T21:23:46Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-19T22:23:35Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-19T23:23:38Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -16,
-      "is_new": false,
-      "topic": "Heupel",
-      "description": "Tennessee coach Josh Heupel is trending after facing widespread backlash and expressing regret over a costly decision to take points off the board in a narrow playoff loss to Iowa.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.Wzx1ZjJHd3DFq3Pe4dQ3XQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-19T18:23:40Z",
-      "first_seen": "2026-12-19T18:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "madison-booker",
-      "rank": 19,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 19
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Madison Booker",
-      "description": "Madison Booker is trending as the undefeated Texas basketball team takes on Duke.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.lVZWFXn7zElW7NU8HC1NlwHaE7?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T01:23:35Z",
-      "first_seen": "2026-12-20T01:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "jd-vance",
-      "rank": 20,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-12-20T00:23:39Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-20T01:23:35Z",
-          "r": 20
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "JD Vance",
-      "description": "JD Vance is trending after being booed and heckled during a speech at a conservative Turning Point USA conference in Phoenix.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.AsqtTI83so5FcuCJBsz0ow?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-20T00:23:39Z",
-      "first_seen": "2026-12-20T00:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-20T01:23:35Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-20T02:23:43Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     }
