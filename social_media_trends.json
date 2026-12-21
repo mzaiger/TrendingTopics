@@ -1,15 +1,113 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-21T02:26:01Z",
+  "updated": "2026-12-21T03:25:56Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 17,
+  "count": 19,
   "items": [
     {
-      "id": "broncos",
+      "id": "gibbs",
       "rank": 1,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-21T02:23:41Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 8,
+      "is_new": false,
+      "topic": "Gibbs",
+      "description": "Jahmyr Gibbs is trending after scoring a 14-yard touchdown for the Detroit Lions and setting the team's single-season rushing touchdown record.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.SG2VRIs7A5UDD8RGDRbOXw?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T02:23:41Z",
+      "first_seen": "2026-12-21T02:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "vikings",
+      "rank": 2,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-21T02:23:41Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 2
+        }
+      ],
+      "rank_change": 2,
+      "is_new": false,
+      "topic": "Vikings",
+      "description": "The Minnesota Vikings are trending in anticipation of their Week 15 Sunday Night Football matchup against the Detroit Lions.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.gDShmJcGpa70HFq5awzRWw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T02:23:41Z",
+      "first_seen": "2026-12-21T02:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "thegildedage",
+      "rank": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 3
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#TheGildedAge",
+      "description": "The Gilded Age is trending on social media following the release of its Season 4 finale, with showrunners and stars discussing major plot points.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T03:23:59Z",
+      "first_seen": "2026-12-21T03:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "broncos",
+      "rank": 4,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -24,12 +122,16 @@
         {
           "t": "2026-12-21T02:23:41Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 4
         }
       ],
-      "rank_change": 2,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Broncos",
-      "description": "The Denver Broncos are trending after securing a dramatic 31-30 victory against the Raiders, led by Bo Nix in the fourth quarter.",
+      "description": "The Denver Broncos are trending after securing a dramatic 31-30 victory over the Las Vegas Raiders, led by quarterback Bo Nix.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.GDzy1bGDq66KwMvSSCKjrw&pid=15.1",
@@ -38,16 +140,16 @@
       "started_trending": "2026-12-21T00:24:05Z",
       "first_seen": "2026-12-21T00:24:05Z",
       "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "cowboys",
-      "rank": 2,
+      "rank": 5,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -62,12 +164,16 @@
         {
           "t": "2026-12-21T02:23:41Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 5
         }
       ],
-      "rank_change": -1,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Cowboys",
-      "description": "The Dallas Cowboys are trending following news that George Pickens was benched for the first series of their game against the Rams due to disciplinary reasons.",
+      "description": "The Dallas Cowboys are trending after being officially eliminated from the NFL playoff race and dealing with roster discipline decisions.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.8Imz/3J0AFMJqRpSFHTk8w&pid=15.1",
@@ -76,16 +182,46 @@
       "started_trending": "2026-12-21T00:24:05Z",
       "first_seen": "2026-12-21T00:24:05Z",
       "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "rhop",
+      "rank": 6,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 6
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#RHOP",
+      "description": "RHOP is trending after an explosive episode where cast member Stacey shattered the fourth wall and producers stepped in.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.wGl0yfocWHce9G_6WbOoUAHaHa?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T03:23:59Z",
+      "first_seen": "2026-12-21T03:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "bo-nix",
-      "rank": 3,
+      "rank": 7,
       "previous_rank": 6,
       "rank_4h_ago": 6,
       "rank_history": [
@@ -100,12 +236,16 @@
         {
           "t": "2026-12-21T02:23:41Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 7
         }
       ],
-      "rank_change": 3,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Bo Nix",
-      "description": "Bo Nix is trending after delivering a late fourth-quarter performance to help the Broncos secure a thrilling 31-30 win over the Raiders.",
+      "description": "Bo Nix is trending after delivering a late fourth-quarter performance and a game-winning touchdown pass to help the Denver Broncos beat the Raiders.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.-H4_cvcStfPQh1D1p0eElQHaHB&pid=15.1",
@@ -114,75 +254,41 @@
       "started_trending": "2026-12-21T00:24:05Z",
       "first_seen": "2026-12-21T00:24:05Z",
       "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "vikings",
-      "rank": 4,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "id": "skol",
+      "rank": 8,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
       "rank_history": [
         {
           "t": "2026-12-21T02:23:41Z",
-          "r": 4
+          "r": 8
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 8
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Vikings",
-      "description": "The Minnesota Vikings are trending as they prepare for a Sunday Night Football matchup against the Detroit Lions to clinch a playoff berth.",
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "#Skol",
+      "description": "The Skol chant and Vikings culture are trending as fans and former players celebrate Minnesota's Sunday Night Football game and new uniforms.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.gDShmJcGpa70HFq5awzRWw&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.vWJjFr8338Vqnkbg1BMu5w&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-21T02:23:41Z",
       "first_seen": "2026-12-21T02:23:41Z",
       "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "raiders",
-      "rank": 5,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-21T00:24:05Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-21T01:23:35Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-21T02:23:41Z",
-          "r": 5
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Raiders",
-      "description": "The Las Vegas Raiders are trending following a crushing 31-30 defeat against the Denver Broncos.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.0it4LYFs/6vesOZoK9C5yg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T00:24:05Z",
-      "first_seen": "2026-12-21T00:24:05Z",
-      "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
+      "last_seen": "2026-12-21T03:23:59Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -190,52 +296,44 @@
       "extra": {}
     },
     {
-      "id": "mendoza",
-      "rank": 6,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "id": "lions",
+      "rank": 9,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
-          "t": "2026-12-20T23:23:39Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-21T00:24:05Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-21T01:23:35Z",
-          "r": 5
-        },
-        {
           "t": "2026-12-21T02:23:41Z",
-          "r": 6
+          "r": 10
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 9
         }
       ],
-      "rank_change": -2,
+      "rank_change": 1,
       "is_new": false,
-      "topic": "Mendoza",
-      "description": "Fernando Mendoza is trending after dazzling fans with an electrifying 56-yard touchdown run and a shovel-pass touchdown in the Raiders' game against the Broncos.",
+      "topic": "Lions",
+      "description": "The Detroit Lions are trending ahead of their Sunday Night Football game against the Minnesota Vikings.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.71mDd21199QqYCSJ48vSzgHaE8&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.koVs84mxucSIu20KuoKU6g?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-20T23:23:39Z",
-      "first_seen": "2026-12-20T23:23:39Z",
+      "started_trending": "2026-12-21T02:23:41Z",
+      "first_seen": "2026-12-21T02:23:41Z",
       "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "mccarthy",
-      "rank": 7,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "rank": 10,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
       "rank_history": [
         {
           "t": "2026-12-20T22:23:36Z",
@@ -256,12 +354,16 @@
         {
           "t": "2026-12-21T02:23:41Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 10
         }
       ],
-      "rank_change": -3,
+      "rank_change": -8,
       "is_new": false,
       "topic": "McCarthy",
-      "description": "Mike McCarthy is facing heavy criticism and rumors regarding his coaching strategy after the Steelers tied with the Ravens.",
+      "description": "Mike McCarthy is trending following heavy criticism and rumors that he has lost the Steelers locker room after a puzzling strategy led to a tie against the Ravens.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIF.7rJlhqhWS2nqNQ5f3EcGBA?r=0&pid=Api",
@@ -270,7 +372,133 @@
       "started_trending": "2026-12-20T22:23:36Z",
       "first_seen": "2026-12-20T22:23:36Z",
       "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "raiders",
+      "rank": 11,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-21T00:24:05Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-21T01:23:35Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-21T02:23:41Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -7,
+      "is_new": false,
+      "topic": "Raiders",
+      "description": "The Las Vegas Raiders are trending following a tough 31-30 defeat against the Denver Broncos.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.0it4LYFs/6vesOZoK9C5yg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T00:24:05Z",
+      "first_seen": "2026-12-21T00:24:05Z",
+      "published": null,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "tomlin",
+      "rank": 12,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
+      "rank_history": [
+        {
+          "t": "2026-12-21T01:23:35Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-21T02:23:41Z",
+          "r": 14
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "Tomlin",
+      "description": "Mike Tomlin is trending after publicly calling out Mike McCarthy's late-game mismanagement and the Steelers' lack of a plan during their tie against the Ravens.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.Wo5b/OHrZkt/3h6l0WbE9g&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T01:23:35Z",
+      "first_seen": "2026-12-21T01:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mendoza",
+      "rank": 13,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-20T23:23:39Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-21T00:24:05Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-21T01:23:35Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-21T02:23:41Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 13
+        }
+      ],
+      "rank_change": -9,
+      "is_new": false,
+      "topic": "Mendoza",
+      "description": "Fernando Mendoza is trending after dazzling fans with an electrifying 56-yard touchdown run and a shovel-pass touchdown in the Raiders' game against the Broncos.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.71mDd21199QqYCSJ48vSzgHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-20T23:23:39Z",
+      "first_seen": "2026-12-20T23:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-21T03:23:59Z",
       "hours_trending": 4,
       "volume": "4hr trend",
       "volume_value": 4,
@@ -278,89 +506,29 @@
       "extra": {}
     },
     {
-      "id": "skol",
-      "rank": 8,
+      "id": "isles",
+      "rank": 14,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T02:23:41Z",
-          "r": 8
+          "t": "2026-12-21T03:23:59Z",
+          "r": 14
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "#Skol",
-      "description": "The hashtag #Skol is trending on social media as fans and former players share game-day vibes, chants, and support for the Minnesota Vikings.",
+      "topic": "#Isles",
+      "description": "The New York Islanders are trending on social media following a matchup against the New York Rangers in the Battle of New York.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.vWJjFr8338Vqnkbg1BMu5w&pid=15.1",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.e-cjn4ifQ9g9wsT0Wbt23QHaFx?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-21T02:23:41Z",
-      "first_seen": "2026-12-21T02:23:41Z",
+      "started_trending": "2026-12-21T03:23:59Z",
+      "first_seen": "2026-12-21T03:23:59Z",
       "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "gibbs",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-21T02:23:41Z",
-          "r": 9
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Gibbs",
-      "description": "Jahmyr Gibbs is trending after rushing for a touchdown and setting the Detroit Lions' single-season rushing touchdown record.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.SG2VRIs7A5UDD8RGDRbOXw?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T02:23:41Z",
-      "first_seen": "2026-12-21T02:23:41Z",
-      "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "lions",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-21T02:23:41Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Lions",
-      "description": "The Detroit Lions are trending as they travel to face the Minnesota Vikings in a Sunday Night Football matchup.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.koVs84mxucSIu20KuoKU6g?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T02:23:41Z",
-      "first_seen": "2026-12-21T02:23:41Z",
-      "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
+      "last_seen": "2026-12-21T03:23:59Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -369,7 +537,7 @@
     },
     {
       "id": "steelers",
-      "rank": 11,
+      "rank": 15,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -392,12 +560,16 @@
         {
           "t": "2026-12-21T02:23:41Z",
           "r": 11
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 15
         }
       ],
-      "rank_change": -10,
+      "rank_change": -14,
       "is_new": false,
       "topic": "Steelers",
-      "description": "The Pittsburgh Steelers are trending following a 13-13 tie with the Ravens that extended their non-losing season streak but sparked heavy criticism of the team's strategy.",
+      "description": "The Pittsburgh Steelers are trending after tying the Baltimore Ravens 13-13, sparking frustration and comments about team culture.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIF.GRIT49Kl4exR7UIaPvEU2A?r=0&pid=Api",
@@ -406,37 +578,37 @@
       "started_trending": "2026-12-20T22:23:36Z",
       "first_seen": "2026-12-20T22:23:36Z",
       "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "courtney",
-      "rank": 12,
+      "id": "lance-henriksen",
+      "rank": 16,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T02:23:41Z",
-          "r": 12
+          "t": "2026-12-21T03:23:59Z",
+          "r": 16
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Courtney",
-      "description": "",
-      "description_source": "no_info",
+      "topic": "Lance Henriksen",
+      "description": "Actor Lance Henriksen, known for his roles in Aliens and Millennium, is trending following news of his death at age 86.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-21T02:23:41Z",
-      "first_seen": "2026-12-21T02:23:41Z",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.0KaHPBPHoXjUHRQtRNvO5QHaE7?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T03:23:59Z",
+      "first_seen": "2026-12-21T03:23:59Z",
       "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
+      "last_seen": "2026-12-21T03:23:59Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -444,165 +616,93 @@
       "extra": {}
     },
     {
-      "id": "rams",
-      "rank": 13,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-21T01:23:35Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-21T02:23:41Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "Rams",
-      "description": "The Los Angeles Rams are trending after notching a massive win over the Dallas Cowboys that officially ended Dallas's playoff hopes.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.wyyuovVCZ0o1CBOSY4ObpQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T01:23:35Z",
-      "first_seen": "2026-12-21T01:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tomlin",
-      "rank": 14,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-12-21T01:23:35Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-21T02:23:41Z",
-          "r": 14
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "Tomlin",
-      "description": "Mike Tomlin is trending after publicly criticizing the Steelers' organization, urgency, and overtime clock management following their tie against the Ravens.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.Wo5b/OHrZkt/3h6l0WbE9g&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T01:23:35Z",
-      "first_seen": "2026-12-21T01:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "aaron-rodgers",
-      "rank": 15,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-12-21T01:23:35Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-21T02:23:41Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Aaron Rodgers",
-      "description": "Aaron Rodgers is trending as current Steelers players echo his previous concerns regarding the team's culture and direction following a tie with the Ravens.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.d3NWBGq1cCRKfxrhebCsdQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T01:23:35Z",
-      "first_seen": "2026-12-21T01:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "jerry-jones",
-      "rank": 16,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-21T01:23:35Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-21T02:23:41Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Jerry Jones",
-      "description": "Jerry Jones is trending on social media as analysts and fans point to him as the root of the Cowboys' problems following their loss to the Rams.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.TVo37_IDLph-nJ3ief82FAHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T01:23:35Z",
-      "first_seen": "2026-12-21T01:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "jordan-addison",
+      "id": "rodgers",
       "rank": 17,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T02:23:41Z",
+          "t": "2026-12-21T03:23:59Z",
           "r": 17
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Jordan Addison",
-      "description": "Jordan Addison is trending after catching a deep touchdown pass on a trick flea-flicker play for the Vikings against the Lions.",
+      "topic": "Rodgers",
+      "description": "Aaron Rodgers is trending as players echo his past concerns about team culture and game planning following the Steelers' frustrating tie with the Ravens.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.ezcuCULuYrTUhENPJ5qedwHaE8?r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.4OZrFtYm1je4DfBiW2eD3Q?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T03:23:59Z",
+      "first_seen": "2026-12-21T03:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "courtney",
+      "rank": 18,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-21T02:23:41Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 18
+        }
+      ],
+      "rank_change": -6,
+      "is_new": false,
+      "topic": "Courtney",
+      "description": "Courtney Ajinca is trending on social media after sharing predictions about the futures of her fellow RHOP cast members.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.pz674tSfg038Qo2vVxnaFA?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
       "started_trending": "2026-12-21T02:23:41Z",
       "first_seen": "2026-12-21T02:23:41Z",
       "published": null,
-      "last_seen": "2026-12-21T02:23:41Z",
+      "last_seen": "2026-12-21T03:23:59Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "metellus",
+      "rank": 19,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T03:23:59Z",
+          "r": 19
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Metellus",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T03:23:59Z",
+      "first_seen": "2026-12-21T03:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T03:23:59Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
