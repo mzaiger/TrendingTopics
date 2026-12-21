@@ -1,27 +1,31 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-21T22:25:53Z",
+  "updated": "2026-12-21T23:25:28Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 20,
+  "count": 19,
   "items": [
     {
       "id": "nike",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-21T22:23:38Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "Nike",
-      "description": "Nike is trending on social media after reportedly terminating its partnership and lifetime deal with basketball star Kevin Durant.",
+      "description": "Nike has ended its lifetime partnership and contract with Kevin Durant following his involvement with a rival U18 league.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.OFAJjiEH5qsHo77r9dY64gHaEK&pid=15.1",
@@ -30,10 +34,10 @@
       "started_trending": "2026-12-21T22:23:38Z",
       "first_seen": "2026-12-21T22:23:38Z",
       "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -62,12 +66,16 @@
         {
           "t": "2026-12-21T22:23:38Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 2
         }
       ],
       "rank_change": -1,
       "is_new": false,
       "topic": "SpaceX",
-      "description": "SpaceX is trending on social media following a new Starship orbital test launch and news that Elon Musk donated billions in company shares to Trump accounts for children.",
+      "description": "SpaceX launched its giant Starship rocket, successfully catching the Super Heavy booster for the first time during the test, while Elon Musk and SpaceX also donated shares to child investment accounts.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.hUmI20GsTwQx3bFWv4pA7Q&pid=15.1",
@@ -76,10 +84,10 @@
       "started_trending": "2026-12-21T18:23:39Z",
       "first_seen": "2026-12-21T18:23:39Z",
       "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -100,12 +108,16 @@
         {
           "t": "2026-12-21T22:23:38Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 3
         }
       ],
       "rank_change": -1,
       "is_new": false,
       "topic": "Opus 5.6",
-      "description": "Anthropic is trending on social media after launching Claude Opus 5.6 and Claude Sonnet 5.6 alongside new safety debates and flat API pricing.",
+      "description": "Anthropic has introduced Claude Opus 5.6 and Claude Sonnet 5.6 across platforms like GitHub Copilot and AWS, featuring flat API prices and a new multi-agent Constitution.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.mB3U_PygorGaW4rQFaiQfAHaD4&pid=15.1",
@@ -114,44 +126,44 @@
       "started_trending": "2026-12-21T20:23:39Z",
       "first_seen": "2026-12-21T20:23:39Z",
       "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "chelsea",
+      "id": "kevin-durant",
       "rank": 4,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
-          "t": "2026-12-21T21:23:41Z",
-          "r": 7
+          "t": "2026-12-21T22:23:38Z",
+          "r": 6
         },
         {
-          "t": "2026-12-21T22:23:38Z",
+          "t": "2026-12-21T23:23:38Z",
           "r": 4
         }
       ],
-      "rank_change": 3,
+      "rank_change": 2,
       "is_new": false,
-      "topic": "Chelsea",
-      "description": "Chelsea is trending on social media due to match discussions and lineups ahead of their Premier League game against Aston Villa.",
+      "topic": "Kevin Durant",
+      "description": "Nike has terminated its lifetime contract and partnership with Kevin Durant after 19 years due to his involvement with a rival U18 league.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.xrApTrHIzifBuH5X5pSslQ&pid=15.1",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.NVVVOvLRV8BLBGHFQAy/pg&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-21T21:23:41Z",
-      "first_seen": "2026-12-21T21:23:41Z",
+      "started_trending": "2026-12-21T22:23:38Z",
+      "first_seen": "2026-12-21T22:23:38Z",
       "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -168,12 +180,16 @@
         {
           "t": "2026-12-21T22:23:38Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 5
         }
       ],
       "rank_change": -2,
       "is_new": false,
       "topic": "Phil Howard",
-      "description": "Steelers coach Mike McCarthy is trending on social media after mistakenly calling quarterback Will Howard 'Phil' during a press conference.",
+      "description": "Steelers head coach Mike McCarthy went viral after mistakenly calling quarterback Will Howard 'Phil' during a press conference.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.3Q1iXNq0G4my4Xkzu9TzzA&pid=15.1",
@@ -182,37 +198,75 @@
       "started_trending": "2026-12-21T21:23:41Z",
       "first_seen": "2026-12-21T21:23:41Z",
       "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "kevin-durant",
+      "id": "chelsea",
       "rank": 6,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-12-21T21:23:41Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-21T22:23:38Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Chelsea",
+      "description": "Chelsea suffered a 2-0 defeat against Aston Villa in the Premier League, sparking widespread post-match reaction and analysis.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.xrApTrHIzifBuH5X5pSslQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T21:23:41Z",
+      "first_seen": "2026-12-21T21:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "chop-wood",
+      "rank": 7,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 6
+          "t": "2026-12-21T23:23:38Z",
+          "r": 7
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Kevin Durant",
-      "description": "Kevin Durant is trending on social media after Nike reportedly terminated its lifetime contract with the basketball star.",
+      "topic": "Chop Wood",
+      "description": "The phrase is trending due to active promo codes for the online game 'Chop a Tree and Grow an Egg' alongside a quirky football injury mention.",
       "description_source": "gemini",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-21T22:23:38Z",
-      "first_seen": "2026-12-21T22:23:38Z",
+      "started_trending": "2026-12-21T23:23:38Z",
+      "first_seen": "2026-12-21T23:23:38Z",
       "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
+      "last_seen": "2026-12-21T23:23:38Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -220,8 +274,152 @@
       "extra": {}
     },
     {
+      "id": "carry-water",
+      "rank": 8,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 8
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Carry Water",
+      "description": "The term is trending across unrelated news, including coastal flood warnings, regional water supply rankings, licensing scam alerts, and nuclear reactor testing.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T23:23:38Z",
+      "first_seen": "2026-12-21T23:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "lauren-boebert",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 9
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Lauren Boebert",
+      "description": "Lauren Boebert has resigned from her seat in Congress early, launching a Cameo account within minutes of the announcement.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.r9hNurqbiezpLaccmv_OhgHaJ1&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T23:23:38Z",
+      "first_seen": "2026-12-21T23:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "futures-league",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Futures League",
+      "description": "LeBron James's status as a Nike athlete is reportedly tied to discussions regarding his exit from the Futures League following Nike's split with Kevin Durant.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T23:23:38Z",
+      "first_seen": "2026-12-21T23:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "trump-accounts",
+      "rank": 11,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-21T18:23:39Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-21T20:23:39Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-21T21:23:41Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-21T22:23:38Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -6,
+      "is_new": false,
+      "topic": "Trump Accounts",
+      "description": "Elon Musk and SpaceX have donated billions in shares to children's 'Trump accounts,' drawing significant media and public attention.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.2hwcm53ierlXrrNkl2xWUA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
       "id": "welbeck",
-      "rank": 7,
+      "rank": 12,
       "previous_rank": 11,
       "rank_4h_ago": 11,
       "rank_history": [
@@ -236,12 +434,16 @@
         {
           "t": "2026-12-21T22:23:38Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 12
         }
       ],
-      "rank_change": 4,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Welbeck",
-      "description": "Danny Welbeck is trending on social media following his performance and a disallowed goal in Aston Villa's win over Chelsea.",
+      "description": "Danny Welbeck drew attention following a disallowed goal and tough performance in attack during a Premier League match against Chelsea.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.TcLSK6arFF3J7HZR00BgOgHaE7?r=0&pid=Api",
@@ -250,7 +452,41 @@
       "started_trending": "2026-12-21T20:23:39Z",
       "first_seen": "2026-12-21T20:23:39Z",
       "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "starship",
+      "rank": 13,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
+      "rank_history": [
+        {
+          "t": "2026-12-21T22:23:38Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 13
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Starship",
+      "description": "SpaceX launched Starship on Flight 16, successfully catching its Super Heavy booster in a major test of the world's most powerful rocket.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.DMq4sYJ0iDhwZ9kMP3HPSgHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T22:23:38Z",
+      "first_seen": "2026-12-21T22:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-21T23:23:38Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -258,58 +494,8 @@
       "extra": {}
     },
     {
-      "id": "trump-accounts",
-      "rank": 8,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-21T17:23:59Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-21T18:23:39Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-21T19:24:00Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-21T20:23:39Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-21T21:23:41Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 8
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "Trump Accounts",
-      "description": "Trump accounts are trending on social media after receiving billions of dollars in donated SpaceX shares from Elon Musk.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.2hwcm53ierlXrrNkl2xWUA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T17:23:59Z",
-      "first_seen": "2026-12-21T17:23:59Z",
-      "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "villa",
-      "rank": 9,
+      "rank": 14,
       "previous_rank": 18,
       "rank_4h_ago": 18,
       "rank_history": [
@@ -320,12 +506,16 @@
         {
           "t": "2026-12-21T22:23:38Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 14
         }
       ],
-      "rank_change": 9,
+      "rank_change": 4,
       "is_new": false,
       "topic": "Villa",
-      "description": "Aston Villa is trending on social media following their 2-0 Premier League victory away against Chelsea.",
+      "description": "Aston Villa defeated Chelsea 2-0 in a Premier League match, while a separate report noted an arrest for vandalism at a Roman villa.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIP.2L4TXURjkAYBYP9flFXABQHaEK?r=0&pid=Api",
@@ -334,16 +524,54 @@
       "started_trending": "2026-12-21T21:23:41Z",
       "first_seen": "2026-12-21T21:23:41Z",
       "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "alonso",
+      "rank": 15,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
+      "rank_history": [
+        {
+          "t": "2026-12-21T21:23:41Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-21T22:23:38Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 15
+        }
+      ],
+      "rank_change": 0,
+      "is_new": false,
+      "topic": "Alonso",
+      "description": "Fernando Alonso debuted a new off-road Aston Martin race car, while other figures named Alonso made news in politics and sports.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.3fivVu3OpxASSWubfxhtcQ?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T21:23:41Z",
+      "first_seen": "2026-12-21T21:23:41Z",
+      "published": null,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "bryce-underwood",
-      "rank": 10,
+      "rank": 16,
       "previous_rank": 7,
       "rank_4h_ago": 7,
       "rank_history": [
@@ -358,12 +586,16 @@
         {
           "t": "2026-12-21T22:23:38Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 16
         }
       ],
-      "rank_change": -3,
+      "rank_change": -9,
       "is_new": false,
       "topic": "Bryce Underwood",
-      "description": "Michigan quarterback Bryce Underwood is trending on social media after planning to enter the transfer portal.",
+      "description": "Michigan quarterback Bryce Underwood is trending after plans emerged for him to enter the transfer portal.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.QtbVavTL1PVJbA2JCfdKUAHaE8?r=0&pid=Api",
@@ -372,329 +604,7 @@
       "started_trending": "2026-12-21T20:23:39Z",
       "first_seen": "2026-12-21T20:23:39Z",
       "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "alonso",
-      "rank": 11,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-12-21T21:23:41Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 11
-        }
-      ],
-      "rank_change": 4,
-      "is_new": false,
-      "topic": "Alonso",
-      "description": "Fernando Alonso is trending on social media after showcasing his new off-road Aston Martin race car and following a strong race finish in Canada.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.3fivVu3OpxASSWubfxhtcQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T21:23:41Z",
-      "first_seen": "2026-12-21T21:23:41Z",
-      "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "received",
-      "rank": 12,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-12-21T17:23:59Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-21T18:23:39Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-21T19:24:00Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-21T20:23:39Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-21T21:23:41Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 12
-        }
-      ],
-      "rank_change": -11,
-      "is_new": false,
-      "topic": "Received",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-21T17:23:59Z",
-      "first_seen": "2026-12-21T17:23:59Z",
-      "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "starship",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Starship",
-      "description": "SpaceX's Starship is trending on social media after launching to orbit in a test flight aiming for full rocket recovery.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.DMq4sYJ0iDhwZ9kMP3HPSgHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T22:23:38Z",
-      "first_seen": "2026-12-21T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "alysson",
-      "rank": 14,
-      "previous_rank": 17,
-      "rank_4h_ago": 17,
-      "rank_history": [
-        {
-          "t": "2026-12-21T20:23:39Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-21T21:23:41Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 14
-        }
-      ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Alysson",
-      "description": "Alysson is trending on social media after scoring two goals to help Aston Villa secure a 2-0 win over Chelsea at Stamford Bridge.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.8UmHwFfrXraRrSGSiaba9wHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T20:23:39Z",
-      "first_seen": "2026-12-21T20:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "cheavl",
-      "rank": 15,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-12-21T21:23:41Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "#CHEAVL",
-      "description": "Fans are using this hashtag on social media to discuss the Premier League match between Chelsea and Aston Villa.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.G6BikkVKo6TZQ53gq7yfTA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T21:23:41Z",
-      "first_seen": "2026-12-21T21:23:41Z",
-      "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "super-heavy",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 16
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Super Heavy",
-      "description": "The SpaceX Super Heavy booster is trending on social media after being successfully caught at Starbase during Starship Flight 16.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.YVhozx9F5CyiQWqR2e0XAwHaHJ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T22:23:38Z",
-      "first_seen": "2026-12-21T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "estevao",
-      "rank": 17,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-12-21T21:23:41Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Estevao",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-21T21:23:41Z",
-      "first_seen": "2026-12-21T21:23:41Z",
-      "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mechazilla",
-      "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 18
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Mechazilla",
-      "description": "Mechazilla is trending on social media after successfully catching the SpaceX Super Heavy booster during Starship Flight 16.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.KvyicNb1xObjxPH1yDKJnAHaEJ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T22:23:38Z",
-      "first_seen": "2026-12-21T22:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "yellow-album",
-      "rank": 19,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-21T19:24:00Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-21T20:23:39Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-21T21:23:41Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 19
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "Yellow Album",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-21T19:24:00Z",
-      "first_seen": "2026-12-21T19:24:00Z",
-      "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
+      "last_seen": "2026-12-21T23:23:38Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -703,7 +613,7 @@
     },
     {
       "id": "texas-state",
-      "rank": 20,
+      "rank": 17,
       "previous_rank": 16,
       "rank_4h_ago": 16,
       "rank_history": [
@@ -718,12 +628,16 @@
         {
           "t": "2026-12-21T22:23:38Z",
           "r": 20
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 17
         }
       ],
-      "rank_change": -4,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Texas State",
-      "description": "Texas State is trending on social media as fans discuss their matchup against Western Michigan in the Famous Idaho Potato Bowl.",
+      "description": "Texas State defeated Western Michigan in the Famous Idaho Potato Bowl to secure their fourth consecutive bowl game victory.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.Ue0CDkJ5aNZ6ZWsUncMKvQHaJQ?r=0&pid=Api",
@@ -732,7 +646,71 @@
       "started_trending": "2026-12-21T20:23:39Z",
       "first_seen": "2026-12-21T20:23:39Z",
       "published": null,
-      "last_seen": "2026-12-21T22:23:38Z",
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "eybl",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "EYBL",
+      "description": "Nike terminated its partnership with Kevin Durant due to his involvement with a rival youth league.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T23:23:38Z",
+      "first_seen": "2026-12-21T23:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-21T23:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "super-heavy",
+      "rank": 19,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
+      "rank_history": [
+        {
+          "t": "2026-12-21T22:23:38Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-21T23:23:38Z",
+          "r": 19
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Super Heavy",
+      "description": "SpaceX successfully launched Starship Flight 16 and caught the Super Heavy booster back at the launch pad during the test.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.YVhozx9F5CyiQWqR2e0XAwHaHJ?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T22:23:38Z",
+      "first_seen": "2026-12-21T22:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-21T23:23:38Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
