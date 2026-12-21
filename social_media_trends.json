@@ -1,27 +1,31 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-21T18:25:58Z",
+  "updated": "2026-12-21T19:31:52Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 18,
+  "count": 19,
   "items": [
     {
       "id": "spacex",
       "rank": 1,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
         {
           "t": "2026-12-21T18:23:39Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 1
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 0,
+      "is_new": false,
       "topic": "SpaceX",
-      "description": "SpaceX is trending as its shares hit Trump Accounts earlier than expected, while the company also scrubbed its latest Starship launch.",
+      "description": "SpaceX shares have unexpectedly landed in Trump Accounts ahead of schedule, sparking widespread media attention and online discussion.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.hUmI20GsTwQx3bFWv4pA7Q&pid=15.1",
@@ -30,10 +34,10 @@
       "started_trending": "2026-12-21T18:23:39Z",
       "first_seen": "2026-12-21T18:23:39Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -50,13 +54,17 @@
         {
           "t": "2026-12-21T18:23:39Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 2
         }
       ],
       "rank_change": -1,
       "is_new": false,
       "topic": "Received",
-      "description": "",
-      "description_source": "no_info",
+      "description": "Users are discussing various news reports mentioning things that have been received, from federal homelessness grants to SpaceX shares in Trump Accounts.",
+      "description_source": "gemini",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -64,16 +72,54 @@
       "started_trending": "2026-12-21T17:23:59Z",
       "first_seen": "2026-12-21T17:23:59Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "trump-accounts",
+      "rank": 3,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-21T18:23:39Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Trump Accounts",
+      "description": "SpaceX shares have been deposited into Trump Accounts earlier than expected, drawing significant commentary on social media.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.2hwcm53ierlXrrNkl2xWUA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "thanks-elon",
-      "rank": 3,
+      "rank": 4,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -84,9 +130,13 @@
         {
           "t": "2026-12-21T18:23:39Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 4
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Thanks Elon",
       "description": "",
@@ -98,16 +148,16 @@
       "started_trending": "2026-12-21T17:23:59Z",
       "first_seen": "2026-12-21T17:23:59Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "spcx",
-      "rank": 4,
+      "rank": 5,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
@@ -118,12 +168,16 @@
         {
           "t": "2026-12-21T18:23:39Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 5
         }
       ],
-      "rank_change": -2,
+      "rank_change": -3,
       "is_new": false,
       "topic": "$SPCX",
-      "description": "SpaceX stock is trending on social media following a price jump and ahead of key Starship tests, despite recent weather and launchpad glitches.",
+      "description": "SpaceX stock has been trending as it faces key tests, rises ahead of a Starship test, and sees market movements.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.BRSeyoigU08ESVhCJOXI3QHaKU&pid=15.1",
@@ -132,61 +186,19 @@
       "started_trending": "2026-12-21T17:23:59Z",
       "first_seen": "2026-12-21T17:23:59Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "trump-accounts",
-      "rank": 5,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-21T17:23:59Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-21T18:23:39Z",
-          "r": 5
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Trump Accounts",
-      "description": "Trump Accounts are trending after SpaceX shares unexpectedly landed in children's accounts earlier than anticipated.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.2hwcm53ierlXrrNkl2xWUA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T17:23:59Z",
-      "first_seen": "2026-12-21T17:23:59Z",
-      "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "happy-winter-solstice",
       "rank": 6,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
       "rank_history": [
-        {
-          "t": "2026-12-21T12:23:57Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-21T13:23:54Z",
-          "r": 4
-        },
         {
           "t": "2026-12-21T14:23:53Z",
           "r": 2
@@ -206,12 +218,16 @@
         {
           "t": "2026-12-21T18:23:39Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 6
         }
       ],
-      "rank_change": -2,
+      "rank_change": -5,
       "is_new": false,
       "topic": "Happy Winter Solstice",
-      "description": "Social media users are celebrating the winter solstice, which marks the shortest day of the year in the Northern Hemisphere.",
+      "description": "Social media users are celebrating the winter solstice, which marks the shortest day and longest night of the year in the Northern Hemisphere.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.TEXZCIGm7-FlhEHIO3np7AHaE9&pid=15.1",
@@ -220,18 +236,18 @@
       "started_trending": "2026-12-21T11:23:38Z",
       "first_seen": "2026-12-21T11:23:38Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 7,
-      "volume": "7hr trend",
-      "volume_value": 7,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "gpt-ada",
       "rank": 7,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
       "rank_history": [
         {
           "t": "2026-12-21T14:23:53Z",
@@ -252,12 +268,16 @@
         {
           "t": "2026-12-21T18:23:39Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 7
         }
       ],
-      "rank_change": 0,
+      "rank_change": -3,
       "is_new": false,
       "topic": "GPT-Ada",
-      "description": "GPT-Ada is trending after OpenAI revealed that the powerful unreleased AI model helps physicists tackle decades-old problems and is entering private preview for GitHub Copilot.",
+      "description": "OpenAI's unreleased GPT-Ada model is trending as it enters private preview for GitHub Copilot and helps physicists make progress on problems.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.lJlmE6ZMOoYNZp0gRWcARgHaE-&pid=15.1",
@@ -266,28 +286,62 @@
       "started_trending": "2026-12-21T14:23:53Z",
       "first_seen": "2026-12-21T14:23:53Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "mr-musk",
+      "id": "aewrevolution",
       "rank": 8,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T18:23:39Z",
+          "t": "2026-12-21T19:24:00Z",
           "r": 8
         }
       ],
       "rank_change": null,
       "is_new": true,
+      "topic": "#AEWRevolution",
+      "description": "Fans are buzzing on social media following the AEW Revolution Rally and discussions regarding potential in-ring returns and matches.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.DESjLW0W8YCnj0ZhQemz3AHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T19:24:00Z",
+      "first_seen": "2026-12-21T19:24:00Z",
+      "published": null,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mr-musk",
+      "rank": 9,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-12-21T18:23:39Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 9
+        }
+      ],
+      "rank_change": -1,
+      "is_new": false,
       "topic": "Mr. Musk",
-      "description": "Elon Musk is trending following reports about his decision to distribute SpaceX shares to American children and remarks concerning past counteroffensives.",
+      "description": "Elon Musk is trending on social media following reports about free SpaceX shares hitting Trump Accounts and historical debates over Ukraine's offensive.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.PEPJ9SU1EooJG/aJUagGDQ&pid=15.1",
@@ -296,7 +350,37 @@
       "started_trending": "2026-12-21T18:23:39Z",
       "first_seen": "2026-12-21T18:23:39Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "yellow-album",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Yellow Album",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T19:24:00Z",
+      "first_seen": "2026-12-21T19:24:00Z",
+      "published": null,
+      "last_seen": "2026-12-21T19:24:00Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -304,8 +388,152 @@
       "extra": {}
     },
     {
+      "id": "app-state",
+      "rank": 11,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-21T18:23:39Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "App State",
+      "description": "App State and Middle Tennessee are trending on social media as fans discuss predictions, odds, and live updates for the Myrtle Beach Bowl.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.YZ4a--5TWA-Zbb31paOQzwHaD4&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "uncle-elon",
+      "rank": 12,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
+      "rank_history": [
+        {
+          "t": "2026-12-21T18:23:39Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 12
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Uncle Elon",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T18:23:39Z",
+      "first_seen": "2026-12-21T18:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "thank-you-elon",
+      "rank": 13,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
+      "rank_history": [
+        {
+          "t": "2026-12-21T18:23:39Z",
+          "r": 17
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 13
+        }
+      ],
+      "rank_change": 4,
+      "is_new": false,
+      "topic": "THANK YOU ELON",
+      "description": "Users are reacting to SpaceX shares landing in kids' Trump Accounts, alongside updates and changes related to Elon Musk and X.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.c3xNSigCAyGVVh9h3viB5wHaE1&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T18:23:39Z",
+      "first_seen": "2026-12-21T18:23:39Z",
+      "published": null,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mtsu",
+      "rank": 14,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
+      "rank_history": [
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-21T18:23:39Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 14
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "MTSU",
+      "description": "MTSU football is trending as fans follow live updates and analysis of their matchup against App State in the Myrtle Beach Bowl.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.H4oKsByAH_fg0GwxiiVRLgHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
       "id": "voyager",
-      "rank": 9,
+      "rank": 15,
       "previous_rank": 7,
       "rank_4h_ago": 7,
       "rank_history": [
@@ -324,12 +552,16 @@
         {
           "t": "2026-12-21T18:23:39Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 15
         }
       ],
-      "rank_change": -2,
+      "rank_change": -8,
       "is_new": false,
       "topic": "Voyager",
-      "description": "Voyager is trending after OpenAI announced its launch, bringing advanced models and capabilities to select companies.",
+      "description": "OpenAI's Voyager launch is drawing attention as the company brings advanced models and capabilities to select partners and companies.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIF.T6NlY52zxLLx1fWKdhhwrw?r=0&pid=Api",
@@ -338,16 +570,16 @@
       "started_trending": "2026-12-21T15:23:40Z",
       "first_seen": "2026-12-21T15:23:40Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "langdon",
-      "rank": 10,
+      "rank": 16,
       "previous_rank": 14,
       "rank_4h_ago": 14,
       "rank_history": [
@@ -358,9 +590,13 @@
         {
           "t": "2026-12-21T18:23:39Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 16
         }
       ],
-      "rank_change": 4,
+      "rank_change": -2,
       "is_new": false,
       "topic": "langdon",
       "description": "",
@@ -372,147 +608,7 @@
       "started_trending": "2026-12-21T17:23:59Z",
       "first_seen": "2026-12-21T17:23:59Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mtsu",
-      "rank": 11,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
-      "rank_history": [
-        {
-          "t": "2026-12-21T17:23:59Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-21T18:23:39Z",
-          "r": 11
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "MTSU",
-      "description": "MTSU is trending on social media as the team faces Appalachian State in the Myrtle Beach Bowl.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.H4oKsByAH_fg0GwxiiVRLgHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T17:23:59Z",
-      "first_seen": "2026-12-21T17:23:59Z",
-      "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "app-state",
-      "rank": 12,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
-      "rank_history": [
-        {
-          "t": "2026-12-21T17:23:59Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-21T18:23:39Z",
-          "r": 12
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "App State",
-      "description": "App State is trending as fans and analysts discuss the team's Myrtle Beach Bowl matchup against Middle Tennessee.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.YZ4a--5TWA-Zbb31paOQzwHaD4&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T17:23:59Z",
-      "first_seen": "2026-12-21T17:23:59Z",
-      "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "uncle-elon",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-21T18:23:39Z",
-          "r": 13
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Uncle Elon",
-      "description": "",
-      "description_source": "",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-21T18:23:39Z",
-      "first_seen": "2026-12-21T18:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "hanoi-jane",
-      "rank": 14,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-21T17:23:59Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-21T18:23:39Z",
-          "r": 14
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Hanoi Jane",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-21T15:23:40Z",
-      "first_seen": "2026-12-21T15:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
+      "last_seen": "2026-12-21T19:24:00Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -521,17 +617,21 @@
     },
     {
       "id": "my-3",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 17,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
       "rank_history": [
         {
           "t": "2026-12-21T18:23:39Z",
           "r": 15
+        },
+        {
+          "t": "2026-12-21T19:24:00Z",
+          "r": 17
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -2,
+      "is_new": false,
       "topic": "My 3",
       "description": "",
       "description_source": "no_info",
@@ -542,37 +642,37 @@
       "started_trending": "2026-12-21T18:23:39Z",
       "first_seen": "2026-12-21T18:23:39Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-21T19:24:00Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "la-granja-vip",
-      "rank": 16,
+      "id": "taika-waititi",
+      "rank": 18,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T18:23:39Z",
-          "r": 16
+          "t": "2026-12-21T19:24:00Z",
+          "r": 18
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "La Granja VIP",
-      "description": "La Granja VIP is trending on social media following its reality show finale, where Niurka took home the prize money after defeating Bicolor.",
+      "topic": "Taika Waititi",
+      "description": "Taika Waititi is trending after announcements that he will helm a new 'Dungeon Crawler Carl' movie for Universal, expanding the franchise.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.OLuoya6Qyn8IErK7WozJhg&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.DA4fcOg8pHvwCZzzVIihyAHaLH&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-21T18:23:39Z",
-      "first_seen": "2026-12-21T18:23:39Z",
+      "started_trending": "2026-12-21T19:24:00Z",
+      "first_seen": "2026-12-21T19:24:00Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
+      "last_seen": "2026-12-21T19:24:00Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -580,86 +680,32 @@
       "extra": {}
     },
     {
-      "id": "thank-you-elon",
-      "rank": 17,
+      "id": "shares",
+      "rank": 19,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T18:23:39Z",
-          "r": 17
+          "t": "2026-12-21T19:24:00Z",
+          "r": 19
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "THANK YOU ELON",
-      "description": "",
-      "description_source": "no_info",
+      "topic": "Shares",
+      "description": "Shares are generating heavy discussion online after SpaceX shares were unexpectedly deposited into Trump Accounts ahead of schedule.",
+      "description_source": "gemini",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-21T18:23:39Z",
-      "first_seen": "2026-12-21T18:23:39Z",
+      "started_trending": "2026-12-21T19:24:00Z",
+      "first_seen": "2026-12-21T19:24:00Z",
       "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
+      "last_seen": "2026-12-21T19:24:00Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "frankie-valli",
-      "rank": 18,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-21T12:23:57Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-21T13:23:54Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-21T14:23:53Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-21T17:23:59Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-21T18:23:39Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -16,
-      "is_new": false,
-      "topic": "Frankie Valli",
-      "description": "Frankie Valli is trending across social media following news that the legendary Four Seasons singer has died at the age of 92.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.2lK4HlVtJlUdPtFGefiaAAHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T05:23:36Z",
-      "first_seen": "2026-12-21T05:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-21T18:23:39Z",
-      "hours_trending": 13,
-      "volume": "13hr trend",
-      "volume_value": 13,
       "volume_unit": "hours",
       "extra": {}
     }
