@@ -1,22 +1,138 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-21T16:25:47Z",
+  "updated": "2026-12-21T17:28:40Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 17,
+  "count": 18,
   "items": [
     {
-      "id": "happy-winter-solstice",
+      "id": "received",
       "rank": 1,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T11:23:38Z",
+          "t": "2026-12-21T17:23:59Z",
+          "r": 1
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Received",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "spcx",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "$SPCX",
+      "description": "SpaceX stock is trending on social media as shares climb following a 7-figure AI order, upcoming rocket tests, and market anticipation despite launchpad and weather delays.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.BRSeyoigU08ESVhCJOXI3QHaKU&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "thanks-elon",
+      "rank": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T17:23:59Z",
           "r": 3
-        },
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Thanks Elon",
+      "description": "",
+      "description_source": "",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "trump-accounts",
+      "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 4
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Trump Accounts",
+      "description": "Trump Accounts are trending as children begin receiving SpaceX shares earlier than expected, drawing widespread investor interest and discussion online.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.2hwcm53ierlXrrNkl2xWUA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "happy-winter-solstice",
+      "rank": 5,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
         {
           "t": "2026-12-21T12:23:57Z",
           "r": 3
@@ -36,12 +152,16 @@
         {
           "t": "2026-12-21T16:23:40Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 5
         }
       ],
-      "rank_change": 2,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Happy Winter Solstice",
-      "description": "Social media users are celebrating the winter solstice, which marks the shortest day of the year in the Northern Hemisphere.",
+      "description": "Social media users are celebrating the winter solstice, marking the shortest day of the year in the Northern Hemisphere alongside incoming winter storms and a supermoon.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.TEXZCIGm7-FlhEHIO3np7AHaE9&pid=15.1",
@@ -50,57 +170,7 @@
       "started_trending": "2026-12-21T11:23:38Z",
       "first_seen": "2026-12-21T11:23:38Z",
       "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "good-monday",
-      "rank": 2,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-12-21T11:23:38Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-21T12:23:57Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-21T13:23:54Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-21T14:23:53Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 2
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Good Monday",
-      "description": "Social media users are discussing Monday news, ranging from local weather forecasts to betting odds and predictions for Monday Night Football.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.1NTMfPElQ/Rk9VYRPLxplQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T10:23:38Z",
-      "first_seen": "2026-12-21T10:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
+      "last_seen": "2026-12-21T17:23:59Z",
       "hours_trending": 6,
       "volume": "6hr trend",
       "volume_value": 6,
@@ -109,7 +179,7 @@
     },
     {
       "id": "gpt-ada",
-      "rank": 3,
+      "rank": 6,
       "previous_rank": 7,
       "rank_4h_ago": 7,
       "rank_history": [
@@ -124,12 +194,16 @@
         {
           "t": "2026-12-21T16:23:40Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 6
         }
       ],
-      "rank_change": 4,
+      "rank_change": 1,
       "is_new": false,
       "topic": "GPT-Ada",
-      "description": "OpenAI's invite-only frontier model, GPT-Ada, is trending as it becomes available in private preview for GitHub Copilot and helps physicists make progress on complex problems.",
+      "description": "OpenAI's new GPT-Ada model is trending after being rolled out in private preview for GitHub Copilot and select firms following recent developments with AI agents.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.lJlmE6ZMOoYNZp0gRWcARgHaE-&pid=15.1",
@@ -138,23 +212,69 @@
       "started_trending": "2026-12-21T14:23:53Z",
       "first_seen": "2026-12-21T14:23:53Z",
       "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "good-monday",
+      "rank": 7,
+      "previous_rank": 1,
+      "rank_4h_ago": 1,
+      "rank_history": [
+        {
+          "t": "2026-12-21T12:23:57Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-21T13:23:54Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-21T14:23:53Z",
+          "r": 1
+        },
+        {
+          "t": "2026-12-21T15:23:40Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-21T16:23:40Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 7
+        }
+      ],
+      "rank_change": -6,
+      "is_new": false,
+      "topic": "Good Monday",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T10:23:38Z",
+      "first_seen": "2026-12-21T10:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "frankie-valli",
-      "rank": 4,
+      "rank": 8,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
-        {
-          "t": "2026-12-21T11:23:38Z",
-          "r": 2
-        },
         {
           "t": "2026-12-21T12:23:57Z",
           "r": 2
@@ -174,12 +294,16 @@
         {
           "t": "2026-12-21T16:23:40Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 8
         }
       ],
-      "rank_change": -2,
+      "rank_change": -6,
       "is_new": false,
       "topic": "Frankie Valli",
-      "description": "Fans are mourning the death of Frankie Valli, the lead singer of the Four Seasons known for his soaring falsetto, who passed away at age 92.",
+      "description": "Legendary singer Frankie Valli, known as the lead vocalist of the Four Seasons and famous for his soaring falsetto, has died at the age of 92.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.2lK4HlVtJlUdPtFGefiaAAHaE8&pid=15.1",
@@ -188,104 +312,46 @@
       "started_trending": "2026-12-21T05:23:36Z",
       "first_seen": "2026-12-21T05:23:36Z",
       "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 11,
-      "volume": "11hr trend",
-      "volume_value": 11,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 12,
+      "volume": "12hr trend",
+      "volume_value": 12,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "la-granja-vip",
-      "rank": 5,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
+      "id": "app-state",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T12:23:57Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-21T13:23:54Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-21T14:23:53Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 5
+          "t": "2026-12-21T17:23:59Z",
+          "r": 9
         }
       ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "La Granja VIP",
-      "description": "Niurka is trending on social media after winning La Granja VIP 2, taking home 2.8 million pesos in the finale.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "App State",
+      "description": "App State is trending on social media as the team prepares to face Middle Tennessee in the Myrtle Beach Bowl college football matchup.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.SeZfamtQhvXkruv7SpACxAHaD4&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.YZ4a--5TWA-Zbb31paOQzwHaD4&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-21T12:23:57Z",
-      "first_seen": "2026-12-21T12:23:57Z",
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
       "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tierra-blanca",
-      "rank": 6,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-21T13:23:54Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-21T14:23:53Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 6
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Tierra Blanca",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-21T13:23:54Z",
-      "first_seen": "2026-12-21T13:23:54Z",
-      "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "voyager",
-      "rank": 7,
+      "rank": 10,
       "previous_rank": 7,
       "rank_4h_ago": 7,
       "rank_history": [
@@ -296,12 +362,16 @@
         {
           "t": "2026-12-21T16:23:40Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 10
         }
       ],
-      "rank_change": 0,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Voyager",
-      "description": "OpenAI is drawing attention on social media for launching Voyager, a new program expanding access to advanced internal models and capabilities for select companies.",
+      "description": "OpenAI is trending after launching the Voyager program to provide select companies and firms with access to unreleased frontier AI models and advanced capabilities.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIF.T6NlY52zxLLx1fWKdhhwrw?r=0&pid=Api",
@@ -310,54 +380,76 @@
       "started_trending": "2026-12-21T15:23:40Z",
       "first_seen": "2026-12-21T15:23:40Z",
       "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "ben-sasse",
-      "rank": 8,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
+      "id": "2-spacex",
+      "rank": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T14:23:53Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 8
+          "t": "2026-12-21T17:23:59Z",
+          "r": 11
         }
       ],
-      "rank_change": 5,
-      "is_new": false,
-      "topic": "Ben Sasse",
-      "description": "Donald Trump is facing criticism on social media after including terminally ill former Republican Senator Ben Sasse in a 'graveyard' image of critics.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "2 SpaceX",
+      "description": "SpaceX is generating buzz on social media as residents in Arizona and California anticipate two upcoming rocket launches around the Christmas holiday.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.RRr3RB6oze3sod/CQH1FgQ&r=0&pid=Api",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.IwqfeXSHzKM3KbBM9FCG4AHaE8&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-21T14:23:53Z",
-      "first_seen": "2026-12-21T14:23:53Z",
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
       "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mtsu",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "MTSU",
+      "description": "Middle Tennessee is trending on social media as the team takes on Appalachian State in the Myrtle Beach Bowl.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.H4oKsByAH_fg0GwxiiVRLgHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "hanoi-jane",
-      "rank": 9,
+      "rank": 13,
       "previous_rank": 15,
       "rank_4h_ago": 15,
       "rank_history": [
@@ -368,177 +460,17 @@
         {
           "t": "2026-12-21T16:23:40Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 13
         }
       ],
-      "rank_change": 6,
+      "rank_change": 2,
       "is_new": false,
       "topic": "Hanoi Jane",
-      "description": "Social media users are celebrating the birthday of Jane Fonda.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.hgzNJiIR8ZiaEr0nA5vXswHaLH&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T15:23:40Z",
-      "first_seen": "2026-12-21T15:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "victory-monday",
-      "rank": 10,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-21T12:23:57Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-21T13:23:54Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-21T14:23:53Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 10
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Victory Monday",
-      "description": "Sports fans are celebrating Victory Monday on social media following weekend football wins, including victories by the New York Jets and Detroit Lions.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.SFy4vFaTVB3tub8pW29noQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T12:23:57Z",
-      "first_seen": "2026-12-21T12:23:57Z",
-      "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "rhop",
-      "rank": 11,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-21T11:23:38Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-21T12:23:57Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-21T13:23:54Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-21T14:23:53Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 11
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "#RHOP",
-      "description": "Fans are discussing the latest Real Housewives of Potomac drama as Robyn Dixon's husband, Juan Dixon, files for divorce for the second time.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.wGl0yfocWHce9G_6WbOoUAHaHa?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T03:23:59Z",
-      "first_seen": "2026-12-21T03:23:59Z",
-      "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 12,
-      "volume": "12hr trend",
-      "volume_value": 12,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "kelly-morrison",
-      "rank": 12,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
-      "rank_history": [
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 12
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Kelly Morrison",
-      "description": "Political discussions are trending as Governor-elect Amy Klobuchar announces she will appoint Representative Kelly Morrison to succeed her in the U.S. Senate.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.yX2yx3DuEn9uhIFXiBdYWQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T15:23:40Z",
-      "first_seen": "2026-12-21T15:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "inapam",
-      "rank": 13,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "INAPAM",
       "description": "",
-      "description_source": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -546,37 +478,67 @@
       "started_trending": "2026-12-21T15:23:40Z",
       "first_seen": "2026-12-21T15:23:40Z",
       "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "nasdaq-100",
+      "id": "langdon",
       "rank": 14,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T16:23:40Z",
+          "t": "2026-12-21T17:23:59Z",
           "r": 14
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Nasdaq-100",
-      "description": "Investors are discussing Anthropic joining the Nasdaq-100 index, replacing CoreWeave in a notable move for the artificial intelligence sector.",
+      "topic": "langdon",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "oregonians",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Oregonians",
+      "description": "Oregonians are discussing local news online as they navigate higher gas prices while feeling the impact less, alongside updates on hospice facilities and wildlife road mapping.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.uLrRNlkXLmsoXnMZtosS4wHaHX&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.1WX2nZwmpkE2h99HBtc9HQHaE8&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-21T16:23:40Z",
-      "first_seen": "2026-12-21T16:23:40Z",
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
       "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
+      "last_seen": "2026-12-21T17:23:59Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -585,19 +547,23 @@
     },
     {
       "id": "myrtle-beach-bowl",
-      "rank": 15,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 16,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
       "rank_history": [
         {
           "t": "2026-12-21T16:23:40Z",
           "r": 15
+        },
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 16
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -1,
+      "is_new": false,
       "topic": "Myrtle Beach Bowl",
-      "description": "College football fans are discussing the Myrtle Beach Bowl matchup between Appalachian State and Middle Tennessee.",
+      "description": "The Myrtle Beach Bowl is trending as college football fans follow game predictions, odds, and live updates for the matchup between App State and Middle Tennessee.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.vHELk596Tm32pxfhlNkQsw&pid=15.1",
@@ -606,94 +572,90 @@
       "started_trending": "2026-12-21T16:23:40Z",
       "first_seen": "2026-12-21T16:23:40Z",
       "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "stacey",
-      "rank": 16,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-21T11:23:38Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-21T12:23:57Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-21T13:23:54Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-21T14:23:53Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 16
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "Stacey",
-      "description": "Viewers are reacting on social media as Stacey shatters the fourth wall on RHOP with multiple producers stepping in.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.tuMOcF3sBuNmvrrw6aCj8wHaD4&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T04:23:40Z",
-      "first_seen": "2026-12-21T04:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
-      "hours_trending": 12,
-      "volume": "12hr trend",
-      "volume_value": 12,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "asts",
-      "rank": 17,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-12-21T15:23:40Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-21T16:23:40Z",
-          "r": 17
-        }
-      ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "$ASTS",
-      "description": "AST SpaceMobile stock surged after a joint venture by the big three wireless carriers named the company as its first satellite partner.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.GziJs6fU8nI8D_PgDGbK_wAAAA?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T15:23:40Z",
-      "first_seen": "2026-12-21T15:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-21T16:23:40Z",
+      "last_seen": "2026-12-21T17:23:59Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "rhop",
+      "rank": 17,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
+      "rank_history": [
+        {
+          "t": "2026-12-21T12:23:57Z",
+          "r": 13
+        },
+        {
+          "t": "2026-12-21T13:23:54Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-21T14:23:53Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-21T15:23:40Z",
+          "r": 16
+        },
+        {
+          "t": "2026-12-21T16:23:40Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 17
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "#RHOP",
+      "description": "Real Housewives of Potomac stars Robyn and Juan Dixon are trending on social media after news broke that Juan has filed for divorce for the second time.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.wGl0yfocWHce9G_6WbOoUAHaHa?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-21T03:23:59Z",
+      "first_seen": "2026-12-21T03:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 14,
+      "volume": "14hr trend",
+      "volume_value": 14,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "middle-tennessee",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-21T17:23:59Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Middle Tennessee",
+      "description": "Middle Tennessee is trending as fans and analysts discuss game predictions, odds, and live updates for their college football matchup against App State in the Myrtle Beach Bowl.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-21T17:23:59Z",
+      "first_seen": "2026-12-21T17:23:59Z",
+      "published": null,
+      "last_seen": "2026-12-21T17:23:59Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
