@@ -1,15 +1,113 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-22T02:27:18Z",
+  "updated": "2026-12-22T03:28:26Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 20,
   "items": [
     {
-      "id": "wweraw",
+      "id": "chiefs",
       "rank": 1,
+      "previous_rank": 2,
+      "rank_4h_ago": 2,
+      "rank_history": [
+        {
+          "t": "2026-12-22T02:23:40Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 1,
+      "is_new": false,
+      "topic": "Chiefs",
+      "description": "The Kansas City Chiefs are trending on social media during their Week 15 matchup against the New England Patriots on Monday Night Football, alongside Travis Kelce breaking an NFL record.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.1Tonri8VSuq5ZjPKk0YBeA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T02:23:40Z",
+      "first_seen": "2026-12-22T02:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mahomes",
+      "rank": 2,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 2
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Mahomes",
+      "description": "Patrick Mahomes and his family are trending on social media after pregnancy and holiday party photos were shared, alongside discussion of his athleticism on the ManningCast.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.sc4U2RyS6Q37onxa3U6BpA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
+      "published": null,
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "patriots",
+      "rank": 3,
+      "previous_rank": 20,
+      "rank_4h_ago": 20,
+      "rank_history": [
+        {
+          "t": "2026-12-22T02:23:40Z",
+          "r": 20
+        },
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 17,
+      "is_new": false,
+      "topic": "Patriots",
+      "description": "The New England Patriots are trending on social media during their Monday Night Football game against the Kansas City Chiefs.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.Wd_pLajV48qSTFHNT-JVwgHaEK?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T02:23:40Z",
+      "first_seen": "2026-12-22T02:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "wweraw",
+      "rank": 4,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
@@ -20,12 +118,16 @@
         {
           "t": "2026-12-22T02:23:40Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 4
         }
       ],
-      "rank_change": 1,
+      "rank_change": -2,
       "is_new": false,
       "topic": "#WWERaw",
-      "description": "Fans on social media are discussing the latest WWE Raw developments, including Penta honoring Bronson Reed, injury concerns, and Adam Pearce's warning to The Bloodline.",
+      "description": "WWE Raw is trending on social media following its latest episode featuring key victories, a custom jacket tribute, and warnings issued to The Bloodline.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.JKGAfF-qXRjL9zEJ6hr2IwHaEK&pid=15.1",
@@ -34,7 +136,41 @@
       "started_trending": "2026-12-22T01:23:40Z",
       "first_seen": "2026-12-22T01:23:40Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "devito",
+      "rank": 5,
+      "previous_rank": 15,
+      "rank_4h_ago": 15,
+      "rank_history": [
+        {
+          "t": "2026-12-22T02:23:40Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 5
+        }
+      ],
+      "rank_change": 10,
+      "is_new": false,
+      "topic": "Devito",
+      "description": "Patriots quarterback Tommy DeVito is trending on social media after being officially active to play against the Chiefs on Monday Night Football despite sore ribs.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.IpCID//uAdgumeAxmSUjFw&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T02:23:40Z",
+      "first_seen": "2026-12-22T02:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-22T03:24:02Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -42,38 +178,8 @@
       "extra": {}
     },
     {
-      "id": "chiefs",
-      "rank": 2,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-22T02:23:40Z",
-          "r": 2
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Chiefs",
-      "description": "The Chiefs are trending on social media during their Monday Night Football matchup against the Patriots, alongside pre-game player fashion highlights.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.1Tonri8VSuq5ZjPKk0YBeA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "nike",
-      "rank": 3,
+      "rank": 6,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -96,12 +202,16 @@
         {
           "t": "2026-12-22T02:23:40Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 6
         }
       ],
-      "rank_change": -2,
+      "rank_change": -5,
       "is_new": false,
       "topic": "Nike",
-      "description": "Social media is buzzing after Nike reportedly terminated its lifetime contract with Kevin Durant due to a dispute over a rival youth basketball league.",
+      "description": "Nike is trending on social media after reportedly cutting ties and ending its lifetime contract with Kevin Durant following his involvement with a rival youth basketball league.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIP.OFAJjiEH5qsHo77r9dY64gHaEK&pid=15.1",
@@ -110,37 +220,37 @@
       "started_trending": "2026-12-21T22:23:38Z",
       "first_seen": "2026-12-21T22:23:38Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 5,
+      "volume": "5hr trend",
+      "volume_value": 5,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "kenneth-walker",
-      "rank": 4,
+      "id": "chris-jones",
+      "rank": 7,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-22T02:23:40Z",
-          "r": 4
+          "t": "2026-12-22T03:24:02Z",
+          "r": 7
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Kenneth Walker",
-      "description": "Kenneth Walker is trending after scoring a milestone touchdown and reaching 1,000 yards during the game against the Patriots.",
+      "topic": "Chris Jones",
+      "description": "Chiefs defensive tackle Chris Jones is trending on social media after splitting a sack on Monday Night Football and following reports regarding his lucrative contract.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.upujoYLobQtZfMtxXUGmDQ&pid=15.1",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.vV6o1OTSN2bdkJAJWU5rogHaE8&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
+      "last_seen": "2026-12-22T03:24:02Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -148,54 +258,24 @@
       "extra": {}
     },
     {
-      "id": "red-cross",
-      "rank": 5,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-22T01:23:40Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-22T02:23:40Z",
-          "r": 5
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "Red Cross",
-      "description": "The Red Cross is drawing attention on social media following unexpected plans by the Trump administration to sell its historic headquarters building.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.bMRg/j3jfE5thlW102YxQw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T01:23:40Z",
-      "first_seen": "2026-12-22T01:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "nevskc",
-      "rank": 6,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 8,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
       "rank_history": [
         {
           "t": "2026-12-22T02:23:40Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 8
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -2,
+      "is_new": false,
       "topic": "#NEvsKC",
-      "description": "Fans are reacting online to the Monday Night Football matchup between the Patriots and Chiefs, featuring early touchdowns and Jason Kelce dressed as Santa.",
+      "description": "The matchup between the Patriots and Chiefs is trending on social media during Monday Night Football, featuring early scoring plays and Jason Kelce dressed as Santa Claus.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.SkM4OJieH8sUUMSsrPpLWw&pid=15.1",
@@ -204,248 +284,32 @@
       "started_trending": "2026-12-22T02:23:40Z",
       "first_seen": "2026-12-22T02:23:40Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "cayden-boozer",
-      "rank": 7,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-22T02:23:40Z",
-          "r": 7
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Cayden Boozer",
-      "description": "Cayden Boozer is trending after helping No. 6 Duke secure a convincing win over No. 16 Texas Tech at Madison Square Garden.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.UxcZ0MRA1j70LOlMSMH8uQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "eli-raridon",
-      "rank": 8,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-22T02:23:40Z",
-          "r": 8
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Eli Raridon",
-      "description": "Eli Raridon is generating buzz online after catching a 49-yard touchdown pass from Tommy DeVito on fourth down during Monday Night Football.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.MBGe2RQ0m9jADMiejHcYFw?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "opus-5-6",
-      "rank": 9,
-      "previous_rank": 3,
-      "rank_4h_ago": 3,
-      "rank_history": [
-        {
-          "t": "2026-12-21T21:23:41Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-21T23:23:38Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-22T00:23:40Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-22T01:23:40Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-22T02:23:40Z",
-          "r": 9
-        }
-      ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Opus 5.6",
-      "description": "Anthropic's new Claude Opus 5.6 and Sonnet 5.6 models are trending on social media as companies release new AI tools amid ongoing safety debates.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.mB3U_PygorGaW4rQFaiQfAHaD4&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T20:23:39Z",
-      "first_seen": "2026-12-21T20:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "kelce",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-22T02:23:40Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Kelce",
-      "description": "The Kelce brothers are trending online as Travis sets an NFL record and arrives in a pricey denim look, while Jason dresses in full Santa gear for Monday Night Football.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.nW4McDYsOr8fhkZhdRH8cwHaGa?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "spacex",
-      "rank": 11,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-21T21:23:41Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-21T22:23:38Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-21T23:23:38Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-22T00:23:40Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-22T01:23:40Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-22T02:23:40Z",
-          "r": 11
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "SpaceX",
-      "description": "SpaceX is generating online discussion after launching its giant Starship rocket in an ambitious attempt to achieve full rocket and booster recovery.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.hUmI20GsTwQx3bFWv4pA7Q&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-21T18:23:39Z",
-      "first_seen": "2026-12-21T18:23:39Z",
-      "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "josh-mcdaniels",
-      "rank": 12,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-22T02:23:40Z",
-          "r": 12
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Josh McDaniels",
-      "description": "",
-      "description_source": "no_info",
-      "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "pats",
-      "rank": 13,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 9,
+      "previous_rank": 13,
+      "rank_4h_ago": 13,
       "rank_history": [
         {
           "t": "2026-12-22T02:23:40Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 9
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 4,
+      "is_new": false,
       "topic": "Pats",
-      "description": "The Patriots are trending during their Monday Night Football game against the Chiefs as fans follow active rosters, playoff pushes, and key plays.",
+      "description": "The Patriots are trending on social media as they face the Chiefs on Monday Night Football with Drake Maye among the inactives.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIF.uN4gziWphL713pR7I4VU9w?r=0&pid=Api",
@@ -454,7 +318,109 @@
       "started_trending": "2026-12-22T02:23:40Z",
       "first_seen": "2026-12-22T02:23:40Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kenneth-walker",
+      "rank": 10,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-22T02:23:40Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 10
+        }
+      ],
+      "rank_change": -6,
+      "is_new": false,
+      "topic": "Kenneth Walker",
+      "description": "Kenneth Walker III is trending on social media after scoring his 9th touchdown of the season and surpassing 1,000 yards in the Chiefs' game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.upujoYLobQtZfMtxXUGmDQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T02:23:40Z",
+      "first_seen": "2026-12-22T02:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "red-cross",
+      "rank": 11,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-12-22T01:23:40Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-22T02:23:40Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 11
+        }
+      ],
+      "rank_change": -4,
+      "is_new": false,
+      "topic": "Red Cross",
+      "description": "The American Red Cross is trending on social media following reports that the Trump administration agreed to sell its historic headquarters building to the president's library foundation.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.bMRg/j3jfE5thlW102YxQw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T01:23:40Z",
+      "first_seen": "2026-12-22T01:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "doubs",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Doubs",
+      "description": "Romeo Doubs is trending on social media as a popular option in fantasy football lineup discussions and anytime touchdown bets for Week 15.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
+      "published": null,
+      "last_seen": "2026-12-22T03:24:02Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -462,71 +428,89 @@
       "extra": {}
     },
     {
-      "id": "carry-water",
-      "rank": 14,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
+      "id": "vrabel",
+      "rank": 13,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T23:23:38Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-22T00:23:40Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-22T01:23:40Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-22T02:23:40Z",
-          "r": 14
+          "t": "2026-12-22T03:24:02Z",
+          "r": 13
         }
       ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Carry Water",
-      "description": "",
-      "description_source": "no_info",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Vrabel",
+      "description": "Mike Vrabel is trending on social media after appearing on Pat McAfee's show and reacting to controversial referee calls during the Patriots-Chiefs game.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-21T23:23:38Z",
-      "first_seen": "2026-12-21T23:23:38Z",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.nhiaD1SoUZzMHC3xNhnETA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "devito",
+      "id": "norman-powell",
+      "rank": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-22T03:24:02Z",
+          "r": 14
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Norman Powell",
+      "description": "Norman Powell is trending on social media following a 40-point performance against the Heat and amid trade rumors involving the Bulls.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.YKjqtus4efYBBSmC1pDIBw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
+      "published": null,
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "carlton-davis",
       "rank": 15,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-22T02:23:40Z",
+          "t": "2026-12-22T03:24:02Z",
           "r": 15
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "DeVito",
-      "description": "Tommy DeVito is trending after being officially active for Monday Night Football against the Chiefs despite dealing with a chest injury.",
-      "description_source": "gemini",
+      "topic": "Carlton Davis",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.IpCID//uAdgumeAxmSUjFw&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
+      "last_seen": "2026-12-22T03:24:02Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -534,29 +518,29 @@
       "extra": {}
     },
     {
-      "id": "marcus-jones",
+      "id": "coby-white",
       "rank": 16,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-22T02:23:40Z",
+          "t": "2026-12-22T03:24:02Z",
           "r": 16
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Marcus Jones",
-      "description": "",
-      "description_source": "no_info",
+      "topic": "Coby White",
+      "description": "Coby White is trending on social media after scoring crucial late points to help the Hornets secure a 107-96 victory over the 76ers.",
+      "description_source": "gemini",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
+      "last_seen": "2026-12-22T03:24:02Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -564,29 +548,29 @@
       "extra": {}
     },
     {
-      "id": "pop-douglas",
+      "id": "andy-reid",
       "rank": 17,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-22T02:23:40Z",
+          "t": "2026-12-22T03:24:02Z",
           "r": 17
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Pop Douglas",
-      "description": "DeMario Douglas is trending after shedding his questionable tag to join the Patriots' lineup for Monday Night Football.",
+      "topic": "Andy Reid",
+      "description": "Andy Reid is trending on social media as he aims to join an exclusive coaching milestone alongside Bill Belichick and Don Shula with a win against the Patriots.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.x9C3XpcyTYwMqtwOrRWGvw?r=0&pid=Api",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.y5TgVZw5_xnx9AypBMwOSAHaE8&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
+      "last_seen": "2026-12-22T03:24:02Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -594,71 +578,59 @@
       "extra": {}
     },
     {
-      "id": "chop-wood",
+      "id": "nick-nurse",
       "rank": 18,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-21T23:23:38Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-22T00:23:40Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-22T01:23:40Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-22T02:23:40Z",
+          "t": "2026-12-22T03:24:02Z",
           "r": 18
         }
       ],
-      "rank_change": -11,
-      "is_new": false,
-      "topic": "Chop Wood",
-      "description": "",
-      "description_source": "no_info",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Nick Nurse",
+      "description": "Nick Nurse is trending on social media as the 76ers struggle offensively and glass without Joel Embiid following a loss to the Charlotte Hornets.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-21T23:23:38Z",
-      "first_seen": "2026-12-21T23:23:38Z",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.1cDbDuhfPRkRYOMMizTHDgHaE7&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-22T03:24:02Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "royce-keys",
+      "id": "stevenson",
       "rank": 19,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-22T02:23:40Z",
+          "t": "2026-12-22T03:24:02Z",
           "r": 19
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Royce Keys",
-      "description": "Royce Keys is getting attention on social media after a match against Solo Sikoa on WWE Raw where he reportedly retained his world title.",
+      "topic": "Stevenson",
+      "description": "Rhamondre Stevenson is trending on social media after fighting for extra yards following a reception against the Chiefs on Monday Night Football.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.OMQW1pXZJM5b4eEm_sMbDAHaEK?r=0&pid=Api",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.nzx61XmAO4t9T7y1OBV3cg&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
+      "last_seen": "2026-12-22T03:24:02Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -666,29 +638,29 @@
       "extra": {}
     },
     {
-      "id": "patriots",
+      "id": "kansas-city",
       "rank": 20,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-22T02:23:40Z",
+          "t": "2026-12-22T03:24:02Z",
           "r": 20
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "#Patriots",
-      "description": "Fans are discussing the Patriots on social media ahead of their Monday Night Football showdown against the Chiefs at Arrowhead Stadium.",
+      "topic": "Kansas City",
+      "description": "Kansas City is trending on social media amid sports highlights including the Chiefs' Monday Night Football game, Travis Kelce's record, and local collegiate athletic events.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.Wd_pLajV48qSTFHNT-JVwgHaEK?r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.f27KAymNtgErv1o4dMov_wHaE7?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
       "published": null,
-      "last_seen": "2026-12-22T02:23:40Z",
+      "last_seen": "2026-12-22T03:24:02Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
