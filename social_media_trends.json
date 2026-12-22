@@ -1,11 +1,11 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-22T10:27:50Z",
+  "updated": "2026-12-22T11:26:52Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 19,
+  "count": 20,
   "items": [
     {
       "id": "mahomes",
@@ -36,12 +36,16 @@
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 1
         }
       ],
       "rank_change": 1,
       "is_new": false,
       "topic": "Mahomes",
-      "description": "Patrick Mahomes is trending following the Chiefs' 23-20 loss to the Patriots, which included a controversial call regarding a first down.",
+      "description": "Patrick Mahomes and the Chiefs suffered a 23-20 loss to the Patriots after a late collapse on Monday Night Football, sparking fan debate over a controversial short-of-the-first-down call.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.sc4U2RyS6Q37onxa3U6BpA&pid=15.1",
@@ -50,10 +54,10 @@
       "started_trending": "2026-12-22T03:24:02Z",
       "first_seen": "2026-12-22T03:24:02Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
+      "last_seen": "2026-12-22T11:23:36Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -86,12 +90,16 @@
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 2
         }
       ],
       "rank_change": -1,
       "is_new": false,
       "topic": "Chiefs",
-      "description": "The Kansas City Chiefs are trending after a disappointing 23-20 loss to the New England Patriots on Monday Night Football.",
+      "description": "The Kansas City Chiefs are trending on social media following a shocking 23-20 last-second loss to the Patriots, complicating their AFC playoff picture.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.1Tonri8VSuq5ZjPKk0YBeA&pid=15.1",
@@ -100,7 +108,7 @@
       "started_trending": "2026-12-22T02:23:40Z",
       "first_seen": "2026-12-22T02:23:40Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
+      "last_seen": "2026-12-22T11:23:36Z",
       "hours_trending": 8,
       "volume": "8hr trend",
       "volume_value": 8,
@@ -108,8 +116,38 @@
       "extra": {}
     },
     {
-      "id": "tommy-devito",
+      "id": "good-tuesday",
       "rank": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 3
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Good Tuesday",
+      "description": "Weather forecasts are trending on social media as a nice Tuesday across parts of the country gives way to incoming storms and downpours on Wednesday and Thursday.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.NO9gU1Laz5H3cm3-dOnsOQHaEK&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T11:23:36Z",
+      "first_seen": "2026-12-22T11:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-22T11:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "tommy-devito",
+      "rank": 4,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -136,12 +174,16 @@
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 4
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Tommy DeVito",
-      "description": "Patriots quarterback Tommy DeVito is trending after leading a game-winning touchdown drive to stun the Kansas City Chiefs 23-20 on Monday Night Football.",
+      "description": "Quarterback Tommy DeVito led the Patriots to a shocking 23-20 upset victory over the Chiefs on Monday Night Football with a stellar late-game performance.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIF.mneuFM5NvIzdVeZrX5cKsQ?r=0&pid=Api",
@@ -150,7 +192,7 @@
       "started_trending": "2026-12-22T04:23:50Z",
       "first_seen": "2026-12-22T04:23:50Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
+      "last_seen": "2026-12-22T11:23:36Z",
       "hours_trending": 6,
       "volume": "6hr trend",
       "volume_value": 6,
@@ -159,7 +201,7 @@
     },
     {
       "id": "patriots",
-      "rank": 4,
+      "rank": 5,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -170,12 +212,16 @@
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 5
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Patriots",
-      "description": "The New England Patriots are trending after securing a dramatic 23-20 upset victory over the Kansas City Chiefs on Monday Night Football.",
+      "description": "The New England Patriots are trending after pulling off a stunning 23-20 upset victory over the Chiefs in Kansas City on Monday Night Football.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.7/Pxo8mqVDEsprefATnWrQ&pid=15.1",
@@ -184,7 +230,7 @@
       "started_trending": "2026-12-22T09:23:40Z",
       "first_seen": "2026-12-22T09:23:40Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
+      "last_seen": "2026-12-22T11:23:36Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -193,7 +239,7 @@
     },
     {
       "id": "pats",
-      "rank": 5,
+      "rank": 6,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -220,12 +266,16 @@
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 6
         }
       ],
-      "rank_change": -1,
+      "rank_change": -2,
       "is_new": false,
       "topic": "Pats",
-      "description": "The Patriots are trending after a late-game comeback victory against the Kansas City Chiefs helped bolster their AFC playoff chances.",
+      "description": "The Patriots stormed back to defeat the Chiefs 23-20 on Monday Night Football, boosted by a late touchdown drive led by Tommy DeVito and a 45-yard field goal by Andy Borregales.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIF.uN4gziWphL713pR7I4VU9w?r=0&pid=Api",
@@ -234,7 +284,7 @@
       "started_trending": "2026-12-22T02:23:40Z",
       "first_seen": "2026-12-22T02:23:40Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
+      "last_seen": "2026-12-22T11:23:36Z",
       "hours_trending": 8,
       "volume": "8hr trend",
       "volume_value": 8,
@@ -242,108 +292,8 @@
       "extra": {}
     },
     {
-      "id": "andy-reid",
-      "rank": 6,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-22T05:23:40Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-22T06:23:38Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-22T07:23:40Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-22T08:23:42Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-22T09:23:40Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-22T10:23:59Z",
-          "r": 6
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Andy Reid",
-      "description": "Chiefs head coach Andy Reid is facing scrutiny after his team's 23-20 loss to the Patriots, specifically regarding a polarizing fourth-down play call.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.y5TgVZw5_xnx9AypBMwOSAHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T03:24:02Z",
-      "first_seen": "2026-12-22T03:24:02Z",
-      "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "tommy-cutlets",
-      "rank": 7,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
-      "rank_history": [
-        {
-          "t": "2026-12-22T05:23:40Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-22T06:23:38Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-22T07:23:40Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-22T08:23:42Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-22T09:23:40Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-22T10:23:59Z",
-          "r": 7
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Tommy Cutlets",
-      "description": "Tommy DeVito is trending after his game-winning performance for the Patriots against the Chiefs, which drew significant reactions on social media.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.mneuFM5NvIzdVeZrX5cKsQ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T04:23:50Z",
-      "first_seen": "2026-12-22T04:23:50Z",
-      "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "red-cross",
-      "rank": 8,
+      "rank": 7,
       "previous_rank": 12,
       "rank_4h_ago": 12,
       "rank_history": [
@@ -370,12 +320,16 @@
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 7
         }
       ],
-      "rank_change": 4,
+      "rank_change": 5,
       "is_new": false,
       "topic": "Red Cross",
-      "description": "The Trump administration is facing backlash over a reported deal to sell the Red Cross headquarters to the president’s library foundation at a discount.",
+      "description": "The Trump administration's reported deal to sell the Red Cross headquarters to the president's library foundation at a steep discount has sparked widespread backlash and Democratic rebukes.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.bMRg/j3jfE5thlW102YxQw&pid=15.1",
@@ -384,7 +338,7 @@
       "started_trending": "2026-12-22T01:23:40Z",
       "first_seen": "2026-12-22T01:23:40Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
+      "last_seen": "2026-12-22T11:23:36Z",
       "hours_trending": 9,
       "volume": "9hr trend",
       "volume_value": 9,
@@ -392,8 +346,116 @@
       "extra": {}
     },
     {
-      "id": "opus-5-6",
+      "id": "andy-reid",
+      "rank": 8,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
+      "rank_history": [
+        {
+          "t": "2026-12-22T05:23:40Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-22T06:23:38Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-22T07:23:40Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-22T08:23:42Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-22T09:23:40Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-22T10:23:59Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 8
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Andy Reid",
+      "description": "Chiefs coach Andy Reid is facing increased scrutiny and questions after his team suffered a shocking 23-20 loss to the Patriots following familiar late-game struggles.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.y5TgVZw5_xnx9AypBMwOSAHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T03:24:02Z",
+      "first_seen": "2026-12-22T03:24:02Z",
+      "published": null,
+      "last_seen": "2026-12-22T11:23:36Z",
+      "hours_trending": 7,
+      "volume": "7hr trend",
+      "volume_value": 7,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "tommy-cutlets",
       "rank": 9,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-22T05:23:40Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-22T06:23:38Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-22T07:23:40Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-22T08:23:42Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-22T09:23:40Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-22T10:23:59Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 9
+        }
+      ],
+      "rank_change": -3,
+      "is_new": false,
+      "topic": "Tommy Cutlets",
+      "description": "Quarterback Tommy DeVito powered the Patriots to a stunning Monday Night Football upset over Patrick Mahomes and the Chiefs with a game-winning touchdown drive.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.mneuFM5NvIzdVeZrX5cKsQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T04:23:50Z",
+      "first_seen": "2026-12-22T04:23:50Z",
+      "published": null,
+      "last_seen": "2026-12-22T11:23:36Z",
+      "hours_trending": 6,
+      "volume": "6hr trend",
+      "volume_value": 6,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "opus-5-6",
+      "rank": 10,
       "previous_rank": 12,
       "rank_4h_ago": 12,
       "rank_history": [
@@ -408,12 +470,16 @@
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 9
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 10
         }
       ],
-      "rank_change": 3,
+      "rank_change": 2,
       "is_new": false,
       "topic": "Opus 5.6",
-      "description": "Anthropic has officially launched its new AI models, Claude Opus 5.6 and Claude Sonnet 5.6, across various platforms including AWS and GitHub Copilot.",
+      "description": "Anthropic has launched its new Claude Opus 5.6 and Claude Sonnet 5.6 models on the same day OpenAI debuted a competing model, intensifying ongoing industry safety debates.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.8R-pJJgDPA58XTU_eApc5wHaE8&pid=15.1",
@@ -422,7 +488,7 @@
       "started_trending": "2026-12-22T08:23:42Z",
       "first_seen": "2026-12-22T08:23:42Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
+      "last_seen": "2026-12-22T11:23:36Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -431,7 +497,7 @@
     },
     {
       "id": "kelce",
-      "rank": 10,
+      "rank": 11,
       "previous_rank": 10,
       "rank_4h_ago": 10,
       "rank_history": [
@@ -458,12 +524,16 @@
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 10
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 11
         }
       ],
-      "rank_change": 0,
+      "rank_change": -1,
       "is_new": false,
       "topic": "Kelce",
-      "description": "Travis Kelce is trending after setting a new NFL record during the Chiefs' Monday night game against the Patriots.",
+      "description": "Travis Kelce set a new NFL record during the Chiefs' game against the Patriots, breaking a tie with Jerry Rice while making headlines alongside his team.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIF.z4vm1lBvagGKZgSiofF5nA?r=0&pid=Api",
@@ -472,7 +542,7 @@
       "started_trending": "2026-12-22T04:23:50Z",
       "first_seen": "2026-12-22T04:23:50Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
+      "last_seen": "2026-12-22T11:23:36Z",
       "hours_trending": 6,
       "volume": "6hr trend",
       "volume_value": 6,
@@ -480,102 +550,32 @@
       "extra": {}
     },
     {
-      "id": "nevskc",
-      "rank": 11,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-22T05:23:40Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-22T06:23:38Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-22T07:23:40Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-22T08:23:42Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-22T09:23:40Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-22T10:23:59Z",
-          "r": 11
-        }
-      ],
-      "rank_change": -4,
-      "is_new": false,
-      "topic": "#NEvsKC",
-      "description": "The Patriots vs. Chiefs game is trending after New England pulled off a 23-20 upset victory on Monday Night Football.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.SkM4OJieH8sUUMSsrPpLWw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T02:23:40Z",
-      "first_seen": "2026-12-22T02:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "vrabel",
+      "id": "2-flash",
       "rank": 12,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-22T05:23:40Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-22T06:23:38Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-22T07:23:40Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-22T08:23:42Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-22T09:23:40Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-22T10:23:59Z",
+          "t": "2026-12-22T11:23:36Z",
           "r": 12
         }
       ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Vrabel",
-      "description": "Patriots head coach Mike Vrabel is trending after leading his team to an impressive upset victory over the Kansas City Chiefs.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "2 Flash",
+      "description": "Moonshot AI has launched the Kimi K3.2 Flash model featuring a one-million context window, aimed at high-volume workloads and matching pro benchmark scores.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.nhiaD1SoUZzMHC3xNhnETA&pid=15.1",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.28_B9CfXJMiQ8pmMWdAsrAHaER&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-22T03:24:02Z",
-      "first_seen": "2026-12-22T03:24:02Z",
+      "started_trending": "2026-12-22T11:23:36Z",
+      "first_seen": "2026-12-22T11:23:36Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
+      "last_seen": "2026-12-22T11:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -608,12 +608,16 @@
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 13
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 13
         }
       ],
       "rank_change": -4,
       "is_new": false,
       "topic": "Sneed",
-      "description": "The Kansas City Chiefs have activated cornerback L’Jarius Sneed from injured reserve ahead of their recent matchup against the Patriots.",
+      "description": "Veteran cornerback L'Jarius Sneed returned to action for the Chiefs after being activated from injured reserve ahead of their Monday Night Football matchup.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.uLQwMim9nR2oxF8LHu8rWgHaEY?r=0&pid=Api",
@@ -622,7 +626,7 @@
       "started_trending": "2026-12-22T04:23:50Z",
       "first_seen": "2026-12-22T04:23:50Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
+      "last_seen": "2026-12-22T11:23:36Z",
       "hours_trending": 6,
       "volume": "6hr trend",
       "volume_value": 6,
@@ -630,117 +634,25 @@
       "extra": {}
     },
     {
-      "id": "pacers",
-      "rank": 14,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
-      "rank_history": [
-        {
-          "t": "2026-12-22T06:23:38Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-22T07:23:40Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-22T08:23:42Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-22T09:23:40Z",
-          "r": 18
-        },
-        {
-          "t": "2026-12-22T10:23:59Z",
-          "r": 14
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Pacers",
-      "description": "The Indiana Pacers are trending after a narrow one-point loss to the Los Angeles Lakers in a closely contested game.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIP.YeP8uvGG3U2ZbuKqZartWwHaEK&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T06:23:38Z",
-      "first_seen": "2026-12-22T06:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "veach",
-      "rank": 15,
-      "previous_rank": 13,
-      "rank_4h_ago": 13,
-      "rank_history": [
-        {
-          "t": "2026-12-22T05:23:40Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-22T06:23:38Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-22T07:23:40Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-22T08:23:42Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-22T09:23:40Z",
-          "r": 14
-        },
-        {
-          "t": "2026-12-22T10:23:59Z",
-          "r": 15
-        }
-      ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Veach",
-      "description": "Chiefs GM Brett Veach is under pressure following the team's recent loss to the Patriots and concerns regarding roster management.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIP.lGGcnWQ8kWV3hpgfgCXMrwHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T05:23:40Z",
-      "first_seen": "2026-12-22T05:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "ivy-wolk",
-      "rank": 16,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 14,
+      "previous_rank": 16,
+      "rank_4h_ago": 16,
       "rank_history": [
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 16
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 14
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 2,
+      "is_new": false,
       "topic": "ivy wolk",
       "description": "",
-      "description_source": "",
+      "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
@@ -748,7 +660,7 @@
       "started_trending": "2026-12-22T10:23:59Z",
       "first_seen": "2026-12-22T10:23:59Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
+      "last_seen": "2026-12-22T11:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -756,92 +668,38 @@
       "extra": {}
     },
     {
-      "id": "arrowhead",
-      "rank": 17,
-      "previous_rank": 17,
-      "rank_4h_ago": 17,
+      "id": "harmeet",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-22T09:23:40Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-22T10:23:59Z",
-          "r": 17
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Arrowhead",
-      "description": "Arrowhead Stadium is trending as the site of the Patriots' dramatic 23-20 comeback victory over the Kansas City Chiefs.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.V3pDwqlecUj0sJsUCKENGw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-22T09:23:40Z",
-      "first_seen": "2026-12-22T09:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "drake-maye",
-      "rank": 18,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-12-22T05:23:40Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-22T06:23:38Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-22T07:23:40Z",
+          "t": "2026-12-22T11:23:36Z",
           "r": 15
-        },
-        {
-          "t": "2026-12-22T08:23:42Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-22T09:23:40Z",
-          "r": 19
-        },
-        {
-          "t": "2026-12-22T10:23:59Z",
-          "r": 18
         }
       ],
-      "rank_change": -2,
-      "is_new": false,
-      "topic": "Drake Maye",
-      "description": "Patriots quarterback Drake Maye is trending as he remains sidelined due to an injury, missing the team's Week 15 game against the Chiefs.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Harmeet",
+      "description": "Harmeet Dhillon made headlines on social media after criticizing an Indian American resolution as diversity, equity, and inclusion nonsense.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.Cx1KR3qSaW9jkBXhkAi7TQ&pid=15.1",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.wbjgX_U9ytSTjlk60MMpygHaE7&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-22T05:23:40Z",
-      "first_seen": "2026-12-22T05:23:40Z",
+      "started_trending": "2026-12-22T11:23:36Z",
+      "first_seen": "2026-12-22T11:23:36Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-22T11:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "justin-tucker",
-      "rank": 19,
+      "rank": 16,
       "previous_rank": 17,
       "rank_4h_ago": 17,
       "rank_history": [
@@ -868,12 +726,16 @@
         {
           "t": "2026-12-22T10:23:59Z",
           "r": 19
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 16
         }
       ],
-      "rank_change": -2,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Justin Tucker",
-      "description": "Justin Tucker is trending after failing to convert a game-tying field goal attempt in the final moments of the Chiefs' loss to the Patriots.",
+      "description": "Justin Tucker missed a game-fitting field goal as time expired, sealing the Chiefs' 23-20 defeat after the Patriots rallied for a victory.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIP.80N4v_TY8xY40IFcRE2-dQHaLG&pid=15.1",
@@ -882,10 +744,154 @@
       "started_trending": "2026-12-22T05:23:40Z",
       "first_seen": "2026-12-22T05:23:40Z",
       "published": null,
-      "last_seen": "2026-12-22T10:23:59Z",
+      "last_seen": "2026-12-22T11:23:36Z",
       "hours_trending": 5,
       "volume": "5hr trend",
       "volume_value": 5,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "maye",
+      "rank": 17,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 17
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Maye",
+      "description": "Quarterback Drake Maye headlines the Patriots' inactives list for Monday Night Football as he continues to progress through an injury.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.rVs2Bqc7VM9v1RbOL1M70g&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T11:23:36Z",
+      "first_seen": "2026-12-22T11:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-22T11:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "kimi-k3",
+      "rank": 18,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 18
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Kimi K3",
+      "description": "Moonshot AI released the Kimi K3.2 Flash, a new model designed for high-volume workloads with a massive one-million context window.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.KAn8TOF4PEtzmPqqpVQUGw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T11:23:36Z",
+      "first_seen": "2026-12-22T11:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-22T11:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "christian-gonzalez",
+      "rank": 19,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 19
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Christian Gonzalez",
+      "description": "Christian Gonzalez and the Patriots voiced frustration over controversial NFL officiating and penalties following their high-profile Monday Night Football win over the Chiefs.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.DVdQU7H3l/CEC568k4HcoQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T11:23:36Z",
+      "first_seen": "2026-12-22T11:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-22T11:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "nevskc",
+      "rank": 20,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
+        {
+          "t": "2026-12-22T05:23:40Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-22T06:23:38Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-22T07:23:40Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-22T08:23:42Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-22T09:23:40Z",
+          "r": 12
+        },
+        {
+          "t": "2026-12-22T10:23:59Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-22T11:23:36Z",
+          "r": 20
+        }
+      ],
+      "rank_change": -13,
+      "is_new": false,
+      "topic": "#NEvsKC",
+      "description": "Social media is buzzing with reactions and analysis as the Patriots stun the Chiefs 23-20 on Monday Night Football with a game-winning late touchdown drive.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.SkM4OJieH8sUUMSsrPpLWw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-22T02:23:40Z",
+      "first_seen": "2026-12-22T02:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-22T11:23:36Z",
+      "hours_trending": 8,
+      "volume": "8hr trend",
+      "volume_value": 8,
       "volume_unit": "hours",
       "extra": {}
     }
