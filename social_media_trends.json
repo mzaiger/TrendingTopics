@@ -1,15 +1,57 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-23T20:25:16Z",
+  "updated": "2026-12-23T21:25:35Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 18,
+  "count": 17,
   "items": [
     {
-      "id": "joe-russo",
+      "id": "chick-fil-a",
       "rank": 1,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
+      "rank_history": [
+        {
+          "t": "2026-12-23T18:24:00Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-23T19:23:42Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-23T20:23:40Z",
+          "r": 2
+        },
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 8,
+      "is_new": false,
+      "topic": "Chick-fil-A",
+      "description": "Chick-fil-A is facing boycott threats on social media after reports of a pop-up at a Texas ICE detention facility.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.GuIV042Tg_SeNU5bd_raxgHaFb?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-23T18:24:00Z",
+      "first_seen": "2026-12-23T18:24:00Z",
+      "published": null,
+      "last_seen": "2026-12-23T21:23:38Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "joe-russo",
+      "rank": 2,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -28,12 +70,16 @@
         {
           "t": "2026-12-23T20:23:40Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 2
         }
       ],
-      "rank_change": 3,
+      "rank_change": 2,
       "is_new": false,
       "topic": "Joe Russo",
-      "description": "The Russo brothers are addressing runtime rumors, director's cut possibilities, and criticisms regarding 'Avengers: Doomsday' in recent interviews.",
+      "description": "Joe Russo is trending on social media as he responds to reactions, addresses runtime rumors, and discusses 'Avengers: Doomsday' alongside the Russo Brothers.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.zbE353Bfq4Nvr7KaTj3ubgHaJ4&pid=15.1",
@@ -42,7 +88,7 @@
       "started_trending": "2026-12-23T17:23:40Z",
       "first_seen": "2026-12-23T17:23:40Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
+      "last_seen": "2026-12-23T21:23:38Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
@@ -50,37 +96,67 @@
       "extra": {}
     },
     {
-      "id": "chick-fil-a",
-      "rank": 2,
-      "previous_rank": 9,
-      "rank_4h_ago": 9,
+      "id": "venmo",
+      "rank": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-23T18:24:00Z",
-          "r": 9
-        },
+          "t": "2026-12-23T21:23:38Z",
+          "r": 3
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Venmo",
+      "description": "Venmo is trending on social media amid discussions about payment scams and comparisons to a crypto company account linked to Trump.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIP.V4Rz3Cp4xFMMJOXP2ekw8wHaGt&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-23T21:23:38Z",
+      "first_seen": "2026-12-23T21:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-23T21:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "cybercab",
+      "rank": 4,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
+      "rank_history": [
         {
           "t": "2026-12-23T19:23:42Z",
-          "r": 5
+          "r": 7
         },
         {
           "t": "2026-12-23T20:23:40Z",
-          "r": 2
+          "r": 4
+        },
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 4
         }
       ],
-      "rank_change": 7,
+      "rank_change": 3,
       "is_new": false,
-      "topic": "Chick-fil-A",
-      "description": "Chick-fil-A is facing boycott threats on social media following reports of a pop-up at a Texas ICE detention facility.",
+      "topic": "Cybercab",
+      "description": "Tesla is trending on social media after delivering its first self-driving Cybercab to a private customer in Austin.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.GuIV042Tg_SeNU5bd_raxgHaFb?r=0&pid=Api",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.PpFhE7tpMdynCI2T11XIvA&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-23T18:24:00Z",
-      "first_seen": "2026-12-23T18:24:00Z",
+      "started_trending": "2026-12-23T19:23:42Z",
+      "first_seen": "2026-12-23T19:23:42Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
+      "last_seen": "2026-12-23T21:23:38Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -89,7 +165,7 @@
     },
     {
       "id": "pg-13",
-      "rank": 3,
+      "rank": 5,
       "previous_rank": 5,
       "rank_4h_ago": 5,
       "rank_history": [
@@ -108,12 +184,16 @@
         {
           "t": "2026-12-23T20:23:40Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 5
         }
       ],
-      "rank_change": 2,
+      "rank_change": 0,
       "is_new": false,
       "topic": "PG-13",
-      "description": "The PG-13 rating is trending as new entertainment updates announce ratings for upcoming projects like 'Remain' and 'Avengers: Doomsday'.",
+      "description": "PG-13 is trending on social media alongside movie rating updates for films like 'Avengers: Doomsday' and M. Night Shyamalan's 'Remain'.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th?id=OIF.Yz2imFqN2V/YeHcvLu4msQ&r=0&pid=Api",
@@ -122,7 +202,7 @@
       "started_trending": "2026-12-23T17:23:40Z",
       "first_seen": "2026-12-23T17:23:40Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
+      "last_seen": "2026-12-23T21:23:38Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
@@ -130,33 +210,33 @@
       "extra": {}
     },
     {
-      "id": "cybercab",
-      "rank": 4,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "id": "cooper-rush",
+      "rank": 6,
+      "previous_rank": 9,
+      "rank_4h_ago": 9,
       "rank_history": [
         {
-          "t": "2026-12-23T19:23:42Z",
-          "r": 7
+          "t": "2026-12-23T20:23:40Z",
+          "r": 9
         },
         {
-          "t": "2026-12-23T20:23:40Z",
-          "r": 4
+          "t": "2026-12-23T21:23:38Z",
+          "r": 6
         }
       ],
       "rank_change": 3,
       "is_new": false,
-      "topic": "Cybercab",
-      "description": "Tesla has officially delivered its first self-driving Cybercab to a private customer in Austin.",
+      "topic": "Cooper Rush",
+      "description": "Quarterback Cooper Rush is trending on social media after signing with the Pittsburgh Steelers practice squad.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.PpFhE7tpMdynCI2T11XIvA&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.sGJH6toLcby-bv0nbZI8uAHaE8?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-23T19:23:42Z",
-      "first_seen": "2026-12-23T19:23:42Z",
+      "started_trending": "2026-12-23T20:23:40Z",
+      "first_seen": "2026-12-23T20:23:40Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
+      "last_seen": "2026-12-23T21:23:38Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -165,7 +245,7 @@
     },
     {
       "id": "tucker",
-      "rank": 5,
+      "rank": 7,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -180,12 +260,16 @@
         {
           "t": "2026-12-23T20:23:40Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 7
         }
       ],
-      "rank_change": -2,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Tucker",
-      "description": "Tucker Carlson and Pete Hegseth are clashing in a social media feud over Iran war plans and claims regarding Hegseth's wife.",
+      "description": "Tucker Carlson is trending on social media following a late-night feud with Pete Hegseth over Iran war plans.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.mRs0UrJnbAAY9C5RTrSvNA&pid=15.1",
@@ -194,16 +278,62 @@
       "started_trending": "2026-12-23T18:24:00Z",
       "first_seen": "2026-12-23T18:24:00Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-23T21:23:38Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "happy-holidays",
+      "rank": 8,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-23T17:23:40Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-23T18:24:00Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-23T19:23:42Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-23T20:23:40Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 8
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Happy Holidays",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-23T17:23:40Z",
+      "first_seen": "2026-12-23T17:23:40Z",
+      "published": null,
+      "last_seen": "2026-12-23T21:23:38Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "christmas-eve-eve",
-      "rank": 6,
+      "rank": 9,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -230,21 +360,25 @@
         {
           "t": "2026-12-23T20:23:40Z",
           "r": 6
+        },
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 9
         }
       ],
-      "rank_change": -5,
+      "rank_change": -8,
       "is_new": false,
       "topic": "Christmas Eve Eve",
-      "description": "Weather forecasts are tracking a major storm heading toward New England just ahead of Christmas Eve.",
-      "description_source": "gemini",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.LMfCbsqWjRfB-9dtUvfh4QHaE8&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-23T09:23:39Z",
       "first_seen": "2026-12-23T09:23:39Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
+      "last_seen": "2026-12-23T21:23:38Z",
       "hours_trending": 11,
       "volume": "11hr trend",
       "volume_value": 11,
@@ -252,50 +386,42 @@
       "extra": {}
     },
     {
-      "id": "happy-holidays",
-      "rank": 7,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
+      "id": "sarah-strong",
+      "rank": 10,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
-          "t": "2026-12-23T17:23:40Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-23T18:24:00Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-23T19:23:42Z",
-          "r": 9
-        },
-        {
           "t": "2026-12-23T20:23:40Z",
-          "r": 7
+          "r": 10
+        },
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 10
         }
       ],
-      "rank_change": -1,
+      "rank_change": 0,
       "is_new": false,
-      "topic": "Happy Holidays",
-      "description": "",
-      "description_source": "no_info",
+      "topic": "Sarah Strong",
+      "description": "Sarah Strong is trending on social media after scoring a career-high 41 points to lead the UConn women's basketball team past Villanova.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-23T17:23:40Z",
-      "first_seen": "2026-12-23T17:23:40Z",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.bLCr_xpLTkHFQO7BD82KSwHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-23T20:23:40Z",
+      "first_seen": "2026-12-23T20:23:40Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-23T21:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "clint",
-      "rank": 8,
+      "rank": 11,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -314,12 +440,16 @@
         {
           "t": "2026-12-23T20:23:40Z",
           "r": 8
+        },
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 11
         }
       ],
-      "rank_change": -5,
+      "rank_change": -8,
       "is_new": false,
       "topic": "Clint",
-      "description": "Legendary Hollywood actor and director Clint Eastwood has died at age 96, with his cause of death released by the county coroner.",
+      "description": "Hollywood star and director Clint Eastwood is trending following the release of his cause of death at age 96.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.9logO9GIa1wb2WTq7XGb0Q&pid=15.1",
@@ -328,7 +458,7 @@
       "started_trending": "2026-12-23T17:23:40Z",
       "first_seen": "2026-12-23T17:23:40Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
+      "last_seen": "2026-12-23T21:23:38Z",
       "hours_trending": 3,
       "volume": "3hr trend",
       "volume_value": 3,
@@ -336,80 +466,24 @@
       "extra": {}
     },
     {
-      "id": "cooper-rush",
-      "rank": 9,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-23T20:23:40Z",
-          "r": 9
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Cooper Rush",
-      "description": "Veteran quarterback Cooper Rush has joined the Pittsburgh Steelers after being signed to their practice squad.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.sGJH6toLcby-bv0nbZI8uAHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-23T20:23:40Z",
-      "first_seen": "2026-12-23T20:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "sarah-strong",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-23T20:23:40Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Sarah Strong",
-      "description": "Sarah Strong scored a career-high 41 points in a historic performance to lift the top-ranked UConn women's basketball team past Villanova.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.bLCr_xpLTkHFQO7BD82KSwHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-23T20:23:40Z",
-      "first_seen": "2026-12-23T20:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "lunch-winfield",
-      "rank": 11,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 12,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
       "rank_history": [
         {
           "t": "2026-12-23T20:23:40Z",
           "r": 11
+        },
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 12
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -1,
+      "is_new": false,
       "topic": "Lunch Winfield",
-      "description": "Louisiana college football player Lunch Winfield is trending as a bowl sensation after going viral for scoring and trucking a linebacker.",
+      "description": "Louisiana football player Lunch Winfield is trending on social media after becoming a viral bowl game sensation.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse1.mm.bing.net/th/id/OIP.B-qlXF2xR6RYtQdke4IO4gHaE7?r=0&pid=Api",
@@ -418,7 +492,7 @@
       "started_trending": "2026-12-23T20:23:40Z",
       "first_seen": "2026-12-23T20:23:40Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
+      "last_seen": "2026-12-23T21:23:38Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -426,163 +500,59 @@
       "extra": {}
     },
     {
-      "id": "happy-festivus",
-      "rank": 12,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-23T15:23:39Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-23T16:24:01Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-23T17:23:40Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-23T18:24:00Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-23T19:23:42Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-23T20:23:40Z",
-          "r": 12
-        }
-      ],
-      "rank_change": -10,
-      "is_new": false,
-      "topic": "Happy Festivus",
-      "description": "People are discussing the origins and traditions of Festivus, the fictional 'Seinfeld' holiday celebrated on December 23.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.qHY7V6ikJ0DzTsoO0JqhKAHaHZ&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-23T11:23:43Z",
-      "first_seen": "2026-12-23T11:23:43Z",
-      "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "naacp",
+      "id": "georgetown",
       "rank": 13,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-23T15:23:39Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-23T16:24:01Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-23T17:23:40Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-23T18:24:00Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-23T19:23:42Z",
-          "r": 13
-        },
-        {
-          "t": "2026-12-23T20:23:40Z",
+          "t": "2026-12-23T21:23:38Z",
           "r": 13
         }
       ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "NAACP",
-      "description": "The NAACP is trending as nominations approach for the Image Awards and local chapters announce upcoming events and leadership updates.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Georgetown",
+      "description": "Georgetown is trending after agreeing to settle financial aid antitrust claims for $113 million alongside other universities.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.A09MBPhpo_FxmZGm8CreowHaEK?r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.Oag7Y6ZRhlC9JmAU4tkS2gHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-23T13:23:43Z",
-      "first_seen": "2026-12-23T13:23:43Z",
+      "started_trending": "2026-12-23T21:23:38Z",
+      "first_seen": "2026-12-23T21:23:38Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
-      "hours_trending": 6,
-      "volume": "6hr trend",
-      "volume_value": 6,
+      "last_seen": "2026-12-23T21:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "ilya",
+      "id": "herb-simon",
       "rank": 14,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-23T20:23:40Z",
+          "t": "2026-12-23T21:23:38Z",
           "r": 14
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Ilya",
-      "description": "Fans are buzzing about Shane and Ilya's return as the bosses and costume department tease upcoming storylines and custom items for season 2 of 'Heated Rivalry'.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIF.JNkHqL6Q3XtsZVfeN47Gog?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-23T20:23:40Z",
-      "first_seen": "2026-12-23T20:23:40Z",
-      "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "mazie",
-      "rank": 15,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
-      "rank_history": [
-        {
-          "t": "2026-12-23T19:23:42Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-23T20:23:40Z",
-          "r": 15
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Mazie",
+      "topic": "Herb Simon",
       "description": "",
       "description_source": "no_info",
       "url": "",
       "image_url": "",
       "image_source": "",
       "image_verified": false,
-      "started_trending": "2026-12-23T19:23:42Z",
-      "first_seen": "2026-12-23T19:23:42Z",
+      "started_trending": "2026-12-23T21:23:38Z",
+      "first_seen": "2026-12-23T21:23:38Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
+      "last_seen": "2026-12-23T21:23:38Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -590,116 +560,92 @@
       "extra": {}
     },
     {
-      "id": "starfire",
-      "rank": 16,
-      "previous_rank": 15,
-      "rank_4h_ago": 15,
+      "id": "gpro",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-23T16:24:01Z",
+          "t": "2026-12-23T21:23:38Z",
           "r": 15
-        },
-        {
-          "t": "2026-12-23T17:23:40Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-23T18:24:00Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-23T19:23:42Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-23T20:23:40Z",
-          "r": 16
         }
       ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Starfire",
-      "description": "Teen Titans characters like Starfire are trending following the reveal of bold new costumes and crossover winter skins in Fortnite.",
-      "description_source": "gemini",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "$GPRO",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.rtt_8shIW967yj47DErPgQHaIr?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-23T16:24:01Z",
-      "first_seen": "2026-12-23T16:24:01Z",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-23T21:23:38Z",
+      "first_seen": "2026-12-23T21:23:38Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-23T21:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "sami-gold",
+      "id": "bobcat",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-23T21:23:38Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Bobcat",
+      "description": "",
+      "description_source": "no_info",
+      "url": "",
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
+      "started_trending": "2026-12-23T21:23:38Z",
+      "first_seen": "2026-12-23T21:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-23T21:23:38Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "eastwood",
       "rank": 17,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-23T20:23:40Z",
+          "t": "2026-12-23T21:23:38Z",
           "r": 17
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Sami Gold",
-      "description": "",
-      "description_source": "no_info",
+      "topic": "Eastwood",
+      "description": "The Eastwood family name is trending after the death of legendary Hollywood actor and director Clint Eastwood at age 96.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
-      "started_trending": "2026-12-23T20:23:40Z",
-      "first_seen": "2026-12-23T20:23:40Z",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIF.UCM7GRfaOXtZuCCKWL5fMg?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-23T21:23:38Z",
+      "first_seen": "2026-12-23T21:23:38Z",
       "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
+      "last_seen": "2026-12-23T21:23:38Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "cristiano-ronaldo",
-      "rank": 18,
-      "previous_rank": 11,
-      "rank_4h_ago": 11,
-      "rank_history": [
-        {
-          "t": "2026-12-23T18:24:00Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-23T19:23:42Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-23T20:23:40Z",
-          "r": 18
-        }
-      ],
-      "rank_change": -7,
-      "is_new": false,
-      "topic": "Cristiano Ronaldo",
-      "description": "Cristiano Ronaldo scored his 992nd career goal to help Al-Nassr win the Saudi Super Cup and break their tournament curse.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.yewdwvEgRSNlmLlCwQsi0g?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-23T18:24:00Z",
-      "first_seen": "2026-12-23T18:24:00Z",
-      "published": null,
-      "last_seen": "2026-12-23T20:23:40Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     }
