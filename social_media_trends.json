@@ -1,61 +1,15 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-25T22:25:38Z",
+  "updated": "2026-12-25T23:26:29Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
   "count": 20,
   "items": [
     {
-      "id": "christmas",
-      "rank": 1,
-      "previous_rank": 1,
-      "rank_4h_ago": 1,
-      "rank_history": [
-        {
-          "t": "2026-12-25T18:23:38Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-25T19:23:36Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-25T20:23:35Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-25T21:23:35Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-25T22:23:38Z",
-          "r": 1
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Christmas",
-      "description": "Christmas is trending as people follow NBA matchups, travel disruptions from winter storms, holiday messages from leaders, and festive celebrations.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.F-gC1nXvGRMFzl8r76Qv5AHaD5&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-25T18:23:38Z",
-      "first_seen": "2026-12-25T18:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 4,
-      "volume": "4hr trend",
-      "volume_value": 4,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "packers",
-      "rank": 2,
+      "rank": 1,
       "previous_rank": 2,
       "rank_4h_ago": 2,
       "rank_history": [
@@ -74,12 +28,16 @@
         {
           "t": "2026-12-25T22:23:38Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-25T23:23:56Z",
+          "r": 1
         }
       ],
-      "rank_change": 0,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Packers",
-      "description": "The Green Bay Packers are trending following their 21-19 loss to the Chicago Bears in the Christmas Day game.",
+      "description": "The Green Bay Packers are trending following their 21-19 loss to the Chicago Bears in a Christmas Day matchup.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.nFYhtVpKaMLciALSXFDV/w&pid=15.1",
@@ -88,16 +46,16 @@
       "started_trending": "2026-12-25T19:23:36Z",
       "first_seen": "2026-12-25T19:23:36Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "zaire-franklin",
-      "rank": 3,
+      "rank": 2,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -108,12 +66,16 @@
         {
           "t": "2026-12-25T22:23:38Z",
           "r": 3
+        },
+        {
+          "t": "2026-12-25T23:23:56Z",
+          "r": 2
         }
       ],
-      "rank_change": 0,
+      "rank_change": 1,
       "is_new": false,
       "topic": "Zaire Franklin",
-      "description": "Zaire Franklin is trending on social media after drawing criticism and calls for a suspension over a dirty play where he twisted Kyle Monangai's leg after a play.",
+      "description": "Green Bay Packers player Zaire Franklin is trending after twisting Kyle Monangai's leg after a play, sparking accusations of a dirty play.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIP.1P7Zfbw5hqbecD-ErFAlswHaE8&pid=15.1",
@@ -122,48 +84,70 @@
       "started_trending": "2026-12-25T21:23:35Z",
       "first_seen": "2026-12-25T21:23:35Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "celtics",
-      "rank": 4,
-      "previous_rank": 20,
-      "rank_4h_ago": 20,
+      "id": "bears",
+      "rank": 3,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-25T20:23:35Z",
-          "r": 20
-        },
+          "t": "2026-12-25T23:23:56Z",
+          "r": 3
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Bears",
+      "description": "The Chicago Bears are trending after securing a 21-19 Christmas Day victory over the Green Bay Packers to clinch a playoff berth.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts4.mm.bing.net/th?id=OIP.EEedNPFAiEco8fDfVIOXSwHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
+      "published": null,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "broncos",
+      "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
         {
-          "t": "2026-12-25T21:23:35Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-25T22:23:38Z",
+          "t": "2026-12-25T23:23:56Z",
           "r": 4
         }
       ],
-      "rank_change": 16,
-      "is_new": false,
-      "topic": "Celtics",
-      "description": "The Boston Celtics are trending as fans follow their Christmas Day matchup against the Miami Heat, including pre-game injury news and game predictions.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Broncos",
+      "description": "The Denver Broncos are trending as they prepare for their Week 16 matchup against the Buffalo Bills, with injury reports active.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.pYadgKQcNouV2fi/yAE1Dg&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.752Z1IkP2kb4CbKvG4Vlww?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-25T20:23:35Z",
-      "first_seen": "2026-12-25T20:23:35Z",
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
@@ -180,12 +164,16 @@
         {
           "t": "2026-12-25T22:23:38Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-25T23:23:56Z",
+          "r": 5
         }
       ],
       "rank_change": 0,
       "is_new": false,
       "topic": "Monangai",
-      "description": "Kyle Monangai is trending after being carted off with a knee injury following a late hit and leg twist by Packers player Zaire Franklin.",
+      "description": "Kyle Monangai is trending after being carted off with a knee injury following a late tackle and leg twist by Zaire Franklin during the Packers-Bears game.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIP.WQae0kTYXM1cGDSEwR2hQAHaEK&pid=15.1",
@@ -194,45 +182,7 @@
       "started_trending": "2026-12-25T21:23:35Z",
       "first_seen": "2026-12-25T21:23:35Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "matt-lafleur",
-      "rank": 6,
-      "previous_rank": 18,
-      "rank_4h_ago": 18,
-      "rank_history": [
-        {
-          "t": "2026-12-25T20:23:35Z",
-          "r": 18
-        },
-        {
-          "t": "2026-12-25T21:23:35Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-25T22:23:38Z",
-          "r": 6
-        }
-      ],
-      "rank_change": 12,
-      "is_new": false,
-      "topic": "Matt LaFleur",
-      "description": "Matt LaFleur is trending as NFL fans and analysts debate his future with the Green Bay Packers following an ugly performance and loss to the Bears.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.Y2chhMKRKqlCw7EsDJcaYg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-25T20:23:35Z",
-      "first_seen": "2026-12-25T20:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
+      "last_seen": "2026-12-25T23:23:56Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -240,180 +190,246 @@
       "extra": {}
     },
     {
-      "id": "watson",
+      "id": "celtics",
+      "rank": 6,
+      "previous_rank": 20,
+      "rank_4h_ago": 20,
+      "rank_history": [
+        {
+          "t": "2026-12-25T20:23:35Z",
+          "r": 20
+        },
+        {
+          "t": "2026-12-25T21:23:35Z",
+          "r": 15
+        },
+        {
+          "t": "2026-12-25T22:23:38Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-25T23:23:56Z",
+          "r": 6
+        }
+      ],
+      "rank_change": 14,
+      "is_new": false,
+      "topic": "Celtics",
+      "description": "The Boston Celtics are trending after crushing the Miami Heat by 46 points in a lopsided Christmas Day matchup.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIF.pYadgKQcNouV2fi/yAE1Dg&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-25T20:23:35Z",
+      "first_seen": "2026-12-25T20:23:35Z",
+      "published": null,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "sixers",
       "rank": 7,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-25T21:23:35Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-25T22:23:38Z",
+          "t": "2026-12-25T23:23:56Z",
           "r": 7
         }
       ],
-      "rank_change": -3,
-      "is_new": false,
-      "topic": "Watson",
-      "description": "Christian Watson is trending after his deflection led to an interception during the Christmas Day game against the Bears, alongside unrelated viral news about Emma Watson earning her master's degree.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Sixers",
+      "description": "The Philadelphia 76ers are trending ahead of their Christmas Day matchup against the Los Angeles Lakers.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.clQJVPYUoJ8na6QsghG6XAHaE7&pid=15.1",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.WGb9Rbcowtzzdb3ZR17R_gHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-25T21:23:35Z",
-      "first_seen": "2026-12-25T21:23:35Z",
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "jordan-love",
+      "id": "christmas-day",
       "rank": 8,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-25T19:23:36Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-25T20:23:35Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-25T21:23:35Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-25T22:23:38Z",
+          "t": "2026-12-25T23:23:56Z",
           "r": 8
         }
       ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Jordan Love",
-      "description": "Jordan Love is trending after throwing an interception and two touchdowns during the Packers' narrow Christmas Day loss to the Chicago Bears.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Christmas Day",
+      "description": "Christmas Day sports events and winter storms are trending as NFL and NBA games capture attention alongside widespread travel disruptions.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.cDoUVPJ18ZTEcqKCqp7QVAHaE8&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.KqaMDJlxv1PcGdgaEfppsQHaEo?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-25T19:23:36Z",
-      "first_seen": "2026-12-25T19:23:36Z",
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "wemby",
+      "id": "grimes",
       "rank": 9,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-25T19:23:36Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-25T20:23:35Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-25T21:23:35Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-25T22:23:38Z",
+          "t": "2026-12-25T23:23:56Z",
           "r": 9
         }
       ],
-      "rank_change": 3,
-      "is_new": false,
-      "topic": "Wemby",
-      "description": "Wemby is trending after scoring 40 points to lead the San Antonio Spurs to a Christmas Day win against the New York Knicks.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Grimes",
+      "description": "Quentin Grimes is trending as he returns to the starting lineup for the Lakers.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.wNEhuTM_4tXZEKZj3T6zkgHaEM?r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.nUgfXEED5iIGNE06CCOmrQEsCo?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-25T19:23:36Z",
-      "first_seen": "2026-12-25T19:23:36Z",
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "gbvschi",
+      "id": "lafleur",
       "rank": 10,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-25T19:23:36Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-25T20:23:35Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-25T21:23:35Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-25T22:23:38Z",
+          "t": "2026-12-25T23:23:56Z",
           "r": 10
         }
       ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "#GBvsCHI",
-      "description": "The hashtag #GBvsCHI is trending on social media as fans discuss the Christmas Day matchup between the Green Bay Packers and the Chicago Bears.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "LaFleur",
+      "description": "Matt LaFleur is trending following the Green Bay Packers' narrow Christmas Day loss to the Chicago Bears.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.snqcwrbqONDwbRtS7qoEdg&pid=15.1",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.KwIMabmRmN9uh61woElXZQ?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-25T19:23:36Z",
-      "first_seen": "2026-12-25T19:23:36Z",
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "heat",
+      "id": "bufvsden",
       "rank": 11,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-25T22:23:38Z",
+          "t": "2026-12-25T23:23:56Z",
           "r": 11
         }
       ],
       "rank_change": null,
       "is_new": true,
+      "topic": "#BUFvsDEN",
+      "description": "The hashtag BUFvsDEN is trending as the Buffalo Bills and Denver Broncos face off in a Week 16 Christmas game featuring cold weather and player arrivals.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.FiSBFuUAr7JY9nXObVQMzg?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
+      "published": null,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "keon-coleman",
+      "rank": 12,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-25T23:23:56Z",
+          "r": 12
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Keon Coleman",
+      "description": "Keon Coleman is trending as fantasy football players discuss start and sit options for Week 16 matchups.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.D_XvejxY3r3Ffw6zIqkLnAHaE9?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
+      "published": null,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "heat",
+      "rank": 13,
+      "previous_rank": 11,
+      "rank_4h_ago": 11,
+      "rank_history": [
+        {
+          "t": "2026-12-25T22:23:38Z",
+          "r": 11
+        },
+        {
+          "t": "2026-12-25T23:23:56Z",
+          "r": 13
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
       "topic": "Heat",
-      "description": "The Miami Heat are trending during their Christmas Day game against the Boston Celtics, and following a halftime medical emergency involving dancer Kamalia Soleil.",
+      "description": "The Miami Heat are trending after suffering a massive 46-point blowout loss to the Boston Celtics on Christmas Day.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts2.mm.bing.net/th?id=OIF.PoouUACtE1Hp6YBT0mRy2A&pid=15.1",
@@ -422,41 +438,7 @@
       "started_trending": "2026-12-25T22:23:38Z",
       "first_seen": "2026-12-25T22:23:38Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "caleb",
-      "rank": 12,
-      "previous_rank": 12,
-      "rank_4h_ago": 12,
-      "rank_history": [
-        {
-          "t": "2026-12-25T21:23:35Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-25T22:23:38Z",
-          "r": 12
-        }
-      ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Caleb",
-      "description": "Caleb Williams is trending after facing social media backlash for a costly fumble during the Bears' Christmas Day win over the Packers, despite making key plays.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.hgTsEhEtGEVNam6nBw06XQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-25T21:23:35Z",
-      "first_seen": "2026-12-25T21:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
+      "last_seen": "2026-12-25T23:23:56Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -464,105 +446,29 @@
       "extra": {}
     },
     {
-      "id": "spurs",
-      "rank": 13,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
-      "rank_history": [
-        {
-          "t": "2026-12-25T19:23:36Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-25T20:23:35Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-25T21:23:35Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-25T22:23:38Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "Spurs",
-      "description": "The San Antonio Spurs are trending after defeating the New York Knicks in a Christmas Day NBA Finals rematch highlighted by Victor Wembanyama's 41 points.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIF.C0eyDyWFmhN/8GBW8jf2Sg&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-25T19:23:36Z",
-      "first_seen": "2026-12-25T19:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "beardown",
+      "id": "ryan-clark",
       "rank": 14,
-      "previous_rank": 16,
-      "rank_4h_ago": 16,
-      "rank_history": [
-        {
-          "t": "2026-12-25T21:23:35Z",
-          "r": 16
-        },
-        {
-          "t": "2026-12-25T22:23:38Z",
-          "r": 14
-        }
-      ],
-      "rank_change": 2,
-      "is_new": false,
-      "topic": "#BearDown",
-      "description": "The hashtag #BearDown is trending on social media as Chicago Bears fans celebrate their team's recent highlights and victories.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIF.X2ttvNmIsIDYrgqqMqCvVQ?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-25T21:23:35Z",
-      "first_seen": "2026-12-25T21:23:35Z",
-      "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "giannis",
-      "rank": 15,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-25T22:23:38Z",
-          "r": 15
+          "t": "2026-12-25T23:23:56Z",
+          "r": 14
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Giannis",
-      "description": "Giannis is trending as basketball fans discuss his performance and matchup against the Boston Celtics on Christmas Day.",
+      "topic": "Ryan Clark",
+      "description": "Ryan Clark is trending after claiming on social media that Brock Purdy has surpassed Patrick Mahomes as the best quarterback in the game.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.oRyukLeGCasP3TKPVhChkQ&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.ylBLB27DSf0Bv6ddq_VGsgHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-25T22:23:38Z",
-      "first_seen": "2026-12-25T22:23:38Z",
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
+      "last_seen": "2026-12-25T23:23:56Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -570,70 +476,62 @@
       "extra": {}
     },
     {
-      "id": "knicks",
-      "rank": 16,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
+      "id": "watson",
+      "rank": 15,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
       "rank_history": [
         {
-          "t": "2026-12-25T17:23:37Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-25T18:23:38Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-25T19:23:36Z",
-          "r": 3
-        },
-        {
-          "t": "2026-12-25T20:23:35Z",
-          "r": 5
-        },
-        {
           "t": "2026-12-25T21:23:35Z",
-          "r": 11
+          "r": 4
         },
         {
           "t": "2026-12-25T22:23:38Z",
-          "r": 16
+          "r": 7
+        },
+        {
+          "t": "2026-12-25T23:23:56Z",
+          "r": 15
         }
       ],
-      "rank_change": -14,
+      "rank_change": -11,
       "is_new": false,
-      "topic": "Knicks",
-      "description": "The New York Knicks are trending following their Christmas Day loss to the San Antonio Spurs and ongoing struggles following a championship hangover.",
+      "topic": "Watson",
+      "description": "Christian Watson is trending after recording four catches and a deflection in the Green Bay Packers' Christmas Day loss to the Chicago Bears.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.xSI9YL1rvVw7xTx57q6UmA&pid=15.1",
+      "image_url": "https://ts3.mm.bing.net/th?id=OIP.clQJVPYUoJ8na6QsghG6XAHaE7&pid=15.1",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-25T17:23:37Z",
-      "first_seen": "2026-12-25T17:23:37Z",
+      "started_trending": "2026-12-25T21:23:35Z",
+      "first_seen": "2026-12-25T21:23:35Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 5,
-      "volume": "5hr trend",
-      "volume_value": 5,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 2,
+      "volume": "2hr trend",
+      "volume_value": 2,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "cancun",
-      "rank": 17,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 16,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
       "rank_history": [
         {
           "t": "2026-12-25T22:23:38Z",
           "r": 17
+        },
+        {
+          "t": "2026-12-25T23:23:56Z",
+          "r": 16
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": 1,
+      "is_new": false,
       "topic": "Cancun",
-      "description": "Cancun is trending in travel news following the opening of a new adults-only resort, local protests against a resort development, and a fatal tourist crash.",
+      "description": "Cancun is trending following news of resort expansions, flight schedules, and local protests regarding new developments.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.0spIh4F4qDBaqIGnLswjfQHaE7?r=0&pid=Api",
@@ -642,75 +540,83 @@
       "started_trending": "2026-12-25T22:23:38Z",
       "first_seen": "2026-12-25T22:23:38Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 0,
-      "volume": "<1hr trend",
-      "volume_value": 0,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "ben-johnson",
-      "rank": 18,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
+      "id": "wemby",
+      "rank": 17,
+      "previous_rank": 12,
+      "rank_4h_ago": 12,
       "rank_history": [
         {
+          "t": "2026-12-25T19:23:36Z",
+          "r": 12
+        },
+        {
           "t": "2026-12-25T20:23:35Z",
-          "r": 7
+          "r": 6
         },
         {
           "t": "2026-12-25T21:23:35Z",
-          "r": 13
+          "r": 10
         },
         {
           "t": "2026-12-25T22:23:38Z",
-          "r": 18
+          "r": 9
+        },
+        {
+          "t": "2026-12-25T23:23:56Z",
+          "r": 17
         }
       ],
-      "rank_change": -11,
+      "rank_change": -5,
       "is_new": false,
-      "topic": "Ben Johnson",
-      "description": "Ben Johnson is trending after leading the Chicago Bears to a Christmas Day win over the Packers, securing a return to the playoffs.",
+      "topic": "Wemby",
+      "description": "Victor Wembanyama is trending after leading the San Antonio Spurs to a clutch Christmas Day victory over the New York Knicks at Madison Square Garden.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIP.wAoWYpGuQlMFfNK159fRNgHaE8&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.wNEhuTM_4tXZEKZj3T6zkgHaEM?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-25T20:23:35Z",
-      "first_seen": "2026-12-25T20:23:35Z",
+      "started_trending": "2026-12-25T19:23:36Z",
+      "first_seen": "2026-12-25T19:23:36Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "tatum",
-      "rank": 19,
+      "id": "kincaid",
+      "rank": 18,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-25T22:23:38Z",
-          "r": 19
+          "t": "2026-12-25T23:23:56Z",
+          "r": 18
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Tatum",
-      "description": "Jayson Tatum is trending after a standout performance helping the Boston Celtics defeat the Miami Heat in their Christmas Day game at TD Garden.",
+      "topic": "Kincaid",
+      "description": "Dalton Kincaid is trending after catching a five-yard touchdown pass from Josh Allen during the Bills-Broncos Christmas game.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIP.8l_swkIlzX9T78p-cEu8ZQHaE7?r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.5I86ZUaee7UHUgsK9JOmYAHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-25T22:23:38Z",
-      "first_seen": "2026-12-25T22:23:38Z",
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
+      "last_seen": "2026-12-25T23:23:56Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -718,36 +624,78 @@
       "extra": {}
     },
     {
-      "id": "aaron-banks",
-      "rank": 20,
-      "previous_rank": 14,
-      "rank_4h_ago": 14,
+      "id": "jordan-love",
+      "rank": 19,
+      "previous_rank": 7,
+      "rank_4h_ago": 7,
       "rank_history": [
         {
+          "t": "2026-12-25T19:23:36Z",
+          "r": 7
+        },
+        {
+          "t": "2026-12-25T20:23:35Z",
+          "r": 9
+        },
+        {
           "t": "2026-12-25T21:23:35Z",
-          "r": 14
+          "r": 7
         },
         {
           "t": "2026-12-25T22:23:38Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-25T23:23:56Z",
+          "r": 19
+        }
+      ],
+      "rank_change": -12,
+      "is_new": false,
+      "topic": "Jordan Love",
+      "description": "Jordan Love is trending after throwing two touchdowns in the Green Bay Packers' close Christmas Day defeat against the Chicago Bears.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIP.cDoUVPJ18ZTEcqKCqp7QVAHaE8&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-25T19:23:36Z",
+      "first_seen": "2026-12-25T19:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "sean-payton",
+      "rank": 20,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-25T23:23:56Z",
           "r": 20
         }
       ],
-      "rank_change": -6,
-      "is_new": false,
-      "topic": "Aaron Banks",
-      "description": "Aaron Banks is trending after being active to play for the Green Bay Packers in their matchup against the Chicago Bears.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Sean Payton",
+      "description": "Sean Payton is trending after joking about Drew Brees calling the Broncos' Christmas Day game and addressing a bug affecting the team.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.e1Cb4RpnbDyyKNQs3BXnQgHaE8?r=0&pid=Api",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIP.jUHQNGPzbTRn2upEzHTAKwEsDH?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-25T21:23:35Z",
-      "first_seen": "2026-12-25T21:23:35Z",
+      "started_trending": "2026-12-25T23:23:56Z",
+      "first_seen": "2026-12-25T23:23:56Z",
       "published": null,
-      "last_seen": "2026-12-25T22:23:38Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-25T23:23:56Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     }
