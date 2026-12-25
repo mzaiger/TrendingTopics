@@ -1,433 +1,145 @@
-# Trending Topics
+# Trendslope
 
-A small GitHub Pages site that shows what is trending right now from three places. Every topic has
-a title, a full description, a picture, a rank, a "trending for" figure, and the date it was added.
+One page that pulls the best of my other sites into a single live feed: what's trending, the day's top games, new movies and TV shows, deals, music, software, books and audio, stocks, prediction-market futures, and today's meals. Tap a tile to open it, tap the star to save it, or open any of the full sites from the menu without leaving the page.
 
-| Tab | Where the topics come from | Rank means | Volume line | Click goes to |
-|---|---|---|---|---|
-| **Social Media** | the Apify API (US top 20) | the platform's own rank (#1 = top trend) | hours trending (`12hr trend`) | nothing: the tile has per-network search icons instead |
-| **Google** | Google's public "Daily Search Trends" RSS feed | search volume (most searches = #1) | searches (e.g. `10K+ searches`) | a Google search for the topic |
-| **Reddit** | Reddit's public r/popular RSS feed | hours trending (longest on the list = #1) | hours trending (`12hr trend`) | the post on Reddit |
+It is a plain static site: one `index.html`, a few stylesheets, and no build step.
 
-Google and Reddit don't publish a trend rank of their own, so Google is ranked by search volume and
-Reddit by hours trending (worked out from `started_trending` in each topic's JSON). The page footer
-says where each tab's data comes from: the Apify API, the Google Trends RSS feed and the Reddit RSS feed.
+**Live:** `https://www.trendslope.com/`
 
----
+The old address, `https://marcitech.is-a.dev/Trendslope/`, stays up until 1/1/2027 with a notice and a one-click way to move your saved data (see [Moving from the old address](#moving-from-the-old-address)). The other sites still live at `marcitech.is-a.dev/<repo>`.
 
-## What's in the folder
+## What it shows
+
+The page has two tabs, **Live Stream** and **Favorites**, and a **Popular / Latest** sort, plus a big blue **Refresh** button at the right end of the same line (it took the place of the tile count; see [How it works](#how-it-works)). A small yellow **Transfer** button sits above it, under the banner's slanted edge (see [Transfer to another browser](#transfer-to-another-browser)). On phones the three controls share one line: their type is 11px and shrinks with the screen width below about 410px (about 8.4px at 320px wide). Source chips under the tabs show or hide each site's tiles (Sports, Movies, Shows, Music, Deals, Software, Diet, Books & Audio, Trending Topics, Stocks & Crypto, Futures: the menu uses the same order and calls the deals site "Slickdeals" and the diet site "Single Man's Diet", while the chips say "Deals" and "Diet"). On phones the chips use 11px type that shrinks a little as the screen gets narrower (it is sized from the screen width), so all eleven stay on two lines down to 320px wide: the first line runs Sports to Diet, the second Books & Audio to Futures. On desktop the menu pills use a smaller font (about 9px, a little less on narrower windows) so the row stays well clear of the logo. The grid draws once everything has loaded, shows 60 tiles at a time, and loads more as you scroll: Load more only adds the next 60 tiles at the bottom, and nothing above them is rebuilt or moves. Switching tab or sort jumps back to the top, and a **Top** button appears after you scroll down (it also appears inside every site opened from the menu, once you scroll that site down about a screen). **Mixing.** The sources take turns so the page is not one source after another. On **Popular**, each source keeps its own ranking order, but the grid shows one tile from each source in turn (a different random source order each round: one sport, one trending topic, one music tile, and so on, then the second tile of each). On **Latest**, the grid stays in date order **between 4-hour blocks** (local time: 0 to 4, 4 to 8, and so on, never crossing midnight), and inside each block the sources are mixed the same way. The random order is seeded by the clock, so it holds still for 4 hours and then reshuffles on Popular (the next time the page loads or Refresh is pressed); on Latest a given block always mixes the same way. Day headings (Today, Yesterday...) work as before. **Futures is the one source that is not placed by date on Latest** (its bets all opened long ago): there it follows 24-hour volume order, and its 20 tiles are spread through the stream, one every few tiles (as often as a source comes up when the sources take turns), each borrowing the time of the tile it lands beside, so the day headings stay right and the usual block mixing places it. On Popular it follows volume order and takes turns like every other source.
+
+Each tile type has its own rules:
+
+| Source | Repo | What goes into the Live Stream |
+| --- | --- | --- |
+| **Sports** | `SportsDashboard` | NFL, NHL, MLB, NBA, college football and college basketball. Each day gets its own best matchups, sorted by `matchup_rank` (the data ranks the whole week, so Trendslope cuts the picks per day; a Saturday, a Sunday or a Black Friday never loses its picks to better games on other days). NHL, MLB, NBA and college basketball take the day's top 3. Football (NFL and college football) scales with how many games that day has: 6 or more games gets the top 3, 3 to 5 games the top 2, fewer than 3 the top 1. On top of that, football always shows the week's overall top 3 matchups, even when that goes past the day's count (for example, all three of the week's best games on Thanksgiving, which has only 3 games that day). Only games on the Sports Dashboard's own board count: football shows the current week and the next, every other sport shows yesterday, today and tomorrow. The Live Stream runs through the end of tomorrow, and tomorrow's tiles stay hidden until 6pm local time. Live scores are added to tiles, and sports tiles are always light. Every sports tile also has a row of four links under the date and venue: the sport's ESPN scoreboard, the sport's own site (NCAA, NFL, NBA, NHL or MLB), DraftKings and FanDuel, all generic current-games / league pages. They show icon + label on a wide tile and just the icon with an arrow on a phone or a narrow tile, like the other tiles' link icons. |
+| **Movies** | `Movies` | The Movies site's overall board for the last 3 months. A movie is ranked if it has a box office of $2M or more (or $1M or more with a Rotten Tomatoes or IMDb score), or both a Rotten Tomatoes score and an IMDb rating, and the tile date is the release date. Ranks come from the 3-month board, but only movies released in roughly the last month (through tomorrow) get a Live Stream tile. |
+| **Shows** | `Shows` | The Shows site's overall board for the last 3 months. A show is ranked if it has 1,000 or more IMDb votes, or both a Rotten Tomatoes score and an IMDb rating, and **the tile date is the last aired date** (the premiere date when there is none), so a new season of an older show shows up; the Shows site's own time frames still go by premiere date. Ranks come from the 3-month board by that same date, and only shows that aired in roughly the last month get a Live Stream tile, the 40 highest-ranked of them (`SHOWS_MAX` in `index.html`, so the stream is not filled with every show on air). The tile is the Shows site's card: IMDb and Votes chips (plus an RT chip once at least 10 shows have a Rotten Tomatoes score, as on the site), a Stream On row with no tickets link, and the dates block with Premiered, Status, Seasons and Episodes (together on one line) and Next episode (or Last aired). Stars are kept in `shows_favs`. |
+| **Music** | `Music` | The Music site's all-sources list. Each link button (Spotify, Apple, Video, Billboard) shows that service's favicon. The rank pill carries the Music site's movement arrow: ▲/▼ with the places moved against the chart a week ago, – for no change, NEW if the song was not on it then. It comes from `prev` and `trend_base` in the Music site's `all.json` (drawn by `mtr()` in `index.html`, styled by `.tr` in `css/music.css`), so it appears once Music has a week of history and never on a favorite rebuilt from a saved snapshot. |
+| **Software** | `Software` | Top GitHub (stars), Steam (most played), App Store (Apple ranking) and Console (games not on Steam, by IGDB popularity) lists. Console tiles also show the consoles, IGDB rating and vote count. The Open button on each tile shows that source's favicon, and a "Search Google Play" button with the Play favicon sits under it on App Store tiles only. |
+| **Books & Audio** | `BooksAudio` | Apple's Top Paid Books, Top Audiobooks and Top Podcasts charts, shown as Books, Audio Books and Podcasts tiles. Only the top 20 of each chart get a tile, and, like every other source, only if the item's date falls in the 30-day window. Each tile has link buttons in lines of two (Amazon and Google Books, then Apple Books and Goodreads, then Barnes & Noble on a line of its own for books; Audible and Amazon, then Apple Books and Spotify for audio books; Apple Podcasts and Spotify, then YouTube and Amazon Music for podcasts). |
+| **Stocks & Crypto** | `StocksCrypto` | The Stocks & Crypto site's overall board (its Both view, All tab): stocks and coins that are on at least 2 of its 4 rankings (Gainers, Losers, Most Active, Buzz), in that board's order. **The source has 20 tiles in all and the three index tiles are part of the 20: 3 indexes and the top 17 stocks and coins.** How many of the 17 are coins depends on how they rank against the stocks; `STK_COINS` (a constant above `stocks()` in `index.html`) limits the coins to a list, for example `['BTC-USD','ETH-USD']`. Stocks come from the site's `data/board.json` and coins from `data/crypto.json`, a separate file that the site refreshes on every run, around the clock. Losers appear on the tile with a red negative change; the Chg box shows the stock's or coin's Gainers or Losers rank. A **coin tile** has a CRYPTO badge next to the symbol, the coin's logo, a price with as many decimals as a small price needs, a change and a Volume (dollars traded) over the last 24 hours (the first box is labelled 24h), and links to its website (when known), CoinGecko, Yahoo Finance, TradingView and Reddit; coin ranks count stocks and coins together, like the site's Both view. The tile time is when the stock or coin started trending (the "35m ago" on the tile). The board has no time window of its own: the stocks are the latest stock snapshot, refreshed every 15 minutes from Sunday 9 PM to Friday 8 PM Eastern (overnight, pre-market, regular hours and after-hours), and the coins the latest crypto snapshot, refreshed every 15 minutes round the clock. Outside the regular session a tile has a second price line badged Pre, AH or ON (overnight). Like Trending Topics and Slickdeals, it also ignores the page's 30-day window, so the 20 always have tiles, even a stock or coin that has been on the board for more than 30 days. **Index tiles:** the S&P 500, Dow and Nasdaq (from the `indices` block of that same `board.json`) count towards the 20, with ranks 0.1, 0.2 and 0.3, so they are the first three Stocks & Crypto tiles in each Popular round. Their banner reads "Stocks & Crypto · Index", the pill says INDEX, and they show the level, change, open/high/low, a 52-week line, and a Pre / AH / ON line outside the regular session (implied by SPY, DIA and QQQ, worked out on the Stocks side). They stay out of the header line. |
+| **Futures** | `Futures` | The Futures site's `data/board.json` (Kalshi and Polymarket prediction markets; sports games are already left out of it): **20 tiles, 10 from Kalshi and 10 from Polymarket.** From each platform, the top 5 by all-time volume plus the top 5 by volume in the last 24 hours (when a future is on both lists, the next one down takes the second slot), so the tiles are a mix of the biggest and the busiest. The same future on both platforms is shown only once (the 2028 nominee and election questions, for example, are on both): titles are compared with a fuzzy match (words count as the same when they are equal, when one starts the other, or when they are spelled almost alike; years, months, amounts and model numbers must agree), and the better-ranked version stays while the next future takes the place of the other, so each platform still has 10. The code is `fuPick` and `fuSame` above `futures()` in `index.html`. A tile has a graph of the chance (%) of the first two bets over up to 30 days where the image would be, the 4 most likely bets with their chance in percent, volume for all time and for the last 24 hours (each with its rank on that platform, or 50+), the due date, the day the future opened (**Open:**) and a link to the market. The banner reads "Futures · Kalshi" or "Futures · Polymarket". **No dates here:** the source ignores the 30-day window, and its tiles are ordered by volume instead of by date. On **Popular** they follow all-time volume (Kalshi #1, Polymarket #1, Kalshi #2 and so on, within the 10 each platform has here), and on **Latest** 24-hour volume; the rank pill on the tile follows the sort. They stay out of the header line. A starred future only shows on the Favorites tab while it is one of the 20 (the Futures site shows it greyed out when it is not on its board); stars use the Futures site's `futures_favs` list. `FU_TOP` (above `futures()` in `index.html`) is the length of the Futures site's lists (50). |
+| **Trending Topics** | `TrendingTopics` | Social media: top 20. Reddit: top 25. Google: everything added in the past hour (up to 25) plus the top 20 overall, each by rank. Google and Reddit tiles show the site's favicon in a boxed button; Social Media tiles show a row of five favicon-only search links (Facebook, X, Threads, Bluesky, Mastodon) for the topic. Social Media tiles use the default `SocialMedia.png` picture, Google tiles use `Google.png` and Reddit tiles use `Reddit.png` when the topic has no image (or its image fails to load or is a tiny placeholder), same as the TrendingTopics site. |
+| **Slickdeals** | `SlickDealsTracker` | Every deal from the past 2 hours plus the top 20 overall by rating. Expired deals show an "Expired" badge, and the rating comes from `expired.xml` when it has one. The picture box is square from the start (the feed's thumbnails are all 300x300), so a tile does not change height when its picture arrives. Each tile ends with a centered, boxed "View deal" button with the Slickdeals favicon. |
+| **Single Man's Diet** | `SingleManDiet` | Today's and tomorrow's meals from the planner's saved weeks (every week that has dates; if two weeks cover the same day the higher-numbered week wins, and the unsaved current week is used only when no saved week has dates). Meals sit at 8am (breakfast), 10am (brunch), 12pm (lunch), 7pm (dinner) and 10pm (late dinner). On Popular, the meal closest to now comes first, then the rest go forward in time. Regen and Select sit under the photo; Select opens the planner to pick a replacement. Each tile's slider has three equally spaced stops: skip (a circle with a line through it), frozen and fast food. Frozen and fast food pick where Regen pulls the meal from. Skip greys the meal out under a SKIPPED banner, turns Regen and Select off, and takes its calories and cost off the day's and week's totals in the planner. The meal is not removed, so moving the slider back restores it. The skip is saved with the week, so the planner shows it too. The link row starts with a MyFitnessPal link that opens its food search for that meal on the meal's day and under breakfast, lunch or dinner (brunch counts as breakfast, late dinner as dinner), using the same food name as the Walmart and Instacart links, so the food logs there. The dates come from the planner's saved weeks, so changing a week's start date there moves its tiles here; if two saved weeks cover the same day, the one saved later is used. |
+
+The trending, deals, stocks and crypto, futures, and diet feeds ignore the date filter on purpose. They always show their own top lists so no one source takes over the page. Everything else uses a fixed window of the last 30 days (plus the next 12 hours). The old 1 hour / 1 day / 1 week / 1 month buttons were removed. **Tomorrow's items stay hidden until 6pm local time tonight**, then appear on the first load or Refresh after 6pm.
+
+### Tiles and the header
+
+- Every tile has a purple banner on top with the source name (and the sub category where there is one: Reddit / Google / Social Media for Trending Topics, GitHub / Steam / App Store / Console for Software, Books / Audio Books / Podcasts for Books & Audio, Stock / Crypto / Index for Stocks & Crypto, where Index is the S&P 500 / Dow / Nasdaq tiles, Kalshi / Polymarket for Futures). Tapping it opens that site in the in-page viewer. Sports banners go to that sport's own Sports Dashboard page (`index.html` for college football, `nfl.html`, `mlb.html`, `nba.html`, `nhl.html`, `ncaamb.html`).
+- The slanted header line scrolls the titles of what landed on the board in the last hour, separated by stars. If nothing landed in the last hour it falls back to the last day.
+- **Score and hearts.** An arcade score and three hearts sit under the name in the banner, in the same 8-bit font and without making the banner any taller; the phone, desktop-with-hamburger and desktop-with-expanded-menu layouts each have their own size. Only this page counts: a tile you look at (half a second on screen, once per tile per visit) is +75, a link you click in a tile is +250, a favorite you add is +750 (once per tile per visit), a menu item you click is +350, and each sports bet you make is +500: a new spread/moneyline pick, or a new over/under pick, on a game (once per bet per visit; switching sides or clearing a pick does not count). The GAME OVER notice shows the score of the game that just ended and the hi score (the best score ever, kept across games in the same `ts_game` entry), or a NEW HI SCORE line when that game set it; a click closes it. A visit ends after 30 minutes with nothing happening; when the next one starts, one heart goes away, and at zero hearts the score and the hearts start over with a short GAME OVER notice. The state is kept in this browser only (`ts_game` in `localStorage`; the numbers and the 30 minutes are in `GAME` in `index.html`), so no other repo needs a change and nothing is sent anywhere. Sites opened in the viewer score too, without changing those repos: scrolling to a card on any of them is +75 like a tile here (the shared `ts-embed.js` in the base repo reports the cards that stay on screen for half a second, once per card per visit, so only that one file needs updating), a favorite you add is +750, a sports bet you make on the Sports page is +500 (the same bet is not counted twice, here and there), and a diet week the planner generates is +1500 (once per week, a week being its set of dates). The favorites, picks and weeks are worked out by comparing what is in the shared storage (read through `TSB`, so on www.trendslope.com they arrive over the bridge) with what was there before: what already existed when the game started is not scored, and a bigger batch than a few at once, like a data transfer, is taken as the new baseline and not scored.
+- The Trendslope name in the banner is set in Press Start 2P, an 8-bit arcade font from Google Fonts: two-tone pixel letters, white on the top half and cyan on the bottom half, with a stacked pink shadow that deepens into purple for a 3D look, in capitals. The top half is a copy of the name (read from the `data-t` attribute) clipped to the top 45% of the line and laid over the colored one, and the bottom color is the `--logo-low` variable next to the `h1` rule. Its size comes from the screen width (smaller on phones so it clears the menu button, smaller again on wide desktops so the menu row stays clear of it).
+
+## How it works
+
+- **No backend.** On load the page fetches each site's JSON (and `deals.xml` / `expired.xml` for Slickdeals) straight from `raw.githubusercontent.com`. Requests carry a `?v=` parameter that changes every 15 minutes, so the browser and GitHub's cache can reuse them for a few minutes. **The page draws once and then holds still, so nothing jumps while you scroll.** It waits until every feed has arrived and draws the whole stream in one go (there is no early partial draw that gets re-sorted when a slow feed finishes). A feed that has not answered after 45 seconds is dropped, so one dead request cannot hold the page up (`FETCH_MS` in `index.html`); its tiles come back on the next load or Refresh. After that first draw the page's clock is frozen as well (`now` is set once), so the "35m ago" labels, the 4-hour mix and the 6pm rule do not change, and Load more adds tiles underneath without touching the ones already there. The page changes only when you press Refresh (or reload), switch the tab, sort or a source chip, or make a pick, favorite or diet edit. The blue **Refresh** button on the controls line scrolls to the top and reloads the page with a one-time `?v=` token (kept in `sessionStorage` as `ts_bust`), so every feed is fetched again instead of coming from the cache. The arcade score does keep a check every 10 seconds on the saved favorites, picks and diet weeks, but that only updates the score in the header. Tomorrow's games appear on the first load or Refresh after 6pm. To load faster, the six Sports Dashboard boards download at the same time and the live scores file is downloaded once for all six sports.
+- **The data repos do the work.** Each of those repos has its own scheduled job (usually GitHub Actions) that refreshes its JSON. Trendslope only reads it, so a tile is only as fresh as its repo's last run.
+- **Two domains.** Trendslope lives at `www.trendslope.com`; the sites it shows live at `marcitech.is-a.dev/<repo>`, so inside Trendslope they are cross-origin frames. Three small pieces make that work (details under [Cross-domain pieces](#cross-domain-pieces)): a storage bridge for favorites, `ts-embed.js` loaded by each site so the banner can follow its scroll, and a one-time data transfer from the old address.
+- **Menu and in-page viewer.** The menu (or `#/<site>` in the URL) opens a site in a full-screen frame under the Trendslope banner. While a site is open the address follows the page it is showing, so a refresh or a copied link opens that same page: tapping a sport's banner gives `#/sports/nhl.html`, and switching to NBA inside the Sports site changes it to `#/sports/nba.html`. The address is rewritten in place (`history.replaceState`), so it adds no Back steps and does not reload the frame, and nothing stored (cookies, favorites, picks) depends on it. It needs the site's `ts-embed.js` to be the version that reports its page (see Cross-domain pieces); with an older one the address stays at the page the site was opened on. The **Main page** button returns to the grid. A site that loads `ts-embed.js` runs behind the banner and the banner scrolls up and away as you scroll the site (the sliver under the banner's slanted edge takes the site's own color, in light and dark). A site without it opens in a frame that starts below a fixed banner. The **Top** button works in the viewer too: the site reports how far it has scrolled, the button shows after about a screen, and tapping it asks the site to scroll back up (on the Sports pages it sits just above their own Key button).
+- **Per-site look.** Each source's tiles are styled by its own file in `css/`, copied from that site so tiles match.
+
+## Favorites and saved settings
+
+- **Favorites tab.** It shows anything you starred here or on the other sites, today's diet meals, and any sports game you made a pick on. Items you starred on another site that are no longer in today's data are rebuilt from the snapshot that site saved.
+- **Loading.** Changing the tab, sort or a source chip, and the first load, show a plain "Loading…" right away and then draw the tiles a moment later, so the page never sits frozen on the old view.
+- Stars are stored per site in the browser (`movies_favs`, `shows_favs`, `music_favs`, `stocks_favs`, `futures_favs` and so on), using the same storage as each site, so a favorite saved here shows up there and the other way round. On `www.trendslope.com` that storage is reached through the bridge (below).
+- Sports picks are kept in `localStorage` under `fb_pick_pick_<sport>_<id>` (each entry carries an expiry, so picks still lapse every Aug 1). Older `pick_<sport>_<id>` cookies are still read, and removed as picks change. Cookies can't be written from a frame on another site, which is why picks moved to storage.
+- A starred stock or coin only shows on the Favorites tab while it is one of the 20 Stocks & Crypto tiles (the Stocks & Crypto site shows it greyed out when it is not on its board). Coins are saved in the same `stocks_favs` list as stocks, as `BTC-USD`, `ETH-USD` and so on.
+- Single Man's Diet meals come from the weekly plan saved by the planner in the same browser. If no plan with dates has been saved, no diet tiles show.
+- Your last tab, sort and hidden sources are kept in cookies (`ts_tab`, `ts_sort2`, `ts_win`, `ts_hide`) for a year. These belong to whichever address you are on, so they are separate on the old and new address until you transfer them.
+- A generic cookie notice shows at the bottom of the page until **Accept** is tapped, which is remembered for a year in the `ts_cookie_ok` cookie. It is a notice only: nothing waits for it.
+- Safari clears script-written storage after about 7 days without a visit to the site. Browsers other than Safari keep it until you clear it.
+
+## Transfer to another browser
+
+There are no accounts, so your things live only in the browser you used. The yellow **Transfer** button opens a pop-up with a link, `www.trendslope.com/#add=...`, that holds your favorites, sports picks and Single Man's Diet data (saved weeks, current week and planner settings), compressed. Tap **Copy link**, then paste it into the address bar of the other browser.
+
+- Opening the link **adds** to what that browser already has and **replaces** matching items. Nothing else is removed. Diet weeks match by their dates, a game's spread/moneyline and over/under picks are merged separately, and the current week and planner settings are replaced.
+- The score, hearts and page settings (tab, sort, hidden sources) are not included.
+- The link is a copy of your data at the moment it is made. The data sits after the `#`, which browsers do not send to the server, but anyone who has the link can load it, so keep it to yourself.
+- With several saved diet weeks the link gets very long, so copy it with the button rather than by hand.
+
+The code is in `transfer.js`.
+
+## Mobile
+
+- On screens 700px wide or less, the banner becomes a slim slanted bar with a small menu button, and the controls and fonts are smaller.
+- The page runs under Safari's bars (`viewport-fit=cover`), with padding to keep content clear of the notch and home indicator. Safari decides how its own bar looks, and it stays white on some versions.
+- On touch phones, each site opens in the frame at its own mobile scale. A viewport tag inside a frame is ignored, so Trendslope sets the scale itself: Movies, Shows, Music and Software 0.8, Stocks & Crypto, Futures and Trending Topics 0.75, Books & Audio 0.62, Slickdeals 0.6, Sports 0.85, Single Man's Diet 1.0. Desktop and tablet are not scaled.
+
+## Cross-domain pieces
+
+- **Storage bridge** (`bridge.html`, in the **root of the `marcitech.is-a.dev` base repo**, not in this repo). On `www.trendslope.com`, `transfer.js` loads it in a hidden frame and reads and writes the favorites keys through `postMessage`. The bridge only answers `www.trendslope.com` and `trendslope.com`, and only for an allowlist of keys (the favorites, the diet planner's saved weeks, and anything starting `fb_`, which includes sports picks and theme). `bridge.html` keeps its own copy of that list, so `shows_favs` and `futures_favs` have to be in it too (they are also in `KEYS` in `transfer.js`); without a key there, that site's favorites stay local to www.trendslope.com and the sites' own pages never see them. Its address is the `BRIDGE` constant at the top of `transfer.js`; if the file moves, change it there. Keep the bridge on `marcitech.is-a.dev`, because that is where the sites' storage lives.
+- **`ts-embed.js`** (also in the base repo's root). Each site loads it with `<script src="/ts-embed.js"></script>` (Sports does it once from `site-key.js`, which every Sports page already loads). Inside Trendslope it says hello (with the page's path, so Trendslope can keep its address on that page), pads the top of the page by the banner's height (a flat strip in the site's own color for Sports), reports how far the page has scrolled so the banner can follow, scrolls the page back to the top when the Top button is tapped, and reports the cards you scroll to so the arcade score can count them (+75 each). Outside Trendslope it does nothing.
+- **Top and Key buttons.** The Top button sits in the bottom-right corner on every page, on the main page and over every site's frame. Sports' own Key button is inside its frame in that same corner, so the Key rides above Top, all the time (even while Top is faded out, so it never jumps when Top appears). `sendLift()` in `index.html` measures where that is (Top's offset plus its height plus a small gap, in the frame's own pixels because phone frames are scaled) and posts it to the frame as `{tsEmbed:1, type:'lift', px, right}` whenever the frame loads, says hello, or the window resizes; Sports' `site-key.js` applies it. `ts-embed.js` isn't involved, so nothing changes in the base repo. Update Sports (`site-key.js`) first or together with Trendslope: until it is live, an old Key shares the corner with Top.
+- **`transfer.js`** (this repo). It is the storage layer (`TSB`) used by `index.html`, the Transfer button and the move from the old address.
+
+Add `?tsdebug=1` to the address to see a small readout of what the frame is sending (`hello`, or a warning if `ts-embed.js` isn't loaded).
+
+## Moving from the old address
+
+On `marcitech.is-a.dev/Trendslope` (the old site) `transfer.js` shows a banner saying the site will be removed on **1/1/2027**, plus a popup with a **Transfer my data** button. The button gathers your favorites, diet weeks, sports picks, `fb_` settings and the `ts_*` cookies, compresses them into the address, and sends you to `www.trendslope.com/#migrate=...`. The new page merges them with anything already there (what is already on the new site wins), clears the address, and reloads once. Nothing is removed from the old site. This is separate from the [Transfer button](#transfer-to-another-browser): here, what is already on the new site wins. From 1/1/2027 (`AUTO_FROM` in `transfer.js`) the old site transfers and redirects without asking. Keep `bridge.html` up for as long as the new site is live.
+
+## Files
 
 ```
-index.html                       the page (reads the three JSON files)
-trend_common.py                  shared code: ranking, history, images, Gemini
-social_media_trends.py           -> social_media_trends.json
-google_trends.py                 -> google_trends.json
-reddit_trends.py                 -> reddit_trends.json
-requirements.txt                 pip install -r requirements.txt
-social_media_trends.json         starter (empty) files so the page loads before the first run
-google_trends.json
-reddit_trends.json
-.github/workflows/
-    social-media-trends.yml      one workflow per feed
-    google-trends.yml
-    reddit-trends.yml
-apps-script/trigger.gs           the Google Apps Script that starts the workflows
-SocialMedia.png                  default picture for a Social Media tile with no image
-Google.png                       default picture for a Google tile with no image
-Reddit.png                       default picture for a Reddit tile with no image
+index.html      the whole app (markup, logic, banner, menu, viewer)
+transfer.js     storage layer for the cross-domain bridge, the Transfer button's link, the old-to-new data transfer and the old site's notice
+css/            per-source tile styles: books, deals, diet, fonts, futures, movies, music, shows, software, sports, stocks, trends
+diet-shared.js  copy of the Single Man's Diet planner code, used to build the meal tiles
+picks-store.js  copy of the Sports Dashboard picks and scores code
+runner.gif      banner image
+gameover.gif    picture for the GAME OVER notice
+favicon.gif     favicon
+ts-embed.js     copy of the script that goes in the base repo's root (see Cross-domain pieces)
+CNAME           the custom domain
+SocialMedia.png default picture for Social Media tiles that have no image (copy of the one in the TrendingTopics repo)
+Google.png      default picture for Google tiles that have no image (copy of the one in the TrendingTopics repo)
+Reddit.png      default picture for Reddit tiles that have no image (copy of the one in the TrendingTopics repo)
 ```
 
-The workflows have **no schedule**. They run when the Apps Script sends a `repository_dispatch`
-event (or when you press **Run workflow** in the Actions tab).
+`diet-shared.js` and `picks-store.js` are copies of files from the other repos. If those change, update the copies here. `picks-store.js` here and in the Sports Dashboard repo must both be the version that keeps picks in `localStorage`.
 
----
+## Configuration
 
-## How a run works
+Settings are constants near the top of the script in `index.html`:
 
-1. **Get the list**
-   - Social media: one Apify call for the US top 20 (paid/promoted trends are dropped).
-   - Google: the public RSS feed. Reddit: the public r/popular RSS feed, or, when the feed fails, an Apify Reddit actor (2nd tier at most every 4 hours, 3rd tier at most every 8 hours, only if the 2nd just failed).
-   - **No adult posts from the Apify Reddit actors.** The 3rd tier (`harshmaur/reddit-scraper-pro`) is
-     called with its own safe-search switch on (`includeNSFW: false`). The 2nd tier
-     (`thirdwatch/reddit-scraper`) has no such input, so its only adult-related option
-     (`includeAdultSearchSupplement`) is pinned off and every post it marks NSFW is dropped. The same
-     drop applies to the 3rd tier's rows.
-2. **Description**
-   - Google: Google's own news snippet, or the top news headline. Reddit: the post's own text.
-   - Social media has no description of its own, so the script reads the last 24 hours of news
-     headlines (Google News RSS) for each topic and Gemini writes the reason from them.
-   - **Gemini is only used when a topic has no description, and a run makes at most ONE Gemini call
-     per script.** That single call returns the missing descriptions (each with a yes/no `has_info`, see
-     below) and the best image search words for new topics (see "Images"). If nothing needs either, there is no call at all. The only
-     time a second request is sent is when a model fails (rate limit / retired model / unusable reply)
-     and the script falls back along `gemini-3.5-flash-lite` -> `gemini-3.1-flash-lite` ->
-     `gemini-2.5-flash-lite`. A description from the last run is re-used instead of asking again; a topic with no information has none
-     to re-use, so it is asked again (see below). If
-     Gemini fails, the old description is kept; Google/Reddit fall back to a plain line such as
-     "Popular post in r/pics."
-3. **History** - the script reads the previous JSON file to work out when the topic was first added
-   (`first_seen` = `started_trending`), the previous rank and how far the rank moved.
-4. **Image** - one picture per *new* topic (see "Images" below).
-5. **Write** - the JSON file is saved and committed. If a source can't be read, the old file is
-   left untouched, so the page keeps showing the last good list.
+- `U` and `BRANCH`: the GitHub user and branch the data is read from (`mzaiger`, `main`).
+- `SITE`: the repo name for each source (for example `deals: 'SlickDealsTracker'`).
+- `SITEBASE`: where the full sites are served from (`https://marcitech.is-a.dev/`). Set `window.TS_BASE` before the script to override it.
+- `COLORS` and `NAMES`: each source's chip color and label.
+- `SITESCALE`: the mobile scale used when a site opens in the frame.
+- `SPAGE`: which Sports Dashboard page each sport's tile banner links to.
+- `topFor`: how many of a football day's matchups make the Live Stream (6 or more games gives 3, 3 to 5 gives 2, fewer than 3 gives 1). The week's overall top 3 are always added on top of that (`wkTop` in `sports()`).
 
-### Topics that are left out
-Some topics are mostly noise, so they are **left out of the results altogether**: they are not
-listed, and nothing more is looked up for them.
+The Stocks & Crypto repo was renamed from `Stocks` to `StocksCrypto`; `SITE.stocks` holds the new name, so the data is read from `raw.githubusercontent.com/mzaiger/StocksCrypto/main/data/` and the site opens from `marcitech.is-a.dev/StocksCrypto/`. Stock tiles are drawn by `stkTile()` and coin tiles by `coinTile()` (the twin of `coinCardHtml()` on the site) in `index.html`, and both are styled by `css/stocks.css`, which is the site's own stylesheet (`:root` became `:host`; the site's `.kind` badge rule for coin tiles was added to the copy). If a tile changes on the site, copy its `<style>` block over `css/stocks.css` the same way and update `stkTile()` or `coinTile()`. The Pre / AH / ON badge names live in `STK_EXT`, the twin of `EXT` on the Stocks site (an unknown session falls back to AH). The index tiles (S&P 500, Dow, Nasdaq) are drawn by `idxTile()`, the twin of `indexCardHtml()` on the Stocks site, from whatever the `indices` block of the Stocks `board.json` holds, so a new index added in `INDEX_DEFS` there shows up here without an edit.
 
-- a topic that starts with **`me_irl` / `meirl`** (also `me irl`),
-- a topic with a **letter that is not in the Latin alphabet** (Chinese, Japanese, Korean, Arabic,
-  Cyrillic, Thai and so on), or with no English letter or digit at all (emoji only). Accented Latin
-  letters, like the é in Mbappé, still count as English,
-- a **hashtag** (starts with `#`) that has **neither a description nor any news about it** (hashtags
-  are usually garbage). A hashtag that has one of them stays, like any other topic. A description is
-  the topic's own text or one saved by the last run (not a generic line such as "Trending on Google
-  Search right now."); news is the headlines the script found (social media) or the news in Google's
-  feed. A Reddit post always counts as having its own content, so a Reddit title that starts with `#` stays.
+To add a source: add it to `SITE`, `COLORS` and `NAMES`, write a loader that calls `add([...])` with items shaped like the others, add a tile renderer, and put its styles in `css/`.
 
-The first two are decided from the topic text alone, so each script drops them as soon as it has its
-list, before any lookups. Hashtags are judged once the news lookup has run (social media) or the feed
-has been read (Google). `finalize()` repeats both checks as a last line of defence. Google also applies
-them to the topics it kept from earlier runs, so ones already in a JSON file disappear on the next
-run. The lists can end up a little shorter than 20 (social media) or 25 (Reddit). The rules live in
-`trend_common.py` (`is_junk_topic()` and `drop_bare_hashtags()`); edit them there.
+## Run locally
 
-### Google: a rolling list
-Google retired its old "daily trends" feed. The only feed left is the RSS feed whose title is
-**Daily Search Trends**, and it only ever contains the **10 newest** trending searches (all started
-within roughly the same 20 minutes). So `google_trends.py` keeps a rolling list: a topic stays in
-`google_trends.json` for **48 hours after it was added** (`GOOGLE_KEEP_HOURS`), even once it leaves the
-feed, keeping the biggest search volume it reached; older topics are **truncated**. The **page shows
-the whole 48-hour list, ranked by search volume (oldest first on ties)**. The more often
-the script runs, the fuller the list.
-
----
-
-## JSON format (all three files)
-
-```json
-{
-  "source": "google",
-  "label": "Google",
-  "updated": "2026-10-04T15:07:51Z",
-  "region": "US",
-  "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "rank_basis": "search_volume",
-  "keep_hours": 48,
-  "count": 14,
-  "items": [
-    {
-      "id": "titans-vs-ravens",
-      "rank": 1,
-      "previous_rank": 2,
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "titans vs ravens",
-      "description": "50 Words or Less: Ravens Must Focus on Winning No Matter Who's Missing (Baltimore Ravens)",
-      "description_source": "feed",
-      "url": "https://www.google.com/search?q=titans+vs+ravens",
-      "image_url": "https://...",
-      "image_source": "duckduckgo_thumb",
-      "started_trending": "2026-10-04T16:20:00Z",
-      "first_seen": "2026-10-04T16:20:00Z",
-      "published": "2026-10-04T16:00:00Z",
-      "last_seen": "2026-10-04T17:20:00Z",
-      "hours_trending": 1,
-      "volume": "10K+ searches",
-      "volume_value": 10000,
-      "volume_unit": "searches",
-      "extra": {"news_source": "Baltimore Ravens"}
-    }
-  ]
-}
-```
-
-- `rank_basis` is `platform_rank` (social media), `search_volume` (Google) or `time_trending` (Reddit).
-- `rank_4h_ago` comes from `rank_history` (one entry per run, last ~6 hours). `rank_change` = rank 4 hours ago minus new rank, so **positive = moved up**, negative = moved down,
-  `0` = no change, `null` = it wasn't in the last list. `is_new` is true for a topic that wasn't in
-  the previous list (on the very first run nothing is marked new).
-- **Two different dates** are stored:
-  - `started_trending` (same as `first_seen`) = when the topic was **added to the JSON** (the first run
-    that saw it). **Hours trending, the 1/2/6/12/24-hour filters and the "Newest" sort all use this.**
-  - `published` = the source's own date: the Reddit post's creation time, or Google's start time. It is
-    only used for the "time ago" text on the tile. Social media has no such date (`null`), so its
-    "time ago" is the added date.
-- A topic that drops off the list and later comes back starts over as a new topic. On the very first
-  run everything is "just added", so hours trending starts at 0 for every topic.
-- `hours_trending` is whole hours since `started_trending`, measured at the run (the page recalculates it live).
-- `volume_unit` is `hours` (social media, Reddit: `volume_value` = whole hours trending, shown as
-  `12hr trend`, or `<1hr trend`) or `searches` (Google: `volume_value` = Google's approximate search count).
-- `last_seen` is the last run in which the topic was in the feed.
-- `description_source` is `feed`, `gemini`, `template`, `no_info`, or whatever it was when carried over.
-  `no_info` means Gemini answered `has_info: no` for the topic: the material doesn't tell what it is. The
-  description is blank (the page shows "No summary yet.").
-- `url` is where clicking the topic goes: a Google search (Google) or the post (Reddit). Social media
-  topics have no whole-tile link (their tile has per-network search icons), so their `url` is empty.
-- `image_source` is `duckduckgo_thumb` (DuckDuckGo's own preview image, hosted by the search engine), or `feed` when DuckDuckGo had no good match and the feed's own picture was used.
-
----
-
-## The page
-
-- **Tabs**: Social Media / Google / Reddit (the number is how many topics are in that file).
-- **Time filter**: 1 Hour / 2 Hours / 6 Hours / 12 Hours / 24 Hours / All - keeps topics that were
-  **added** that recently (`started_trending`), not by the article's created date.
-- **Sort**: *Ranking* (lowest number first, so #1 is on top) or *Newest* (most recently added, i.e. the
-  date it started trending). Google shows only the top 20 by search volume, whichever sort is used.
-- **Tiles** show: picture, rank pill, topic, the **whole description**, then one line with the time
-  (`3h 10m ago`, the article's created date) and the volume (`12hr trend` or `10K+ searches`), and a
-  second line with the source and the link. **Rows** is the compact table version. No decimals anywhere.
-- **Rank pill**: `#3` plus an arrow: green `▲ 2` moved up 2, red `▼ 1` moved down 1, `–` unchanged,
-  `NEW` just appeared.
-- **Stars**: tick the star on a tile and it is copied into the **Favorites** box at the top. Favorites
-  are stored in your browser (localStorage), work across all three tabs, and are kept as "saved" even
-  after the topic drops out of the feed. **Clear** removes them all.
-- The page remembers your tab, filter, sort and layout, re-reads the JSON files every 5 minutes, and
-  has a **Refresh** button. The viewport is set to a 0.8 initial scale.
-
----
-
-## One-time setup
-
-### 1. Put the files in the repo
-Copy everything into the root of `mzaiger/TrendingTopics`. The workflows must be in a folder named
-exactly **`.github/workflows`** (check the spelling: GitHub ignores any other folder name).
-Delete the old files: the previous workflow file (`trends.yml`), `scrape_trends.py`, and `trends.json`.
-
-### 2. Repository secrets
-Settings -> Secrets and variables -> Actions -> **New repository secret**:
-
-| Secret | Used by |
-|---|---|
-| `APIFY_TOKEN` | social media trends, and the Reddit fallback (Apify Console -> Settings -> API & Integrations) |
-| `GEMINI_KEY` | all three (same name as your SportsDashboard secret) |
-
-### 3. Let workflows commit
-Settings -> Actions -> General -> **Workflow permissions** -> *Read and write permissions* -> Save.
-(The workflows also ask for `contents: write` themselves, but an organization or repo setting can
-override that.)
-
-### 4. GitHub Pages
-Settings -> Pages -> *Deploy from a branch* -> `main` / `(root)`.
-
-### 5. A token for the Apps Script
-This is what lets Google Apps Script start the workflows.
-
-- **Fine-grained token** (recommended): GitHub -> Settings -> Developer settings -> Personal access
-  tokens -> Fine-grained -> repository access: *Only select repositories* -> `mzaiger/TrendingTopics`
-  -> Repository permissions -> **Contents: Read and write**. (If GitHub answers 403 or 404 later, this
-  permission is the first thing to check.)
-- **Classic token**: tick the `repo` scope. A classic token with `repo` works for every repo you own, so
-  your existing Slickdeals token may already be enough.
-
-In Apps Script: Project Settings (gear) -> **Script properties** -> add `GITHUB_TOKEN` = the token.
-
-### 6. The Apps Script trigger
-1. Paste `apps-script/trigger.gs` into your Apps Script project (it replaces your function).
-2. Run `triggerTrendingTopicsWorkflow` once by hand (approve the permission prompt). The log should say
-   *Dispatched ... successfully*, and runs appear in the repo's **Actions** tab.
-3. Triggers (clock icon) -> **Add Trigger** -> `triggerTrendingTopicsWorkflow` -> *Time-driven* ->
-   *Minutes timer* -> **Every 30 minutes**. Delete the old "every hour" trigger so it doesn't run twice.
-   Nothing runs on a schedule unless you add this.
-4. *Optional, recommended for Google:* add a second trigger for `triggerFeedsOnly` every 15 or 30
-   minutes. It starts only the Google and Reddit workflows (no Apify cost), and Google's feed only
-   holds its 10 newest trends, so polling it more often gives a fuller day's list.
-
-### How the trigger works
-The script POSTs to `https://api.github.com/repos/mzaiger/TrendingTopics/dispatches` with an
-`event_type`:
-
-| `event_type` | Starts |
-|---|---|
-| `trigger-trending-pull` (or the old `trigger-expiration-pull`) | all three workflows |
-| `trigger-feeds-pull` | Google + Reddit only |
-| `trigger-social-pull` | social media only |
-
-The workflow files have to be on the default branch (`main`) for GitHub to see the event. A successful
-call returns HTTP 204 with no body. The trigger fires every 30 minutes: in the first half of the hour
-it sends `trigger-trending-pull` (all three), in the second half `trigger-social-pull` (social media
-only), so Google and Reddit refresh hourly. The social media workflow then decides for itself whether
-a run is due; see **How often social media runs** below.
-
-### How often social media runs
-`schedule.py` slows social media down when Reddit or Twitter fall back to a dearer Apify actor, so the
-month stays under Apify's free $5. A tick that is not due exits at once: no Apify call, no cost, no
-commit. Clicking "Run workflow" by hand always runs. Run `python schedule.py` to print this table
-(prices and the $0.30 safety margin are at the top of that file):
-
-| Twitter actor | Reddit source | Social media runs | Twitter | Reddit | Month total |
-|---|---|---|---|---|---|
-| cheap (primary) | RSS (free) | every 30 min | $1.44 | $0.00 | **$1.44** |
-| cheap (primary) | Apify 2nd tier (every 4 h) | every 30 min | $1.44 | $2.25 | **$3.69** |
-| cheap (primary) | Apify 3rd tier (every 8 h) | every 1 h | $0.72 | $3.82 | **$4.54** |
-| dearer (fallback) | RSS (free) | every 2 h | $2.74 | $0.00 | **$2.74** |
-| dearer (fallback) | Apify 2nd tier | every 4 h | $1.37 | $2.25 | **$3.62** |
-| dearer (fallback) | Apify 3rd tier | every 8 h | $0.68 | $3.82 | **$4.51** |
-
-The state is read from the JSON files (`actor_used` in `social_media_trends.json`, `data_source` in
-`reddit_trends.json`), so the speed adjusts by itself, and returns to 30 minutes when the cheap options
-recover. Each run of the cheap Twitter actor costs about $0.001, a fallback run about $0.0076. Set
-`SOCIAL_FORCE_INTERVAL_MINUTES` to override the interval. Every social media run also makes one Gemini
-call and some page fetches, so at 30 minutes that is 48 runs a day; if the repo is private, check
-GitHub's free Actions minutes (public repos are unlimited).
-
----
-
-## Cost and limits
-
-- **Apify (social media only):** the default actor, `lurkapi/x-twitter-trends-scraper`, charges
-  **$0.05 per 1,000 trends** and has no start fee: 20 trends is about $0.001 a run, so **24 runs a day
-  is roughly $0.72 a month**, far inside the free $5. It is a new actor with few users, so the script
-  falls back to `automation-lab/twitter-trends-scraper` (Free plan: $0.00023 per trend + $0.003 per run,
-  about $0.0076 a run) if the primary fails or returns nothing; you pay for the fallback only on those
-  runs. If you set `APIFY_ACTOR` to the automation-lab actor permanently, `schedule.py` runs social media
-  every 2 hours or slower (it treats that actor as the dearer "fallback"). Prices change, so check the actor's
-  page. Each run has a hard cap (`APIFY_MAX_CHARGE_USD`, default $0.02). When the free credit runs out
-  Apify refuses runs until next month and the page keeps showing the last list.
-- **Reddit:** the RSS feed is free, but **Reddit ends RSS support on 13 Nov 2026**. When the feed fails
-  (or after that date) the same top 25 come from Apify, in this order:
-  1. **2nd tier, `dami_studio/reddit-scraper`**, $0.50 per 1,000 posts, **at most once every 4 hours**:
-     6 runs x 25 posts x 30 days = 4,500 posts, about **$2.25 a month**. Its keyless mode reads Reddit's
-     public feed, so it may stop working on 13 Nov.
-  2. **3rd tier, `harshmaur/reddit-scraper-pro`** ("No RSS"), $0.005 start + $0.0015 per post (about
-     $0.0425 a run), **at most once every 8 hours, and only when the 2nd tier has just failed**: 3 runs x
-     30 days = about **$3.83 a month** if it ran all month.
-  Only one tier supplies the data each time, so the Apify total is never both added together. With the
-  social media actor (about $0.72): RSS working about **$0.72**; RSS gone and the 2nd tier working about
-  **$3.00**; RSS and the 2nd tier gone, 3rd tier carrying everything about **$4.55**, still inside the free
-  $5. When the timers say a tier is not due, the Reddit JSON is left as it is. The times each tier last
-  ran are stored in `reddit_trends.json` so a failing actor is not retried every hour.
-- **Gemini:** at most **one call per script per run** (so up to three per trigger, one per feed). It
-  carries the missing descriptions and the image search words together, and is skipped when nothing is
-  new.
-- **GitHub Actions:** short jobs, free for public repos. Running `triggerFeedsOnly` every 15 minutes is
-  about 200 short runs a day across two workflows; on a *private* repo that can use up the free minutes.
-
----
-
-## Images (DuckDuckGo, with Bing as a strict-mode fallback)
-
-Each new topic gets one picture, in three steps. **A topic is only searched when it has a real
-description** (its own text, Gemini's, or one saved by the last run; a generic line such as
-"Trending on Google Search right now." doesn't count). A search for a topic with nothing written about
-it only finds random pictures, so those tiles get no search: they use the feed's own picture if there is
-one, otherwise the feed's default picture (`SocialMedia.png` on Social Media tiles, `Google.png` on
-Google tiles, `Reddit.png` on Reddit tiles). Pictures saved earlier are kept; nothing new is pulled for them.
-Gemini is also told to leave the image query empty when a topic has nothing specific to photograph (a
-vague word such as "Dozens"); that topic keeps its description but gets no search either, and the log
-says `skipped (nothing specific to photograph)`.
-
-**"No information" topics.** For every description it writes, Gemini also answers `has_info` yes or no in
-the same call (no extra call). When the material doesn't tell it what a topic is, it answers `no` and leaves
-the description empty. Whatever generic note it writes anyway (such as "The material does not make the
-description clear.") is thrown away. Every such topic is treated the same way, whichever tab it is on:
-
-- its description is **blank**, so the page shows "No summary yet.", saved with
-  `description_source: "no_info"`; no generic template line ("Popular post in r/...", "Trending on Google
-  Search right now.") is filled in either,
-- no picture is searched, and a search picture saved earlier is dropped (the feed's own picture, if the
-  feed gave one, is still used),
-- it is **asked about again on the next run**. A topic marked `no_info` last run keeps the mark (still blank)
-  while Gemini has nothing to say, and Google / Reddit never re-use an old description for it,
-- a **hashtag** Gemini has no information on is **left out of the results** altogether, even if it had news.
-
-Old descriptions saved before this existed that say "the material does not make ... clear" are recognised
-the same way: they are blanked, lose their search picture, and (for hashtags) are dropped.
-
-**Safe search is always on, at its strictest level, and there is no setting to loosen it.** Four layers:
-
-1. **DuckDuckGo** is asked with its strict flag (`p=1`).
-2. **Bing, only if DuckDuckGo fails** (an empty answer is not a failure), is forced into strict mode with
-   `&adlt=strict`, the switch Microsoft documents for content filters; it overrides any other setting.
-   The `ddgs` library's own Bing engine never sends it, so the project uses a small subclass that does.
-   Turn the fallback off with `IMAGE_BING_FALLBACK=off`.
-3. **Every candidate from either engine is screened.** Bing serves thumbnails of content it suspects is
-   explicit from `*.explicit.bing.net` hosts, so that host name rejects a candidate on its own. Adult words
-   (`porn`, `nude`, `explicit`, `xxx` ...) in the candidate's image URL, page URL, title or site name reject it
-   too (`adult_match()` in `trend_common.py`). This is a keyword guess: nothing in a search result says
-   "adult" directly, so it can miss things and occasionally skips a harmless picture. The log names what
-   matched (`left out 1 result(s) that look adult (matched: nude in title)`) so false alarms are easy to
-   spot and the word lists easy to tune.
-4. **A topic that itself looks adult is never searched.**
-
-Why Bing is a fallback and not the main engine: the `ddgs` library's DuckDuckGo engine sends a
-`Connection: keep-alive` header, which HTTP/2 forbids, so every request failed with `user error: malformed
-headers` (and the library quietly used Bing instead, without any safe-search setting). The project's copy of
-that engine leaves the header out. If a connection error does happen it is retried with a fresh client.
-
-Pictures are saved in the JSON and **re-used on every later run**, so only new topics are searched. To
-be gentle on DuckDuckGo (same approach as `AddImageUrl.py`): one session, random delays, exponential
-backoff, a cache, at most 20 searches per script per run, and a stop after 3 failures in a row. The
-search is unofficial and the engines may rate-limit GitHub's servers; the run still finishes and the next
-run tries again. Pictures are linked from their original sites, so an occasional one may fail to load;
-the page then shows the feed's default picture (`SocialMedia.png` / `Google.png` / `Reddit.png`).
-
----
-
-## Settings you can change (environment variables)
-
-| Variable | Script | Default | Meaning |
-|---|---|---|---|
-| `APIFY_TOKEN` | social media | - | required |
-| `GEMINI_KEY` | all | - | required for social media; optional for the others |
-| `APIFY_TRENDS` | social media | 20 | trends requested per run (you pay per trend) |
-| `APIFY_LOCATION` | social media | united-states / US | location code (`united-states` for lurkapi, `US` for automation-lab) |
-| `APIFY_ACTOR` | social media | `lurkapi~x-twitter-trends-scraper` | primary actor id |
-| `APIFY_FALLBACK_ACTOR` | social media | `automation-lab~twitter-trends-scraper` | used only if the primary fails |
-| `APIFY_MAX_CHARGE_USD` | social media | 0.02 | spending cap per run |
-| `GOOGLE_TRENDS_GEO` | Google | US | country code |
-| `GOOGLE_KEEP_HOURS` | Google | 48 | hours a topic is kept after it was added; older ones are truncated |
-| `REDDIT_APIFY_ACTOR` | Reddit | `thirdwatch~reddit-scraper` | 2nd-tier Apify actor, used when the RSS feed fails |
-| `REDDIT_APIFY_EVERY_HOURS` | Reddit | 4 | minimum hours between Apify runs |
-| `REDDIT_APIFY_MAX_CHARGE_USD` | Reddit | 0.05 | spending cap per 2nd-tier run |
-| `REDDIT_APIFY3_ACTOR` | Reddit | `harshmaur~reddit-scraper-pro` | 3rd-tier actor, used only when the 2nd tier fails |
-| `REDDIT_APIFY3_EVERY_HOURS` | Reddit | 8 | minimum hours between 3rd-tier runs |
-| `REDDIT_APIFY3_MAX_CHARGE_USD` | Reddit | 0.08 | spending cap per 3rd-tier run |
-| `REDDIT_FEED` | Reddit | r/popular RSS | RSS feed URL (tried first, every run) |
-| `REDDIT_TOP_N` | Reddit | 25 | posts kept |
-| `REDDIT_USER_AGENT` | Reddit | descriptive default | Reddit wants a real user agent |
-| `OUT_FILE` | all | the file names above | output path |
-| `SKIP_IMAGES` | all | - | set to `1` to skip DuckDuckGo |
-| `IMAGE_QUERY_GEMINI` | all | 1 | `0` = don't ask Gemini for image search words (keyword fallback only) |
-| `IMAGE_CANDIDATES` | all | 12 | pictures DuckDuckGo returns to choose from |
-| `IMAGE_MAX_LOOKUPS` | all | 20 | picture searches per run |
-| `IMAGE_BING_FALLBACK` | all | on | `off` = never use Bing when DuckDuckGo fails (strict mode is forced on Bing either way) |
-| `IMAGE_MIN_DELAY` / `IMAGE_MAX_DELAY` | all | 2.0 / 5.0 | seconds between searches |
-| `DDG_PROXY` | all | - | e.g. `socks5://127.0.0.1:9150` |
-
----
-
-## Run it on your own computer
+Any static server works:
 
 ```bash
-pip install -r requirements.txt
-export GEMINI_KEY=...            # Windows PowerShell:  $env:GEMINI_KEY="..."
-export APIFY_TOKEN=...           # social media only
-python google_trends.py
-python reddit_trends.py
-python social_media_trends.py
-python -m http.server 8000       # then open http://localhost:8000
+python3 -m http.server 8000
+# open http://localhost:8000
 ```
-(Opening `index.html` straight from disk won't work: browsers block `fetch` on `file://` pages.)
 
----
+The data still comes from GitHub, so the grid works locally. On `localhost` the bridge is off and favorites use local storage, so they won't match the sites' real data, and the frames are cross-origin so sites open below a fixed banner.
 
-## Troubleshooting
+## Deploy
 
-| Problem | What to check |
-|---|---|
-| Actions tab shows no workflows | The folder must be `.github/workflows` and the files must be on `main`. |
-| Apps Script log says 401 / 403 / 404 | Token wrong or expired, or it lacks **Contents: Read and write** on this repo. 404 also appears when the token can't see the repo. |
-| Dispatch works (204) but nothing runs | The workflow files aren't on the default branch, or Actions are disabled for the repo. |
-| `push failed` in a workflow log | Workflows finishing together can collide; each retries 5 times with a rebase. Re-run the failed one. |
-| Reddit tab empty, log says 403 / 429 | Reddit blocks cloud IPs on the RSS feed at times, and ends RSS on 13 Nov 2026. The Apify fallback (needs `APIFY_TOKEN`) then takes over every 4 hours; or run `reddit_trends.py` from your own computer. |
-| Reddit log says "left as they are until the next slot" | The RSS feed is down and the Apify fallbacks are not due yet (4 h / 8 h gaps) or returned nothing; that is the cost limit working. |
-| Social media log says "Used the fallback actor" | The primary Apify actor failed or returned nothing; the fallback ran (about $0.0076). Check the primary actor's page if it keeps happening. |
-| Social media log says Apify 402 | The free credit is used up for the month. |
-| Log says `DuckDuckGo image search error: no response (HTTP 403)` | DuckDuckGo answered with that HTTP status (403 / 429 / 202 mean it is blocking or rate limiting the runner's IP). The run retries, then asks Bing in strict mode, so pictures still arrive; it usually clears by itself. Send the code if it keeps happening. |
-| Images missing or wrong | The topic has no description yet (no search is made), the search engines are rate limiting (see Images), every candidate was screened out as adult-looking, or none matched the topic. Re-running later usually fills gaps; a better Gemini query is the main lever. |
-| Google tab has few topics | The feed only has 10 at a time; the 48-hour list fills up as runs accumulate. Add the 15/30-minute `triggerFeedsOnly` trigger. |
-| Stars disappeared | Favorites live in one browser; a different browser or a cleared cache starts empty. |
-| Every topic says `<1hr trend` after the first run | Hours trending count from when a topic was added to the JSON, so they all start at zero together. |
+Push to `main` and turn on GitHub Pages for the repo (Settings, then Pages, then deploy from the `main` branch root). There is nothing to build.
 
----
+**Custom domain.** In Settings, then Pages, the custom domain is `www.trendslope.com`, with Enforce HTTPS on. At the registrar (Spaceship) the apex has four A records (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and `www` is a CNAME to `mzaiger.github.io`. GitHub redirects `trendslope.com` to `www`. The repo can be renamed without affecting the site, since nothing uses the repo name.
+
+## Credits
+
+Tile data, images and styles come from the repos listed above. Each of them lists its own upstream sources, such as TMDb and OMDb for movies.
