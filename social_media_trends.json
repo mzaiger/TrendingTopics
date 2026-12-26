@@ -1,15 +1,159 @@
 {
   "source": "social_media",
   "label": "Social Media",
-  "updated": "2026-12-26T03:25:51Z",
+  "updated": "2026-12-26T04:25:31Z",
   "region": "United States",
   "source_url": "Apify actor ()",
   "rank_basis": "platform_rank",
-  "count": 18,
+  "count": 19,
   "items": [
     {
-      "id": "josh-allen",
+      "id": "rams",
       "rank": 1,
+      "previous_rank": 4,
+      "rank_4h_ago": 4,
+      "rank_history": [
+        {
+          "t": "2026-12-26T02:23:38Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-26T03:23:41Z",
+          "r": 3
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 1
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "Rams",
+      "description": "The Los Angeles Rams are trending as they face the Seattle Seahawks in a Week 16 matchup on Christmas night.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts2.mm.bing.net/th?id=OIF.o/UFqFEXvF4VUqHqJmnoJA&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-26T02:23:38Z",
+      "first_seen": "2026-12-26T02:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "stafford",
+      "rank": 2,
+      "previous_rank": 8,
+      "rank_4h_ago": 8,
+      "rank_history": [
+        {
+          "t": "2026-12-26T02:23:38Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-26T03:23:41Z",
+          "r": 8
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 2
+        }
+      ],
+      "rank_change": 6,
+      "is_new": false,
+      "topic": "Stafford",
+      "description": "Matthew Stafford is trending following his performance for the Rams against the Seahawks, which included moving into second place in franchise passing yards and throwing interceptions.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIP.vMIVTdXp4_illXonQ0TYPgHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-26T02:23:38Z",
+      "first_seen": "2026-12-26T02:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "seahawks",
+      "rank": 3,
+      "previous_rank": 6,
+      "rank_4h_ago": 6,
+      "rank_history": [
+        {
+          "t": "2026-12-26T02:23:38Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-26T03:23:41Z",
+          "r": 6
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 3
+        }
+      ],
+      "rank_change": 3,
+      "is_new": false,
+      "topic": "Seahawks",
+      "description": "The Seattle Seahawks are trending due to their Christmas night game against the Los Angeles Rams, including roster updates and game action.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th?id=OIF.kfjul8mEV40Q/UbNnDmbwA&r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-26T02:23:38Z",
+      "first_seen": "2026-12-26T02:23:38Z",
+      "published": null,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 1,
+      "volume": "1hr trend",
+      "volume_value": 1,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "mcduffie",
+      "rank": 4,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 4
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "McDuffie",
+      "description": "Trent McDuffie is trending due to his matchup against the Seahawks and star receiver JSN during the Christmas game.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://ts1.mm.bing.net/th?id=OIF.koIxMYZd514NnJqJL0BQVQ&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-26T04:23:36Z",
+      "first_seen": "2026-12-26T04:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "josh-allen",
+      "rank": 5,
       "previous_rank": 1,
       "rank_4h_ago": 1,
       "rank_history": [
@@ -24,12 +168,16 @@
         {
           "t": "2026-12-26T03:23:41Z",
           "r": 1
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 5
         }
       ],
-      "rank_change": 0,
+      "rank_change": -4,
       "is_new": false,
       "topic": "Josh Allen",
-      "description": "Josh Allen and the Bills captured social media attention after his late heroics and a 46-yard touchdown secured a thrilling Christmas win over the Broncos, boosting Buffalo's control of the AFC's top seed.",
+      "description": "Josh Allen is trending after leading the Bills to a thrilling Christmas comeback win over the Broncos with key plays and a touchdown pass to DJ Moore.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts4.mm.bing.net/th?id=OIF.SqLGQ5fv5BKltKrHwS/53Q&pid=15.1",
@@ -38,7 +186,7 @@
       "started_trending": "2026-12-26T01:23:38Z",
       "first_seen": "2026-12-26T01:23:38Z",
       "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
+      "last_seen": "2026-12-26T04:23:36Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -47,7 +195,7 @@
     },
     {
       "id": "bills",
-      "rank": 2,
+      "rank": 6,
       "previous_rank": 3,
       "rank_4h_ago": 3,
       "rank_history": [
@@ -62,12 +210,16 @@
         {
           "t": "2026-12-26T03:23:41Z",
           "r": 2
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 6
         }
       ],
-      "rank_change": 1,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Bills",
-      "description": "The Bills are trending after a thrilling 24-20 Christmas win over the Broncos, which secured a clear path to the No. 1 seed and home-field advantage in the AFC.",
+      "description": "The Buffalo Bills are trending after securing a thrilling 24-20 comeback win over the Broncos on Christmas to close in on the AFC's top seed.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts1.mm.bing.net/th?id=OIF.Fn3cPZiSQ8HENwZcvHSeqw&pid=15.1",
@@ -76,7 +228,7 @@
       "started_trending": "2026-12-26T01:23:38Z",
       "first_seen": "2026-12-26T01:23:38Z",
       "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
+      "last_seen": "2026-12-26T04:23:36Z",
       "hours_trending": 2,
       "volume": "2hr trend",
       "volume_value": 2,
@@ -84,42 +236,8 @@
       "extra": {}
     },
     {
-      "id": "rams",
-      "rank": 3,
-      "previous_rank": 4,
-      "rank_4h_ago": 4,
-      "rank_history": [
-        {
-          "t": "2026-12-26T02:23:38Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-26T03:23:41Z",
-          "r": 3
-        }
-      ],
-      "rank_change": 1,
-      "is_new": false,
-      "topic": "Rams",
-      "description": "The Rams are trending around their Week 16 Christmas night matchup against the Seahawks, alongside discussions about Matthew Stafford's franchise passing milestones and coach Sean McVay's future.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts2.mm.bing.net/th?id=OIF.o/UFqFEXvF4VUqHqJmnoJA&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-26T02:23:38Z",
-      "first_seen": "2026-12-26T02:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "broncos",
-      "rank": 4,
+      "rank": 7,
       "previous_rank": 4,
       "rank_4h_ago": 4,
       "rank_history": [
@@ -142,12 +260,16 @@
         {
           "t": "2026-12-26T03:23:41Z",
           "r": 4
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 7
         }
       ],
-      "rank_change": 0,
+      "rank_change": -3,
       "is_new": false,
       "topic": "Broncos",
-      "description": "The Broncos are trending following a heartbreaking 24-20 Christmas loss to the Bills, which snapped their 18-game one-score win streak despite a strong performance from Bo Nix.",
+      "description": "The Denver Broncos are trending following a heartbreaking 24-20 loss to the Buffalo Bills on Christmas Day.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse2.mm.bing.net/th/id/OIF.752Z1IkP2kb4CbKvG4Vlww?r=0&pid=Api",
@@ -156,28 +278,32 @@
       "started_trending": "2026-12-25T23:23:56Z",
       "first_seen": "2026-12-25T23:23:56Z",
       "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 4,
+      "volume": "4hr trend",
+      "volume_value": 4,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "dj-moore",
-      "rank": 5,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "rank": 8,
+      "previous_rank": 5,
+      "rank_4h_ago": 5,
       "rank_history": [
         {
           "t": "2026-12-26T03:23:41Z",
           "r": 5
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 8
         }
       ],
-      "rank_change": null,
-      "is_new": true,
+      "rank_change": -3,
+      "is_new": false,
       "topic": "DJ Moore",
-      "description": "DJ Moore is trending after catching a 46-yard touchdown pass from Josh Allen during the Bills' Christmas win over the Broncos, though he also suffered an apparent knee injury.",
+      "description": "DJ Moore is trending after returning from an injury scare to catch the game-winning touchdown in the Bills' Christmas win over the Broncos.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://ts3.mm.bing.net/th?id=OIF.f4GQSYOEvbspyL8MbskHjw&pid=15.1",
@@ -186,7 +312,7 @@
       "started_trending": "2026-12-26T03:23:41Z",
       "first_seen": "2026-12-26T03:23:41Z",
       "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
+      "last_seen": "2026-12-26T04:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -194,42 +320,68 @@
       "extra": {}
     },
     {
-      "id": "seahawks",
-      "rank": 6,
-      "previous_rank": 6,
-      "rank_4h_ago": 6,
+      "id": "darnold",
+      "rank": 9,
+      "previous_rank": null,
+      "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-26T02:23:38Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-26T03:23:41Z",
-          "r": 6
+          "t": "2026-12-26T04:23:36Z",
+          "r": 9
         }
       ],
-      "rank_change": 0,
-      "is_new": false,
-      "topic": "Seahawks",
-      "description": "The Seahawks are trending ahead of their Christmas night game against the Rams, with updates on their inactive players and the elevation of running back Joe Mixon from the practice squad.",
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Darnold",
+      "description": "Sam Darnold is trending after throwing a 29-yard touchdown pass to JSN to help give the Seahawks a lead over the Rams.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://tse1.mm.bing.net/th?id=OIF.kfjul8mEV40Q/UbNnDmbwA&r=0&pid=Api",
+      "image_url": "https://tse4.mm.bing.net/th?id=OIF.Jag/8/lZuFQ5qMYpy3J/GA&r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-26T02:23:38Z",
-      "first_seen": "2026-12-26T02:23:38Z",
+      "started_trending": "2026-12-26T04:23:36Z",
+      "first_seen": "2026-12-26T04:23:36Z",
       "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "larvssea",
+      "rank": 10,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 10
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "#LARvsSEA",
+      "description": "Social media users are discussing the Rams and Seahawks matchup after a crushing Christmas Day loss for Los Angeles.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse3.mm.bing.net/th/id/OIF.RInNKylDtlktNlGXoGl5uQ?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-26T04:23:36Z",
+      "first_seen": "2026-12-26T04:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
       "volume_unit": "hours",
       "extra": {}
     },
     {
       "id": "smackdown",
-      "rank": 7,
+      "rank": 11,
       "previous_rank": 13,
       "rank_4h_ago": 13,
       "rank_history": [
@@ -240,12 +392,16 @@
         {
           "t": "2026-12-26T03:23:41Z",
           "r": 7
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 11
         }
       ],
-      "rank_change": 6,
+      "rank_change": 2,
       "is_new": false,
       "topic": "#SmackDown",
-      "description": "Fans are discussing the special Christmas episode of WWE SmackDown featuring Cody Rhodes and festive holiday wrestling matches.",
+      "description": "WWE SmackDown is trending following its special Christmas Day episode featuring a Street Fight between Danhausen and Ricky Saints.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse4.mm.bing.net/th/id/OIP.36p8ixrbOGo_smV5kh0dEgHaEK?r=0&pid=Api",
@@ -254,7 +410,7 @@
       "started_trending": "2026-12-26T02:23:38Z",
       "first_seen": "2026-12-26T02:23:38Z",
       "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
+      "last_seen": "2026-12-26T04:23:36Z",
       "hours_trending": 1,
       "volume": "1hr trend",
       "volume_value": 1,
@@ -262,105 +418,33 @@
       "extra": {}
     },
     {
-      "id": "stafford",
-      "rank": 8,
-      "previous_rank": 8,
-      "rank_4h_ago": 8,
+      "id": "fleury",
+      "rank": 12,
+      "previous_rank": 18,
+      "rank_4h_ago": 18,
       "rank_history": [
         {
-          "t": "2026-12-26T02:23:38Z",
-          "r": 8
+          "t": "2026-12-26T03:23:41Z",
+          "r": 18
         },
         {
-          "t": "2026-12-26T03:23:41Z",
-          "r": 8
+          "t": "2026-12-26T04:23:36Z",
+          "r": 12
         }
       ],
-      "rank_change": 0,
+      "rank_change": 6,
       "is_new": false,
-      "topic": "Stafford",
-      "description": "Matthew Stafford is trending after moving into second place in Rams franchise history for passing yards, throwing an interception against Ty Okada, and sharing holiday family messages online.",
-      "description_source": "gemini",
+      "topic": "Fleury",
+      "description": "",
+      "description_source": "no_info",
       "url": "",
-      "image_url": "https://tse3.mm.bing.net/th/id/OIP.vMIVTdXp4_illXonQ0TYPgHaE8?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-26T02:23:38Z",
-      "first_seen": "2026-12-26T02:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "bo-nix",
-      "rank": 9,
-      "previous_rank": 17,
-      "rank_4h_ago": 17,
-      "rank_history": [
-        {
-          "t": "2026-12-26T00:23:42Z",
-          "r": 17
-        },
-        {
-          "t": "2026-12-26T01:23:38Z",
-          "r": 4
-        },
-        {
-          "t": "2026-12-26T02:23:38Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-26T03:23:41Z",
-          "r": 9
-        }
-      ],
-      "rank_change": 8,
-      "is_new": false,
-      "topic": "Bo Nix",
-      "description": "Bo Nix is trending after throwing his 20th touchdown pass of the season and topping 300 yards in the Broncos' narrow Christmas Day loss to the Bills.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th/id/OIF.Optb0xgvX303wSilWS94dA?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-26T00:23:42Z",
-      "first_seen": "2026-12-26T00:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "denver",
-      "rank": 10,
-      "previous_rank": null,
-      "rank_4h_ago": null,
-      "rank_history": [
-        {
-          "t": "2026-12-26T03:23:41Z",
-          "r": 10
-        }
-      ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Denver",
-      "description": "Denver is trending as social media reacts to the Broncos' heartbreaking 24-20 Christmas Day loss to the Buffalo Bills in a crucial AFC showdown.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.GDzy1bGDq66KwMvSSCKjrw&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
+      "image_url": "",
+      "image_source": "",
+      "image_verified": false,
       "started_trending": "2026-12-26T03:23:41Z",
       "first_seen": "2026-12-26T03:23:41Z",
       "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
+      "last_seen": "2026-12-26T04:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -368,222 +452,8 @@
       "extra": {}
     },
     {
-      "id": "donte",
-      "rank": 11,
-      "previous_rank": 10,
-      "rank_4h_ago": 10,
-      "rank_history": [
-        {
-          "t": "2026-12-26T02:23:38Z",
-          "r": 10
-        },
-        {
-          "t": "2026-12-26T03:23:41Z",
-          "r": 11
-        }
-      ],
-      "rank_change": -1,
-      "is_new": false,
-      "topic": "Donte",
-      "description": "Donte DiVincenzo is trending after making his Christmas Day return for the Timberwolves, playing in his first game eight months after tearing his Achilles tendon.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse2.mm.bing.net/th?id=OIF.gHQdBA3z9ocLIbe/uHb45g&r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-26T02:23:38Z",
-      "first_seen": "2026-12-26T02:23:38Z",
-      "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 1,
-      "volume": "1hr trend",
-      "volume_value": 1,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "pat-bryant",
-      "rank": 12,
-      "previous_rank": 7,
-      "rank_4h_ago": 7,
-      "rank_history": [
-        {
-          "t": "2026-12-26T00:23:42Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-26T01:23:38Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-26T02:23:38Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-26T03:23:41Z",
-          "r": 12
-        }
-      ],
-      "rank_change": -5,
-      "is_new": false,
-      "topic": "Pat Bryant",
-      "description": "Pat Bryant is trending after a late fumble marred his strong performance and cost the Broncos a crucial victory in their 24-20 loss to the Bills.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse4.mm.bing.net/th/id/OIP.Rd-oLkGMK5ItjONuKzlisQHaEK?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-26T00:23:42Z",
-      "first_seen": "2026-12-26T00:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "packers",
-      "rank": 13,
-      "previous_rank": 2,
-      "rank_4h_ago": 2,
-      "rank_history": [
-        {
-          "t": "2026-12-25T22:23:38Z",
-          "r": 2
-        },
-        {
-          "t": "2026-12-25T23:23:56Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-26T00:23:42Z",
-          "r": 1
-        },
-        {
-          "t": "2026-12-26T01:23:38Z",
-          "r": 7
-        },
-        {
-          "t": "2026-12-26T02:23:38Z",
-          "r": 11
-        },
-        {
-          "t": "2026-12-26T03:23:41Z",
-          "r": 13
-        }
-      ],
-      "rank_change": -11,
-      "is_new": false,
-      "topic": "Packers",
-      "description": "The Packers are trending following a Christmas Day loss to the Bears, drawing criticism online for continuing mistakes, penalties, and undisciplined play.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts3.mm.bing.net/th?id=OIF.nFYhtVpKaMLciALSXFDV/w&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-25T19:23:36Z",
-      "first_seen": "2026-12-25T19:23:36Z",
-      "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 8,
-      "volume": "8hr trend",
-      "volume_value": 8,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "lakers",
-      "rank": 14,
-      "previous_rank": 5,
-      "rank_4h_ago": 5,
-      "rank_history": [
-        {
-          "t": "2026-12-26T00:23:42Z",
-          "r": 5
-        },
-        {
-          "t": "2026-12-26T01:23:38Z",
-          "r": 6
-        },
-        {
-          "t": "2026-12-26T02:23:38Z",
-          "r": 9
-        },
-        {
-          "t": "2026-12-26T03:23:41Z",
-          "r": 14
-        }
-      ],
-      "rank_change": -9,
-      "is_new": false,
-      "topic": "Lakers",
-      "description": "The Lakers are trending after being routed 126-104 by the Philadelphia 76ers on Christmas Day, despite LeBron James shining in his return to Los Angeles.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://ts4.mm.bing.net/th?id=OIF.XZMTFHAhJ/VTCdSVUT6Wng&pid=15.1",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-26T00:23:42Z",
-      "first_seen": "2026-12-26T00:23:42Z",
-      "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
-      "id": "sean-payton",
-      "rank": 15,
-      "previous_rank": 20,
-      "rank_4h_ago": 20,
-      "rank_history": [
-        {
-          "t": "2026-12-25T23:23:56Z",
-          "r": 20
-        },
-        {
-          "t": "2026-12-26T00:23:42Z",
-          "r": 15
-        },
-        {
-          "t": "2026-12-26T01:23:38Z",
-          "r": 8
-        },
-        {
-          "t": "2026-12-26T02:23:38Z",
-          "r": 12
-        },
-        {
-          "t": "2026-12-26T03:23:41Z",
-          "r": 15
-        }
-      ],
-      "rank_change": 5,
-      "is_new": false,
-      "topic": "Sean Payton",
-      "description": "Sean Payton is trending after expressing frustration over the Broncos' inability to run out the clock in their narrow Christmas Day defeat to the Buffalo Bills.",
-      "description_source": "gemini",
-      "url": "",
-      "image_url": "https://tse1.mm.bing.net/th/id/OIP.jUHQNGPzbTRn2upEzHTAKwEsDH?r=0&pid=Api",
-      "image_source": "duckduckgo_thumb",
-      "image_verified": true,
-      "started_trending": "2026-12-25T23:23:56Z",
-      "first_seen": "2026-12-25T23:23:56Z",
-      "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 3,
-      "volume": "3hr trend",
-      "volume_value": 3,
-      "volume_unit": "hours",
-      "extra": {}
-    },
-    {
       "id": "harry-potter",
-      "rank": 16,
+      "rank": 13,
       "previous_rank": 20,
       "rank_4h_ago": 20,
       "rank_history": [
@@ -602,12 +472,16 @@
         {
           "t": "2026-12-26T03:23:41Z",
           "r": 16
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 13
         }
       ],
-      "rank_change": 4,
+      "rank_change": 7,
       "is_new": false,
       "topic": "Harry Potter",
-      "description": "The Harry Potter television series is trending online as critics review the premiere and J.K. Rowling shares positive feedback from her family regarding HBO's new adaptation.",
+      "description": "Harry Potter is trending on social media as TV critics and fans discuss HBO's new series and comments from J.K. Rowling.",
       "description_source": "gemini",
       "url": "",
       "image_url": "https://tse3.mm.bing.net/th/id/OIP.1CNcu6WJqF1GKy5YnnbxUQHaE8?r=0&pid=Api",
@@ -616,37 +490,127 @@
       "started_trending": "2026-12-26T00:23:42Z",
       "first_seen": "2026-12-26T00:23:42Z",
       "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
-      "hours_trending": 2,
-      "volume": "2hr trend",
-      "volume_value": 2,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     },
     {
-      "id": "rudy-gobert",
+      "id": "shai",
+      "rank": 14,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 14
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Shai",
+      "description": "Shai Gilgeous-Alexander is trending after debuting his new Nike signature shoe, the Shai 002, during a Christmas Day game while continuing his strong play for the Thunder.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse4.mm.bing.net/th/id/OIP.7IJcyLNdE18xzCZ5d0CeLAHaE8?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-26T04:23:36Z",
+      "first_seen": "2026-12-26T04:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "jaxon-smith",
+      "rank": 15,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 15
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Jaxon Smith",
+      "description": "Jaxon Smith-Njigba is trending after scoring a crucial touchdown and making stellar catches for the Seahawks in their game against the Rams.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.DzRvgrkZqqJHy4ueOdQrlA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-26T04:23:36Z",
+      "first_seen": "2026-12-26T04:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "ty-simpson",
+      "rank": 16,
+      "previous_rank": null,
+      "rank_4h_ago": null,
+      "rank_history": [
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 16
+        }
+      ],
+      "rank_change": null,
+      "is_new": true,
+      "topic": "Ty Simpson",
+      "description": "Ty Simpson is trending after once again being listed as the Rams' emergency quarterback for their Week 16 game against the Seahawks.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse1.mm.bing.net/th/id/OIF.75mYokJqnbu7gsKcIpm6dg?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-26T04:23:36Z",
+      "first_seen": "2026-12-26T04:23:36Z",
+      "published": null,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 0,
+      "volume": "<1hr trend",
+      "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "rudy",
       "rank": 17,
       "previous_rank": null,
       "rank_4h_ago": null,
       "rank_history": [
         {
-          "t": "2026-12-26T03:23:41Z",
+          "t": "2026-12-26T04:23:36Z",
           "r": 17
         }
       ],
       "rank_change": null,
       "is_new": true,
-      "topic": "Rudy Gobert",
-      "description": "Rudy Gobert is trending following social media highlights of his rim defense against Shai Gilgeous-Alexander and his partnership with LaMelo Ball for the Timberwolves.",
+      "topic": "Rudy",
+      "description": "Rudy Gobert is trending on social media as highlights circulate of him connecting with Trey Lyles for a jam during a Timberwolves game.",
       "description_source": "gemini",
       "url": "",
-      "image_url": "https://ts1.mm.bing.net/th?id=OIP.PpIDLCq9Zu2V3spgdOMv-wHaEH&pid=15.1",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIP.L1y_hFR2cyOFyHWLu50ExAHaEK?r=0&pid=Api",
       "image_source": "duckduckgo_thumb",
       "image_verified": true,
-      "started_trending": "2026-12-26T03:23:41Z",
-      "first_seen": "2026-12-26T03:23:41Z",
+      "started_trending": "2026-12-26T04:23:36Z",
+      "first_seen": "2026-12-26T04:23:36Z",
       "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
+      "last_seen": "2026-12-26T04:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
@@ -654,32 +618,82 @@
       "extra": {}
     },
     {
-      "id": "fleury",
+      "id": "denver",
       "rank": 18,
-      "previous_rank": null,
-      "rank_4h_ago": null,
+      "previous_rank": 10,
+      "rank_4h_ago": 10,
       "rank_history": [
         {
           "t": "2026-12-26T03:23:41Z",
+          "r": 10
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
           "r": 18
         }
       ],
-      "rank_change": null,
-      "is_new": true,
-      "topic": "Fleury",
-      "description": "",
-      "description_source": "no_info",
+      "rank_change": -8,
+      "is_new": false,
+      "topic": "Denver",
+      "description": "Denver is trending as fans react to the Broncos' narrow 24-20 loss to the Buffalo Bills in a crucial Christmas Day AFC showdown.",
+      "description_source": "gemini",
       "url": "",
-      "image_url": "",
-      "image_source": "",
-      "image_verified": false,
+      "image_url": "https://ts4.mm.bing.net/th?id=OIF.GDzy1bGDq66KwMvSSCKjrw&pid=15.1",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
       "started_trending": "2026-12-26T03:23:41Z",
       "first_seen": "2026-12-26T03:23:41Z",
       "published": null,
-      "last_seen": "2026-12-26T03:23:41Z",
+      "last_seen": "2026-12-26T04:23:36Z",
       "hours_trending": 0,
       "volume": "<1hr trend",
       "volume_value": 0,
+      "volume_unit": "hours",
+      "extra": {}
+    },
+    {
+      "id": "bo-nix",
+      "rank": 19,
+      "previous_rank": 17,
+      "rank_4h_ago": 17,
+      "rank_history": [
+        {
+          "t": "2026-12-26T00:23:42Z",
+          "r": 17
+        },
+        {
+          "t": "2026-12-26T01:23:38Z",
+          "r": 4
+        },
+        {
+          "t": "2026-12-26T02:23:38Z",
+          "r": 5
+        },
+        {
+          "t": "2026-12-26T03:23:41Z",
+          "r": 9
+        },
+        {
+          "t": "2026-12-26T04:23:36Z",
+          "r": 19
+        }
+      ],
+      "rank_change": -2,
+      "is_new": false,
+      "topic": "Bo Nix",
+      "description": "Bo Nix is trending after his late comeback attempt fell short in the Broncos' heartbreaking Christmas Day loss to the Buffalo Bills.",
+      "description_source": "gemini",
+      "url": "",
+      "image_url": "https://tse2.mm.bing.net/th/id/OIF.Optb0xgvX303wSilWS94dA?r=0&pid=Api",
+      "image_source": "duckduckgo_thumb",
+      "image_verified": true,
+      "started_trending": "2026-12-26T00:23:42Z",
+      "first_seen": "2026-12-26T00:23:42Z",
+      "published": null,
+      "last_seen": "2026-12-26T04:23:36Z",
+      "hours_trending": 3,
+      "volume": "3hr trend",
+      "volume_value": 3,
       "volume_unit": "hours",
       "extra": {}
     }
