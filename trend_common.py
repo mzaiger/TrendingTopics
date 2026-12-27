@@ -208,6 +208,45 @@ def save_json(path: str | Path, data: dict) -> None:
     tmp.replace(path)
 
 
+# --------------------------------------------------------------------------- Apify limits
+
+APIFY_RESET_DAY = 4     # day of the month Apify's free credit comes back
+
+
+def apify_reset_date(down_since: datetime) -> str:
+    """The first APIFY_RESET_DAY on or after the day the outage began, as YYYY-MM-DD."""
+    year, month = down_since.year, down_since.month
+    if down_since.day > APIFY_RESET_DAY:
+        year, month = (year + 1, 1) if month == 12 else (year, month + 1)
+    return f"{year}-{month:02d}-{APIFY_RESET_DAY:02d}"
+
+
+def apify_limit_hit(err: Exception) -> bool:
+    """True when Apify turned a run down because of a limit: the month's free credit is used up
+    (403 "Monthly usage hard limit exceeded", or 402) or too many requests (429). Anything else
+    (bad token, broken actor, network) is False, so it is still reported as before."""
+    resp = getattr(err, "response", None)
+    if resp is None:
+        return False
+    if resp.status_code in (402, 429):
+        return True
+    body = (resp.text or "").lower()
+    return resp.status_code == 403 and ("usage hard limit" in body or "platform-feature-disabled" in body)
+
+
+def save_api_down(path: str | Path, previous: dict, extra: Optional[dict] = None) -> str:
+    """Keep the last good list and mark it "api_down_since" (the time of that last good update) and
+    "api_resets" (the date the credit comes back). The pages show a notice while the marks are there;
+    the next good run writes a fresh document without them."""
+    doc = {**(previous or {}), **(extra or {})}
+    doc.setdefault("items", [])
+    doc["api_down_since"] = doc.get("api_down_since") or doc.get("updated") or iso(utcnow())
+    doc["api_resets"] = apify_reset_date(parse_time(doc["api_down_since"]) or utcnow())
+    if doc != previous:
+        save_json(path, doc)
+    return doc["api_down_since"]
+
+
 def unique_ids(raw_items: list[dict]) -> None:
     seen: dict[str, int] = {}
     for it in raw_items:

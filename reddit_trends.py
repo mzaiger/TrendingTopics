@@ -4,10 +4,13 @@ Reddit popular posts (public RSS feed, Apify fallback) -> reddit_trends.json
 
   * Source: the public r/popular RSS feed, every run (free). Reddit ends RSS support on 13 Nov 2026.
     When the feed fails or comes back empty, the same top 25 come from an Apify Reddit actor instead:
-      2nd tier  thirdwatch/reddit-scraper, at most once every 6 hours (REDDIT_APIFY_EVERY_HOURS);
+      2nd tier  thirdwatch/reddit-scraper, at most once every 8 hours (REDDIT_APIFY_EVERY_HOURS),
+                17 posts (REDDIT_APIFY_POSTS) because every post is billed;
       3rd tier  harshmaur/reddit-scraper-pro ("No RSS"), at most once every 8 hours
                 (REDDIT_APIFY3_EVERY_HOURS), tried only when the 2nd tier has just failed.
     In between, the JSON is left as it is. When each tier last ran is kept in the JSON.
+    If Apify turns a run down over a limit (free credit used up, or rate limit), the run does not
+    fail: the last posts stay and "api_down_since" is added, which the pages show as a notice.
   * Topic = the post title. Description = the post's own text when it has any. Titles that start
     with "me_irl" / "meirl", and titles not written in English letters, are left out.
   * Adult posts are kept out of the Apify results: the 3rd-tier actor runs with its own NSFW switch
@@ -24,8 +27,9 @@ Reddit popular posts (public RSS feed, Apify fallback) -> reddit_trends.json
 
 Env vars:
   APIFY_TOKEN        needed only for the Apify fallback (same secret as social media)
-  REDDIT_APIFY_ACTOR optional, fallback actor id (default thirdwatch~reddit-scraper, about $1 per 1,000 posts)
-  REDDIT_APIFY_EVERY_HOURS  optional, minimum hours between Apify runs (default 6)
+  REDDIT_APIFY_ACTOR optional, fallback actor id (default thirdwatch~reddit-scraper, $2.50 per 1,000 posts on the Free plan)
+  REDDIT_APIFY_EVERY_HOURS  optional, minimum hours between Apify runs (default 8)
+  REDDIT_APIFY_POSTS optional, posts to ask the 2nd tier for (default 17)
   REDDIT_APIFY_MAX_CHARGE_USD  optional, spending cap per 2nd-tier run (default 0.05)
   REDDIT_APIFY3_ACTOR / REDDIT_APIFY3_EVERY_HOURS / REDDIT_APIFY3_MAX_CHARGE_USD  optional, 3rd tier
   (defaults harshmaur~reddit-scraper-pro / 8 / 0.08)
@@ -62,12 +66,14 @@ OUT_FILE = os.environ.get("OUT_FILE", "reddit_trends.json")
 APIFY_TOKEN = os.environ.get("APIFY_TOKEN")
 # Fallback tiers, tried in order when the RSS feed fails. Each tier has its own minimum gap between runs
 # (so the credit lasts) and a hard spending cap per run.
-#   2nd: thirdwatch, $1.00 per 1,000 posts, at most every 6 hours. It reads Reddit's
-#        anonymous OAuth API, so it does not depend on RSS. Not every run returns all 25 (19 in testing).
-#   3rd: harshmaur "No RSS" actor (advertised as RSS-free), about $0.0425 a run (start $0.005 + 25 x
+#   2nd: thirdwatch, $2.50 per 1,000 posts on Apify's Free plan, at most every 8 hours. 17 posts x 3 runs
+#        a day is about $0.13 a day; with social media (about $0.02) a 31-day month is about $4.70.
+#        It reads Reddit's anonymous OAuth API, so it does not depend on RSS.
+#   3rd: harshmaur "No RSS" actor (advertised as RSS-free), about $0.0475 a run (start $0.01 + 25 x
 #        $0.0015), at most every 8 hours, and only when the 2nd tier has just failed.
 APIFY_REDDIT_ACTOR = os.environ.get("REDDIT_APIFY_ACTOR", "thirdwatch~reddit-scraper")
-APIFY_EVERY_HOURS = float(os.environ.get("REDDIT_APIFY_EVERY_HOURS", "6"))
+APIFY_EVERY_HOURS = float(os.environ.get("REDDIT_APIFY_EVERY_HOURS", "8"))
+APIFY_POSTS = int(os.environ.get("REDDIT_APIFY_POSTS", "17"))
 APIFY_REDDIT_MAX_CHARGE = os.environ.get("REDDIT_APIFY_MAX_CHARGE_USD", "0.05")
 APIFY3_ACTOR = os.environ.get("REDDIT_APIFY3_ACTOR", "harshmaur~reddit-scraper-pro")
 APIFY3_EVERY_HOURS = float(os.environ.get("REDDIT_APIFY3_EVERY_HOURS", "8"))
@@ -192,12 +198,12 @@ def _run_actor(actor: str, body: dict, max_charge: str) -> list:
 
 
 def fetch_apify() -> list:
-    """2nd tier: the top TOP_N of r/popular (hot) from thirdwatch/reddit-scraper, about $0.001 per post.
+    """2nd tier: the top APIFY_POSTS of r/popular (hot) from thirdwatch/reddit-scraper, $0.0025 per post.
     (dami_studio/reddit-scraper can read single subreddits but answers NOT_FOUND for r/popular.)
     This actor has no "exclude NSFW" input. Its one adult-related switch, includeAdultSearchSupplement
     (extra adult-marked search hits), is pinned off, and parse_apify() drops every row it flags NSFW."""
     return _run_actor(APIFY_REDDIT_ACTOR,
-                      {"queries": ["r/popular"], "sort": "hot", "maxResults": TOP_N,
+                      {"queries": ["r/popular"], "sort": "hot", "maxResults": APIFY_POSTS,
                        "includeAdultSearchSupplement": False},
                       APIFY_REDDIT_MAX_CHARGE)
 
@@ -286,12 +292,14 @@ def _due(last_iso, hours: float, now: datetime) -> bool:
 
 
 def apify_fallback(previous: dict, now: datetime) -> tuple:
-    """Run the Apify fallbacks when the RSS feed gave nothing. Returns (raw_posts, state, source) where
-    source is "apify2" or "apify3" (or "" when nothing was fetched).
+    """Run the Apify fallbacks when the RSS feed gave nothing. Returns (raw_posts, state, source, limited)
+    where source is "apify2" or "apify3" (or "" when nothing was fetched). limited means Apify turned
+    the run down over an account limit: the other tier would be turned down too, and it says nothing
+    about the actor, so apify_last_ok is left alone.
 
     state holds when each tier last ran (kept in the JSON so the minimum gaps survive between
     runs, even when every tier fails):
-      apify_last_run / apify_last_ok   2nd tier (default every 6 hours)
+      apify_last_run / apify_last_ok   2nd tier (default every 8 hours)
       apify3_last_run                  3rd tier (default every 8 hours), tried only when the 2nd tier
                                        just failed or its last run failed, so you never pay for both"""
     prev = previous or {}
@@ -304,6 +312,8 @@ def apify_fallback(previous: dict, now: datetime) -> tuple:
             raw = parse_apify(fetch_apify())
         except (requests.RequestException, ValueError) as e:
             tc.warn(f"  Apify Reddit fallback (2nd) {APIFY_REDDIT_ACTOR} failed: {e}")
+            if tc.apify_limit_hit(e):
+                return [], state, "", True
             raw = []
         if 0 < len(raw) < MIN_POSTS:
             tc.warn(f"  2nd tier returned only {len(raw)} post(s); treating as a failure")
@@ -311,7 +321,7 @@ def apify_fallback(previous: dict, now: datetime) -> tuple:
         state["apify_last_ok"] = bool(raw)
         if raw:
             tc.info(f"Reddit posts came from the 2nd-tier Apify actor ({APIFY_REDDIT_ACTOR})")
-            return raw, state, "apify2"
+            return raw, state, "apify2", False
         tier2_failed = True
 
     if tier2_failed and APIFY3_ACTOR and _due(state.get("apify3_last_run"), APIFY3_EVERY_HOURS, now):
@@ -320,21 +330,23 @@ def apify_fallback(previous: dict, now: datetime) -> tuple:
             raw = parse_apify(fetch_apify3())
         except (requests.RequestException, ValueError) as e:
             tc.warn(f"  Apify Reddit fallback (3rd) {APIFY3_ACTOR} failed: {e}")
+            if tc.apify_limit_hit(e):
+                return [], state, "", True
             raw = []
         if 0 < len(raw) < MIN_POSTS:
             tc.warn(f"  3rd tier returned only {len(raw)} post(s); treating as a failure")
             raw = []
         if raw:
             tc.info(f"Reddit posts came from the 3rd-tier Apify actor ({APIFY3_ACTOR})")
-            return raw, state, "apify3"
-    return [], state, ""
+            return raw, state, "apify3", False
+    return [], state, "", False
 
 
 def main() -> int:
     now = tc.utcnow()
     previous = tc.load_json(OUT_FILE)
 
-    raw, state, source = [], {}, "rss"
+    raw, state, source, limited = [], {}, "rss", False
     try:
         raw = parse_feed(fetch_feed())
     except (requests.RequestException, ET.ParseError) as e:
@@ -343,7 +355,11 @@ def main() -> int:
         if not APIFY_TOKEN:
             tc.warn(f"No posts from the RSS feed and APIFY_TOKEN is not set, so {OUT_FILE} was not changed.")
             return 1
-        raw, state, source = apify_fallback(previous, now)
+        raw, state, source, limited = apify_fallback(previous, now)
+        if limited:
+            since = tc.save_api_down(OUT_FILE, previous, state)
+            tc.warn(f"Apify limit reached. Kept the last posts; the page shows the API as down since {since}.")
+            return 0
         if not raw:
             if previous and state != {k: previous[k] for k in state if k in previous}:
                 # Remember that the fallbacks were just tried, so a failing actor is not retried every hour.

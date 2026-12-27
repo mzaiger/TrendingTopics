@@ -104,6 +104,7 @@
   .sort-btn.active, .layout-btn.active { border-color: var(--blue); color: var(--blue); }
 
   .count { font-family: 'IBM Plex Mono', monospace; color: var(--text-dim); font-size: 12px; margin: 0 0 12px; }
+  .outage { margin: 0 0 12px; padding: 12px 16px; background: #FFF6E6; border: 1px solid var(--warm); border-radius: var(--radius); font-size: 14px; line-height: 1.45; }
 
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
 
@@ -324,6 +325,7 @@
     </div>
   </div>
 
+  <div class="outage" id="outage" role="status" hidden></div>
   <p class="count" id="count"></p>
   <div class="grid" id="grid"></div>
   <div id="sentinel" class="sentinel"></div>
@@ -620,7 +622,22 @@ function emptyMessage(doc) {
   return 'No topics started trending in this window. Try a longer filter or All.';
 }
 
+// api_down_since is set by the Python scripts when Apify turns a run down over its limit,
+// and is gone again after the next good run.
+function renderOutage() {
+  const el = document.getElementById('outage');
+  const doc = docs[activeSource] || {};
+  const t = new Date(doc.api_down_since || '');
+  el.hidden = isNaN(t);
+  if (el.hidden) return;
+  const since = t.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  const [y, m, d] = String(doc.api_resets || '').split('-').map(Number);   // a calendar date, so no time zone shift
+  const resets = d ? ` It resets ${m}/${d}/${y}.` : '';
+  el.innerHTML = `<strong>The ${esc(SOURCE_BY_KEY[activeSource].label)} API has been down since ${esc(since)}.</strong>${resets} Showing the last topics fetched.`;
+}
+
 function render() {
+  renderOutage();
   const doc = docs[activeSource];
   const items = allItems.filter(i => i.source === activeSource);
   const cutoff = activeHours > 0 ? Date.now() - activeHours * 3600 * 1000 : -Infinity;

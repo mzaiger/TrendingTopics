@@ -135,6 +135,8 @@ def get_trends() -> tuple[list[dict], str]:
                 return trends, ("fallback" if n else "primary")
             last = ValueError(f"{actor} returned no trends")
         except (requests.RequestException, ValueError) as e:
+            if tc.apify_limit_hit(e):
+                raise           # an account limit: the dearer fallback actor would be turned down too
             last = e
         tc.warn(f"  Apify actor {actor} failed: {last}")
     raise last if last else ValueError("No Apify actor configured")
@@ -197,6 +199,11 @@ def main() -> int:
     try:
         trends, actor_used = get_trends()
     except requests.HTTPError as e:
+        if tc.apify_limit_hit(e):       # not a failure: keep the last topics and say since when
+            since = tc.save_api_down(OUT_FILE, previous)
+            tc.warn(f"Apify limit reached (HTTP {e.response.status_code}). {e.response.text[:200]}\n"
+                    f"Kept the last topics; the page shows the API as down since {since}.")
+            return 0
         code = e.response.status_code if e.response is not None else "?"
         hint = {401: "the Apify token looks invalid",
                 403: "the Apify token isn't allowed to run this actor",
