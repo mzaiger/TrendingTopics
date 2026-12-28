@@ -630,17 +630,9 @@ function renderOutage() {
   const t = new Date(doc.api_down_since || '');
   el.hidden = isNaN(t);
   if (el.hidden) return;
-
-  const day = { month: 'short', day: 'numeric' };
-  const dayTime = { ...day, hour: 'numeric', minute: '2-digit' };
-  const since = t.toLocaleString('en-US', dayTime);
-
-  // A bare YYYY-MM-DD has no time, so read it as local to keep the day from shifting.
-  const raw = String(doc.api_resets || '');
-  const dateOnly = raw.length === 10;
-  const r = new Date(dateOnly ? `${raw}T00:00` : raw);
-  const resets = isNaN(r) ? '' : ` It resets ${r.toLocaleString('en-US', dateOnly ? day : dayTime)}.`;
-
+  const since = t.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  const [y, m, d] = String(doc.api_resets || '').split('-').map(Number);   // a calendar date, so no time zone shift
+  const resets = d ? ` It resets ${m}/${d}/${y}.` : '';
   el.innerHTML = `<strong>The ${esc(SOURCE_BY_KEY[activeSource].label)} API has been down since ${esc(since)}.</strong>${resets} Showing the last topics fetched.`;
 }
 
